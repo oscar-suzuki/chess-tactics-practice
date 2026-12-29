@@ -1,0 +1,389 @@
+{
+ "motif": "hangingPiece",
+ "explanations": {
+  "xi9HI": {
+   "hint": {
+    "en": "Look at the first rank. Which white piece has nobody guarding it?",
+    "ja": "1段目を見てください。誰にも守られていない白の駒はどれですか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "White's knight on d1 is undefended now. The queen that guarded it from d2 has just left.",
+      "ja": "d1の白ナイトは今、守られていません。d2から守っていたクイーンが動いてしまったからです。"
+     },
+     "highlight": [
+      "d1",
+      "d2"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your rook on f1 already attacks the knight. The knight can't run away, because it is pinned to the white king on b1.",
+      "ja": "f1のルークはすでにナイトを攻撃しています。ナイトはb1の白キングの前にいてピンされているので、逃げられません。"
+     },
+     "highlight": [
+      "f1",
+      "d1",
+      "b1"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's queen takes your queen on e3. That hurts, but look at what it left behind: from d2, the queen was the only defender of the knight on d1.",
+      "ja": "白のクイーンがe3のあなたのクイーンを取りました。痛いですが、残された形を見てください。d2のクイーンは、d1のナイトを守る唯一の駒でした。"
+     }
+    },
+    {
+     "why": {
+      "en": "Rxd1+ takes the knight for free, and it is check. White has only one legal move: blocking the check with Qc1.",
+      "ja": "Rxd1+でナイトをタダで取り、しかもチェックです。白に許された手は1つだけ、Qc1とクイーンを間に入れてチェックを防ぐことです。"
+     },
+     "arrows": [
+      [
+       "f1",
+       "d1"
+      ]
+     ],
+     "highlight": [
+      "b1"
+     ]
+    },
+    {
+     "why": {
+      "en": "White blocks with the queen on c1. Now the queen stands between your rook on d1 and the white king on b1, so it is pinned and can't get away.",
+      "ja": "白はc1にクイーンを置いて防ぎます。しかしこのクイーンはd1のルークとb1の白キングの間にいるので、ピンされて逃げられません。"
+     },
+     "highlight": [
+      "c1"
+     ]
+    },
+    {
+     "why": {
+      "en": "Rxc1+ takes the queen. White's king takes your rook back with Kxc1, but you have won a knight and a queen for one rook. Only pawns are left, five against four, and the engine rates this ending as clearly winning for Black.",
+      "ja": "Rxc1+でクイーンを取ります。白はKxc1でルークを取り返しますが、あなたはルーク1枚でナイトとクイーンを手に入れました。残りはポーンだけで5対4。エンジンはこの終盤を黒の勝勢と評価しています。"
+     },
+     "arrows": [
+      [
+       "d1",
+       "c1"
+      ]
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  "RtjE4": {
+   "hint": {
+    "en": "You are in check. Can you get out of check and win material at the same time?",
+    "ja": "チェックされています。チェックをかわしながら駒得する方法はありませんか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The black bishop on b2 gives check, but no black piece defends it.",
+      "ja": "b2の黒ビショップがチェックしていますが、それを守る黒の駒はありません。"
+     },
+     "highlight": [
+      "b2",
+      "c1"
+     ]
+    },
+    {
+     "text": {
+      "en": "The black queen on a5 is attacked by your knight on b3, and nothing defends the queen either.",
+      "ja": "a5の黒クイーンはb3のナイトに攻撃されていて、こちらも守る駒がありません。"
+     },
+     "highlight": [
+      "a5",
+      "b3"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's bishop takes your pawn on b2 with check. It also attacks your knight on c3, but the bishop itself has no defender.",
+      "ja": "黒のビショップがb2のポーンを取ってチェックしました。c3のナイトも狙っていますが、ビショップ自身を守る駒はありません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Kxb2 gets out of check by capturing the bishop. Your king can take it safely, because no black piece guards b2.",
+      "ja": "Kxb2でビショップを取ってチェックをかわします。b2を守る黒の駒がないので、キングで安全に取れます。"
+     },
+     "arrows": [
+      [
+       "c1",
+       "b2"
+      ]
+     ]
+    },
+    {
+     "why": {
+      "en": "Black's queen was attacked by your knight on b3, so instead of saving it, Black takes the knight on c3 with check. But that knight was defended twice, by your king and your queen.",
+      "ja": "黒のクイーンはb3のナイトに攻撃されていたので、逃げずにc3のナイトをチェックしながら取りました。しかしそのナイトは、キングとクイーンの2つに守られていました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxc3 takes the black queen. If Black's rook on c8 takes back with Rxc3, your king takes the rook. So far you have won a bishop and a queen, and lost only a pawn and a knight.",
+      "ja": "Qxc3で黒のクイーンを取ります。c8のルークがRxc3と取り返しても、キングでそのルークを取れます。ここまでで、ポーンとナイトを失った代わりにビショップとクイーンを手に入れました。"
+     },
+     "arrows": [
+      [
+       "d2",
+       "c3"
+      ]
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  "axK0v": {
+   "hint": {
+    "en": "White just captured on d5. Is that rook defended?",
+    "ja": "白はd5で駒を取りました。そのルークは守られていますか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your bishop on b7 attacks the white rook on d5, and no white piece defends the rook.",
+      "ja": "b7のビショップがd5の白ルークを攻撃していて、そのルークを守る白の駒はありません。"
+     },
+     "highlight": [
+      "b7",
+      "d5"
+     ]
+    },
+    {
+     "text": {
+      "en": "When something is captured, first check whether you can take back. Here you can, and a rook (5 points) for a knight (3 points) is a gain of 2 points.",
+      "ja": "駒を取られたら、まず取り返せるか確認しましょう。ここでは取り返せます。ナイト（3点）を取られてルーク（5点）を取るので、2点の得です。"
+     }
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's rook takes your knight on d5. The rook has left d1, and on d5 nothing protects it.",
+      "ja": "白のルークがd5のナイトを取りました。ルークはd1を離れ、d5では何にも守られていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Bxd5 takes the rook back. You lost a knight but won a rook.",
+      "ja": "Bxd5でルークを取り返します。ナイトを失いましたが、ルークを手に入れました。"
+     },
+     "arrows": [
+      [
+       "b7",
+       "d5"
+      ]
+     ]
+    },
+    {
+     "why": {
+      "en": "White's bishop takes your pawn on h7 with check. No white piece defends the bishop there.",
+      "ja": "白のビショップがh7のポーンを取ってチェックしました。h7のビショップを守る白の駒はありません。"
+     },
+     "highlight": [
+      "h7"
+     ]
+    },
+    {
+     "why": {
+      "en": "Kxh7 takes the free bishop, and you are now 4 points ahead. Stay alert: next, Qf5+ checks your king and attacks your bishop on d5 at the same time. Even so, the engine says Black stays clearly better.",
+      "ja": "Kxh7でタダのビショップを取り、4点の駒得になりました。ただし注意：次に白はQf5+で、キングへのチェックとd5のビショップへの攻撃を同時に狙ってきます。それでもエンジンの評価は黒がはっきり優勢です。"
+     },
+     "arrows": [
+      [
+       "g8",
+       "h7"
+      ]
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  "TDQzq": {
+   "hint": {
+    "en": "Look for an undefended black piece that you can take with check.",
+    "ja": "チェックしながら取れる、守られていない黒の駒を探しましょう。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The black rook on e8 is undefended, and your queen on b5 can reach it.",
+      "ja": "e8の黒ルークは守られていません。b5のクイーンはそこまで届きます。"
+     },
+     "highlight": [
+      "e8",
+      "b5"
+     ]
+    },
+    {
+     "text": {
+      "en": "Next to the rook is the knight on e7, and the rook is the only piece defending it.",
+      "ja": "ルークの隣にはe7のナイトがいて、それを守っているのはルークだけです。"
+     },
+     "highlight": [
+      "e7"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's queen takes your pawn on c3 and now attacks your bishop on f3. But Black has left the rook on e8 unprotected.",
+      "ja": "黒のクイーンがc3のポーンを取り、f3のビショップを狙っています。しかし黒は、e8のルークを守らないままにしました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxe8+ takes the rook with check. From e8, your queen also attacks the knight on e7, which has just lost its only defender.",
+      "ja": "Qxe8+でルークをチェック付きで取ります。e8のクイーンはe7のナイトも攻撃していて、そのナイトを守る駒はもういません。"
+     },
+     "arrows": [
+      [
+       "b5",
+       "e8"
+      ],
+      [
+       "e8",
+       "e7"
+      ]
+     ]
+    },
+    {
+     "why": {
+      "en": "Black must answer the check, so the king steps to g7. From there it does not protect the knight on e7.",
+      "ja": "黒はチェックに対応しなければならず、キングがg7へ逃げます。そこからではe7のナイトを守れません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxe7+ takes the knight, again with check. You have won a rook and a knight and lost only a pawn.",
+      "ja": "Qxe7+で再びチェックしながらナイトを取ります。失ったのはポーン1つだけで、ルークとナイトを手に入れました。"
+     },
+     "arrows": [
+      [
+       "e8",
+       "e7"
+      ]
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "b5c4",
+     "refutation": [
+      "c3c4"
+     ],
+     "why": {
+      "en": "Qxc4 grabs a pawn, but Black's queen defends that pawn: …Qxc4 takes your queen.",
+      "ja": "Qxc4でポーンを取ると、そのポーンは黒のクイーンに守られているので、…Qxc4でクイーンを取られてしまいます。"
+     }
+    }
+   ]
+  },
+  "ONBBz": {
+   "hint": {
+    "en": "Black's king just stepped onto the d-file. What did that do to the knight on d4?",
+    "ja": "黒キングがdファイルに入りました。それでd4のナイトはどうなりましたか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The black knight on d4 was defended by the rook on d8. Now the king on d6 stands between them, so the knight has no defender.",
+      "ja": "d4の黒ナイトはd8のルークに守られていました。今はd6のキングが間に入ったので、ナイトを守る駒はありません。"
+     },
+     "highlight": [
+      "d4",
+      "d6",
+      "d8"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your rook on e4 attacks the knight. Taking it would put your rook on the d-file, facing the black king and the rook behind it.",
+      "ja": "e4のルークがナイトを攻撃しています。取ればルークがdファイルに入り、黒キングとその奥のルークに向き合います。"
+     },
+     "highlight": [
+      "e4",
+      "d4"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's king steps from e7 to d6. That blocks the d-file, so the rook on d8 no longer defends the knight on d4.",
+      "ja": "黒キングがe7からd6に移動しました。これでdファイルがふさがれ、d8のルークはd4のナイトを守れなくなりました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Rxd4+ takes the knight with check. The king has to leave the d-file, and then your rook will attack the rook on d8.",
+      "ja": "Rxd4+でナイトをチェック付きで取ります。キングはdファイルから出るしかなく、そのあとd8のルークに攻撃が届きます。"
+     },
+     "arrows": [
+      [
+       "e4",
+       "d4"
+      ]
+     ]
+    },
+    {
+     "why": {
+      "en": "The king steps to c7, and the d-file is open again. Your rook on d4 and Black's rook on d8 now attack each other, and your rook has no defender, so you must act now.",
+      "ja": "キングがc7に移動し、dファイルが再び開きました。d4のルークとd8の黒ルークが互いに攻撃し合っていて、あなたのルークは守られていないので、すぐに手を打つ必要があります。"
+     },
+     "highlight": [
+      "d4",
+      "d8"
+     ]
+    },
+    {
+     "why": {
+      "en": "Rxd8 trades the rooks. Black takes back with Kxd8, and only pawns are left. In the engine's line you then push h6 to make a passed pawn, and it rates this ending as winning for White.",
+      "ja": "Rxd8でルークを交換します。黒はKxd8と取り返し、ポーンだけが残ります。エンジンの読みでは、続いてh6と突いてパスポーンを作り、白の勝ちになる終盤です。"
+     },
+     "arrows": [
+      [
+       "d4",
+       "d8"
+      ]
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "e4e6",
+     "refutation": [
+      "f7e6"
+     ],
+     "why": {
+      "en": "Rxe6+ is also a capture with check, but the pawn on e6 is defended: …fxe6 takes your rook.",
+      "ja": "Rxe6+もチェック付きの取りですが、e6のポーンは守られていて、…fxe6でルークを取られます。"
+     }
+    },
+    {
+     "atMove": 3,
+     "move": "d4c4",
+     "refutation": [
+      "c7b6"
+     ],
+     "why": {
+      "en": "Rc4+ saves your rook with check, but after …Kb6 the rooks stay on the board and you are still a pawn down. The engine rates it as about equal.",
+      "ja": "Rc4+でもチェックしながらルークを逃がせますが、…Kb6のあとルーク同士が残り、ポーン1つ少ないままです。エンジンの評価はほぼ互角です。"
+     }
+    }
+   ]
+  }
+ }
+}

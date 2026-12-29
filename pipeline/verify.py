@@ -167,22 +167,20 @@ class Checker:
     def san_moves(self, where: str, t: str, boards: list[chess.Board]) -> None:
         for m in SAN_RE.finditer(t):
             san, suffix = m.group(1), m.group(2)
-            found = None
+            # The same move can be check in one position and mate in another: collect all.
+            found = []
             for b in boards:
                 for side in (b, self.flipped(b)):
                     if side is None:
                         continue
                     try:
-                        found = side.san(side.parse_san(san))
-                        break
+                        found.append(side.san(side.parse_san(san)))
                     except ValueError:
                         continue
-                if found:
-                    break
-            if found is None:
+            if not found:
                 self.err(where, f"move {san}{suffix} is not legal here")
-            elif suffix and not found.endswith(suffix):
-                self.err(where, f"writes {san}{suffix}, but the move is {found}")
+            elif suffix and not any(f.endswith(suffix) for f in found):
+                self.err(where, f"writes {san}{suffix}, but the move is {found[0]}")
 
     @staticmethod
     def flipped(b: chess.Board) -> chess.Board | None:
