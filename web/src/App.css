@@ -83,3 +83,147 @@ header h1 {
 .buttons button:hover {
   background: #f5f5f5;
 }
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.lang-toggle {
+  display: flex;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.lang-toggle button {
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 4px 10px;
+  border: none;
+  background: #fff;
+  cursor: pointer;
+}
+
+.lang-toggle button.active {
+  background: #333;
+  color: #fff;
+}
+
+.buttons {
+  flex-wrap: wrap;
+}
+
+.buttons button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.buttons button.primary {
+  background: #1d6b25;
+  border-color: #1d6b25;
+  color: #fff;
+}
+
+.hint {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #e6f0fb;
+  color: #0b3f75;
+}
+
+.hint p {
+  margin: 4px 0;
+}
+
+button.link {
+  font: inherit;
+  padding: 0;
+  border: none;
+  background: none;
+  color: #0b5cad;
+  cursor: pointer;
+}
+
+.step-count {
+  color: #666;
+  margin: 12px 0 0;
+  font-size: 0.9rem;
+}
+
+.step-move {
+  font-size: 1.3rem;
+  margin: 4px 0 8px;
+}
+
+.step-who {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #666;
+}
+
+.notice {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #e6f0fb;
+}
+
+.notice h3,
+.why-not h3 {
+  font-size: 1rem;
+  margin: 0 0 6px;
+}
+
+.notice ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.notice li {
+  margin: 4px 0;
+}
+
+.tip {
+  color: #888;
+  font-size: 0.85rem;
+}
+
+.why-not {
+  margin-top: 20px;
+  border-top: 1px solid #ddd;
+  padding-top: 12px;
+}
+
+.alt {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin-bottom: 8px;
+  background: #fff;
+}
+
+.alt p {
+  margin: 4px 0;
+}
+
+.alt-active {
+  border-color: #c81e1e;
+  background: #fdf1f0;
+}
+
+.alt button {
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid #bbb;
+  background: #fff;
+  cursor: pointer;
+}
+
+.refutation {
+  color: #b35c00;
+}

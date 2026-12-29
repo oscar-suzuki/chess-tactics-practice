@@ -2,19 +2,25 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import type { CSSProperties } from 'react'
 import { Chess } from 'chess.js'
 import type { Square } from 'chess.js'
-import { Chessboard } from 'react-chessboard'
 import type { Puzzle } from '../data/puzzles'
+import { useLang } from '../i18n/lang'
+import type { MessageKey } from '../i18n/en'
 import { checkPlayerMove, parseUci, playerColor, playUci } from '../lib/puzzle'
+import { Board } from './Board'
+import { ARROW_COLORS, SQUARE_STYLES } from './boardStyles'
+import type { BoardArrow } from './boardStyles'
+import { Walkthrough } from './Walkthrough'
 
 type Status = 'opponent' | 'yourTurn' | 'wrong' | 'solved'
 
 const OPPONENT_DELAY_MS = 600
+const MAX_HINT_LEVEL = 3
 
-const statusText: Record<Status, string> = {
-  opponent: 'Opponent is moving…',
-  yourTurn: 'Your turn — find the best move.',
-  wrong: 'Not the best move. Try again.',
-  solved: 'Solved!',
+const statusKey: Record<Status, MessageKey> = {
+  opponent: 'statusOpponent',
+  yourTurn: 'statusYourTurn',
+  wrong: 'statusWrong',
+  solved: 'statusSolved',
 }
 
 type Props = {
@@ -24,6 +30,7 @@ type Props = {
 }
 
 export function PuzzlePlayer({ puzzle, onNext, hasNext }: Props) {
+  const { t, L, motif } = useLang()
   const gameRef = useRef(new Chess(puzzle.fen))
   const timerRef = useRef<number | undefined>(undefined)
   const [fen, setFen] = useState(puzzle.fen)
@@ -31,6 +38,10 @@ export function PuzzlePlayer({ puzzle, onNext, hasNext }: Props) {
   const [status, setStatus] = useState<Status>('opponent')
   const [lastMove, setLastMove] = useState<[string, string] | null>(null)
   const [selected, setSelected] = useState<string | null>(null)
+  /** 0 = no hint, 1 = clue text, 2 = key piece, 3 = the move. Resets after each correct move. */
+  const [hintLevel, setHintLevel] = useState(0)
+  const [hintsUsed, setHintsUsed] = useState(0)
+  const [showWalkthrough, setShowWalkthrough] = useState(false)
 
   const color = playerColor(puzzle)
   const myTurn = status === 'yourTurn' || status === 'wrong'
@@ -58,6 +69,9 @@ export function PuzzlePlayer({ puzzle, onNext, hasNext }: Props) {
     setLastMove(null)
     setSelected(null)
     setMoveIndex(0)
+    setHintLevel(0)
+    setHintsUsed(0)
+    setShowWalkthrough(false)
     setStatus('opponent')
     scheduleOpponent(0)
   }, [puzzle, scheduleOpponent])
@@ -86,6 +100,7 @@ export function PuzzlePlayer({ puzzle, onNext, hasNext }: Props) {
 
     setLastMove([from, to])
     setFen(gameRef.current.fen())
+    setHintLevel(0)
     if (result === 'solved') {
       setStatus('solved')
     } else {
@@ -106,47 +121,81 @@ export function PuzzlePlayer({ puzzle, onNext, hasNext }: Props) {
     }
   }
 
-  // Highlights: last move (yellow), selected piece (green), its legal targets (dots).
-  const squareStyles: Record<string, CSSProperties> = {}
-  if (lastMove) {
-    for (const sq of lastMove) squareStyles[sq] = { background: 'rgba(255, 214, 0, 0.45)' }
+  function showHint() {
+    setHintLevel((level) => Math.min(MAX_HINT_LEVEL, level + 1))
+    setHintsUsed((n) => n + 1)
   }
+
+  if (showWalkthrough) {
+    return <Walkthrough puzzle={puzzle} orientation={color} onBack={() => setShowWalkthrough(false)} />
+  }
+
+  // Board highlights: last move (yellow), hints (blue), selected piece (green) and its targets (dots).
+  const squareStyles: Record<string, CSSProperties> = {}
+  const arrows: BoardArrow[] = []
+  if (lastMove) {
+    for (const sq of lastMove) squareStyles[sq] = SQUARE_STYLES.lastMove
+  }
+  const expected = myTurn ? parseUci(puzzle.moves[moveIndex]) : null
+  if (expected && hintLevel >= 2) squareStyles[expected.from] = SQUARE_STYLES.focus
+  if (expected && hintLevel >= 3) arrows.push({ from: expected.from, to: expected.to, color: ARROW_COLORS.hint })
   if (selected) {
-    squareStyles[selected] = { background: 'rgba(80, 180, 80, 0.55)' }
+    squareStyles[selected] = SQUARE_STYLES.selected
     for (const m of new Chess(fen).moves({ square: selected as Square, verbose: true })) {
-      squareStyles[m.to] = {
-        background: 'radial-gradient(circle, rgba(0,0,0,0.25) 22%, transparent 24%)',
-      }
+      squareStyles[m.to] = SQUARE_STYLES.target
     }
   }
 
   return (
     <div className="player">
-      <div className="board">
-        <Chessboard
-          options={{
-            id: 'puzzle-board',
-            position: fen,
-            boardOrientation: color,
-            allowDragging: myTurn,
-            canDragPiece: ({ piece }) => piece.pieceType[0] === color[0],
-            onPieceDrop: ({ sourceSquare, targetSquare }) =>
-              targetSquare ? tryMove(sourceSquare, targetSquare) : false,
-            onSquareClick,
-            squareStyles,
-          }}
-        />
-      </div>
+      <Board
+        id="puzzle-board"
+        fen={fen}
+        orientation={color}
+        arrows={arrows}
+        squareStyles={squareStyles}
+        allowDragging={myTurn}
+        canDragPiece={({ piece }) => piece.pieceType[0] === color[0]}
+        onPieceDrop={({ sourceSquare, targetSquare }) => (targetSquare ? tryMove(sourceSquare, targetSquare) : false)}
+        onSquareClick={onSquareClick}
+      />
 
       <div className="panel">
         <p className="to-move">
-          You play <strong>{color === 'white' ? 'White' : 'Black'}</strong> · rating {puzzle.rating}
+          {t('youPlay', { color: t(color) })} · {t('rating', { n: puzzle.rating })}
         </p>
-        <p className={`status status-${status}`}>{statusText[status]}</p>
-        {status === 'solved' && <p className="motif">Theme: {puzzle.title}</p>}
+        <p className={`status status-${status}`}>{t(statusKey[status])}</p>
+
+        {myTurn && hintLevel > 0 && (
+          <div className="hint">
+            <p>💡 {L(puzzle.explanation.hint)}</p>
+            {hintLevel >= 2 && <p>{t('hintKeyPiece')}</p>}
+            {hintLevel >= 3 && <p>{t('hintShowMove')}</p>}
+          </div>
+        )}
+
+        {status === 'solved' && (
+          <>
+            <p className="motif">
+              {t('theme')}: {puzzle.motifs.map(motif).join(' · ')}
+            </p>
+            <p className="motif">{hintsUsed === 0 ? t('solvedNoHints') : t('solvedWithHints', { n: hintsUsed })}</p>
+          </>
+        )}
+
         <div className="buttons">
-          <button onClick={restart}>Restart</button>
-          {status === 'solved' && hasNext && <button onClick={onNext}>Next puzzle →</button>}
+          {myTurn && (
+            <button onClick={showHint} disabled={hintLevel >= MAX_HINT_LEVEL}>
+              {hintLevel === 0 ? t('hint') : t('hintMore')}
+            </button>
+          )}
+          {status === 'solved' && (
+            <button className="primary" onClick={() => setShowWalkthrough(true)}>
+              {t('showExplanation')}
+            </button>
+          )}
+          <button onClick={restart}>{t('restart')}</button>
+          {status === 'solved' && hasNext && <button onClick={onNext}>{t('next')}</button>}
         </div>
       </div>
     </div>
