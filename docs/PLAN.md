@@ -148,7 +148,7 @@ Each step is small; stop for review after each.
 | # | Step | Status |
 |---|---|---|
 | 0 | Setup: Node.js, Stockfish, zstd, git, empty Vite app, public GitHub repo | ✅ Done |
-| 1 | Puzzle player: board + 3 hand-entered puzzles, move checking, opponent replies | |
+| 1 | Puzzle player: board + 3 hand-entered puzzles, move checking, opponent replies | ✅ Done |
 | 2 | Explanations UI: walkthrough player, hint ladder, EN/JA toggle, 3 handwritten explanations | |
 | 3 | Puzzle selection: Lichess CSV → puzzles for the first 2 weeks | |
 | 4 | Analysis: Stockfish + fact extraction | |
