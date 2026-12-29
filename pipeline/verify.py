@@ -52,7 +52,7 @@ SQUARE_RE = re.compile(rf"^{SQ}$")
 SAN_RE = re.compile(r"(?<![A-Za-z0-9])(O-O-O|O-O|[KQRBN][a-h]?[1-8]?x?[a-h][1-8]|[a-h]x[a-h][1-8](?:=[QRBN])?|[a-h][18]=[QRBN])([+#]?)(?![A-Za-z0-9])")
 
 EN_SQ_LIST = rf"{SQ}(?:(?:, and |, | and ){SQ})*"
-PIECE_ON_EN = re.compile(rf"\b(?:(white|black|your|their)(?:'s)? )?(king|queen|rook|bishop|knight|pawn)s? on ({EN_SQ_LIST})", re.IGNORECASE)
+PIECE_ON_EN = re.compile(rf"\b(?:(white|black|your|their)(?:'s)? )?(king|queen|rook|bishop|knight|pawn)(s?) on ({EN_SQ_LIST})", re.IGNORECASE)
 JA_SQ_LIST = rf"{SQ}(?:[・、と]{SQ})*"
 PIECE_ON_JA = re.compile(rf"({JA_SQ_LIST})の(白の|黒の|白|黒|あなたの|相手の)?(キング|クイーン|ルーク|ビショップ|ナイト|ポーン)")
 
@@ -148,7 +148,9 @@ class Checker:
 
     def pieces(self, where: str, t: str, lang: str, boards: list[chess.Board]) -> None:
         if lang == "en":
-            found = [(m.group(1), PIECES_EN[m.group(2).lower()], m.group(3)) for m in PIECE_ON_EN.finditer(t)]
+            # Only a plural ("pawns on f7, g7 and h7") takes a list of squares.
+            found = [(m.group(1), PIECES_EN[m.group(2).lower()], m.group(4) if m.group(3) else m.group(4)[:2])
+                     for m in PIECE_ON_EN.finditer(t)]
         else:
             found = [(m.group(2), PIECES_JA[m.group(3)], m.group(1)) for m in PIECE_ON_JA.finditer(t)]
         for color_text, ptype, sq_text in found:

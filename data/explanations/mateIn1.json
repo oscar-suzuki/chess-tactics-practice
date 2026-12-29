@@ -12,14 +12,22 @@
       "en": "The black king on g8 is shut in by its own pawns on f7, g7 and h7.",
       "ja": "g8の黒キングは、f7・g7・h7の自分のポーンに閉じ込められています。"
      },
-     "highlight": ["g8", "f7", "g7", "h7"]
+     "highlight": [
+      "g8",
+      "f7",
+      "g7",
+      "h7"
+     ]
     },
     {
      "text": {
       "en": "The e-file is open all the way from your rook on e1 to e8, and no black piece guards e8.",
       "ja": "e1のルークからe8までeファイルは開いていて、e8を守る黒の駒はありません。"
      },
-     "highlight": ["e1", "e8"]
+     "highlight": [
+      "e1",
+      "e8"
+     ]
     }
    ],
    "steps": [
@@ -34,15 +42,24 @@
       "en": "Re8# is checkmate. The rook checks along the 8th rank and covers f8 and h8. The pawns on f7, g7 and h7 block the other squares, and no black piece can capture the rook or block on f8.",
       "ja": "Re8#でチェックメイト。ルークが8段目に沿ってチェックし、f8とh8も押さえます。残りのマスはf7・g7・h7のポーンでふさがり、ルークを取る駒も、f8で間に入る駒もありません。"
      },
-     "arrows": [["e1", "e8"]],
-     "highlight": ["g8"]
+     "arrows": [
+      [
+       "e1",
+       "e8"
+      ]
+     ],
+     "highlight": [
+      "g8"
+     ]
     }
    ],
    "alternatives": [
     {
      "atMove": 1,
      "move": "f5e7",
-     "refutation": ["f6e7"],
+     "refutation": [
+      "f6e7"
+     ],
      "why": {
       "en": "Ne7+ is a check too, but the bishop simply takes the knight with …Bxe7. Look at every check: Re8# ends the game at once.",
       "ja": "Ne7+もチェックですが、…Bxe7でナイトを取られるだけです。チェックはすべて調べましょう。Re8#ならその場で終わりです。"
@@ -61,14 +78,21 @@
       "en": "The black king on g8 is boxed in by the pawns on f7, g7 and h7 and the rook on h8. The only empty square next to it is f8.",
       "ja": "g8の黒キングは、f7・g7・h7のポーンとh8のルークに囲まれています。隣で空いているマスはf8だけです。"
      },
-     "highlight": ["g8", "f8"]
+     "highlight": [
+      "g8",
+      "f8"
+     ]
     },
     {
      "text": {
       "en": "Black's knight has just left e7. That opened the diagonal from a3 to f8: once your queen leaves d6, your bishop on a3 guards f8.",
       "ja": "黒のナイトがe7を離れたので、a3からf8への斜めの筋が開きました。クイーンがd6からどけば、a3のビショップがf8を守ります。"
      },
-     "highlight": ["a3", "e7", "f8"]
+     "highlight": [
+      "a3",
+      "e7",
+      "f8"
+     ]
     }
    ],
    "steps": [
@@ -83,15 +107,28 @@
       "en": "Qf8# is checkmate. The queen checks the king from f8, and the king can't take it because your bishop on a3 defends f8. Every other square around the king is blocked by Black's own pieces.",
       "ja": "Qf8#でチェックメイト。クイーンがf8からチェックし、a3のビショップがf8を守っているのでキングはクイーンを取れません。キングの周りのほかのマスは、すべて黒自身の駒でふさがっています。"
      },
-     "arrows": [["d6", "f8"], ["a3", "f8"]],
-     "highlight": ["g8"]
+     "arrows": [
+      [
+       "d6",
+       "f8"
+      ],
+      [
+       "a3",
+       "f8"
+      ]
+     ],
+     "highlight": [
+      "g8"
+     ]
     }
    ],
    "alternatives": [
     {
      "atMove": 1,
      "move": "g2c6",
-     "refutation": ["f5d6"],
+     "refutation": [
+      "f5d6"
+     ],
      "why": {
       "en": "Bxc6 wins a knight, but your queen is still attacked: …Nxd6 takes it.",
       "ja": "Bxc6でナイトを取れますが、クイーンが攻撃されたままなので、…Nxd6でクイーンを取られます。"
@@ -110,14 +147,21 @@
       "en": "Your knight on e3 covers g2 and f1, two squares next to the white king.",
       "ja": "e3のナイトは、白キングの隣のg2とf1を押さえています。"
      },
-     "highlight": ["e3", "g2", "f1"]
+     "highlight": [
+      "e3",
+      "g2",
+      "f1"
+     ]
     },
     {
      "text": {
       "en": "Your queen on b7 aims down the long diagonal at g2, and every square in between is empty.",
       "ja": "b7のクイーンは長い斜めの筋でg2を狙っていて、間のマスはすべて空いています。"
      },
-     "highlight": ["b7", "g2"]
+     "highlight": [
+      "b7",
+      "g2"
+     ]
     }
    ],
    "steps": [
@@ -132,15 +176,28 @@
       "en": "Qg2# is checkmate. The queen checks the king from g2 and also covers f1 and h1. The king can't take the queen because your knight on e3 defends it, and White's own pawns on f2 and h2 block the last squares.",
       "ja": "Qg2#でチェックメイト。g2のクイーンがキングにチェックし、f1とh1も押さえます。e3のナイトがクイーンを守っているのでキングは取れず、残りのf2とh2は白自身のポーンでふさがっています。"
      },
-     "arrows": [["b7", "g2"], ["e3", "g2"]],
-     "highlight": ["g1"]
+     "arrows": [
+      [
+       "b7",
+       "g2"
+      ],
+      [
+       "e3",
+       "g2"
+      ]
+     ],
+     "highlight": [
+      "g1"
+     ]
     }
    ],
    "alternatives": [
     {
      "atMove": 1,
      "move": "b7h1",
-     "refutation": ["g1h1"],
+     "refutation": [
+      "g1h1"
+     ],
      "why": {
       "en": "Qh1+ is also a check, but nothing defends h1, so Kxh1 takes your queen.",
       "ja": "Qh1+もチェックですが、h1を守る駒がないので、Kxh1でクイーンを取られます。"
@@ -159,21 +216,32 @@
       "en": "The pawn on c7 is defended only by the black king.",
       "ja": "c7のポーンを守っているのは黒キングだけです。"
      },
-     "highlight": ["c7", "c8"]
+     "highlight": [
+      "c7",
+      "c8"
+     ]
     },
     {
      "text": {
       "en": "Your queen on g3 can reach c7 along the diagonal, and your knight on d5 also guards c7.",
       "ja": "g3のクイーンは斜めの筋でc7に届き、d5のナイトもc7を守っています。"
      },
-     "highlight": ["g3", "d5", "c7"]
+     "highlight": [
+      "g3",
+      "d5",
+      "c7"
+     ]
     },
     {
      "text": {
       "en": "Three squares next to the black king, b7, d7 and d8, are filled with its own pieces.",
       "ja": "黒キングの隣のb7・d7・d8は、自分の駒でふさがっています。"
      },
-     "highlight": ["b7", "d7", "d8"]
+     "highlight": [
+      "b7",
+      "d7",
+      "d8"
+     ]
     }
    ],
    "steps": [
@@ -188,15 +256,28 @@
       "en": "Qxc7# is checkmate. The queen takes the pawn with check and also covers b8. The king can't take the queen because your knight on d5 defends it, and b7, d7 and d8 are blocked by Black's own pieces.",
       "ja": "Qxc7#でチェックメイト。クイーンがポーンを取ってチェックし、b8も押さえます。d5のナイトがクイーンを守っているのでキングは取れず、b7・d7・d8は黒自身の駒でふさがっています。"
      },
-     "arrows": [["g3", "c7"], ["d5", "c7"]],
-     "highlight": ["c8"]
+     "arrows": [
+      [
+       "g3",
+       "c7"
+      ],
+      [
+       "d5",
+       "c7"
+      ]
+     ],
+     "highlight": [
+      "c8"
+     ]
     }
    ],
    "alternatives": [
     {
      "atMove": 1,
      "move": "d5f6",
-     "refutation": ["d7f6"],
+     "refutation": [
+      "d7f6"
+     ],
      "why": {
       "en": "Nxf6 saves the knight by trading it for the bishop (…Nxf6 takes back). That is not bad, but Qxc7# wins at once.",
       "ja": "Nxf6でビショップと交換すればナイトは助かります（…Nxf6で取り返されます）。悪くはありませんが、Qxc7#ならすぐに勝てます。"
@@ -215,14 +296,22 @@
       "en": "The black king on e6 has few squares. d5 and e7 are taken by its own pieces, and your pawn on e5 covers d6 and f6.",
       "ja": "e6の黒キングの逃げ場は少ないです。d5とe7は自分の駒でふさがり、e5のポーンがd6とf6を押さえています。"
      },
-     "highlight": ["e6", "e5", "d6", "f6"]
+     "highlight": [
+      "e6",
+      "e5",
+      "d6",
+      "f6"
+     ]
     },
     {
      "text": {
       "en": "Your rook on f1 looks up the open f-file all the way to f5.",
       "ja": "f1のルークは、開いたfファイルでf5まで利いています。"
      },
-     "highlight": ["f1", "f5"]
+     "highlight": [
+      "f1",
+      "f5"
+     ]
     }
    ],
    "steps": [
@@ -237,18 +326,5722 @@
       "en": "Qf5# is checkmate. The queen checks from f5 and covers d7 and f7. The king can't take the queen because your rook on f1 defends it, and it can't take the pawn on e5 because your pawn on d4 and your queen guard it.",
       "ja": "Qf5#でチェックメイト。f5のクイーンがチェックし、d7とf7も押さえます。f1のルークがクイーンを守っているのでキングは取れず、e5のポーンもd4のポーンとクイーンに守られているので取れません。"
      },
-     "arrows": [["c2", "f5"], ["f1", "f5"]],
-     "highlight": ["e6"]
+     "arrows": [
+      [
+       "c2",
+       "f5"
+      ],
+      [
+       "f1",
+       "f5"
+      ]
+     ],
+     "highlight": [
+      "e6"
+     ]
     }
    ],
    "alternatives": [
     {
      "atMove": 1,
      "move": "c1g5",
-     "refutation": ["e7g5", "c2f5", "e6e7"],
+     "refutation": [
+      "e7g5",
+      "c2f5",
+      "e6e7"
+     ],
      "why": {
       "en": "Bxg5 wins a pawn, but the bishop on e7 takes back with …Bxg5. Now e7 is empty, so Qf5+ is no longer mate: the king escapes with …Ke7.",
       "ja": "Bxg5でポーンを取ると、e7のビショップに…Bxg5と取り返されます。するとe7が空くので、Qf5+はもうメイトではなく、…Ke7で逃げられます。"
+     }
+    }
+   ]
+  },
+  "YADah": {
+   "hint": {
+    "en": "White's queen just left d2. What did that open for your queen?",
+    "ja": "白のクイーンがd2を離れました。それであなたのクイーンに何が開きましたか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on a5 now has an open diagonal all the way to e1.",
+      "ja": "a5のクイーンから、e1まで斜めの筋が開いています。"
+     },
+     "highlight": [
+      "a5",
+      "e1"
+     ]
+    },
+    {
+     "text": {
+      "en": "The white king on g1 is boxed in by its own pawns on g2 and h2.",
+      "ja": "g1の白キングは、g2とh2の自分のポーンに囲まれています。"
+     },
+     "highlight": [
+      "g1",
+      "g2",
+      "h2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's queen takes your knight on d3. But it has left d2, and that opens the diagonal from your queen on a5 to e1.",
+      "ja": "白のクイーンがd3のナイトを取りました。しかしd2を離れたことで、a5のクイーンからe1への斜めの筋が開きました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qe1# is checkmate. The queen checks along the first rank and also covers f1, f2 and h1. The pawns on g2 and h2 block the other squares, and no white piece can take the queen or block on f1.",
+      "ja": "Qe1#でチェックメイト。クイーンが1段目に沿ってチェックし、f1・f2・h1も押さえます。残りのマスはg2とh2のポーンでふさがり、クイーンを取る駒も、f1で間に入る駒もありません。"
+     },
+     "arrows": [
+      [
+       "a5",
+       "e1"
+      ]
+     ],
+     "highlight": [
+      "g1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "f6e4",
+     "refutation": [
+      "g1f1"
+     ],
+     "why": {
+      "en": "Nxe4 takes a pawn, but it misses the mate, and the king gets a free square with Kf1.",
+      "ja": "Nxe4でポーンを取るとメイトを逃し、Kf1でキングに逃げ道ができます。"
+     }
+    }
+   ]
+  },
+  "SEf25": {
+   "hint": {
+    "en": "Black's knight just moved to h8. What does that do to its own king?",
+    "ja": "黒のナイトがh8に移動しました。それで黒キングはどうなりましたか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The black king on g8 has no free squares: f7 and g7 are pawns, f8 is a rook, and the knight now sits on h8.",
+      "ja": "g8の黒キングには空いているマスがありません。f7とg7はポーン、f8はルーク、h8にはナイトが入りました。"
+     },
+     "highlight": [
+      "g8",
+      "h8"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your queen on c2 and your bishop on d3 line up on the diagonal toward h7.",
+      "ja": "c2のクイーンとd3のビショップが、h7に向かう斜めの筋に並んでいます。"
+     },
+     "highlight": [
+      "c2",
+      "d3",
+      "h7"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's knight retreats from g6 to h8. Now it fills the king's last free square, and the diagonal toward h7 is open.",
+      "ja": "黒のナイトがg6からh8に下がりました。これでキングの最後の空きマスがふさがり、h7への斜めの筋も開きました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Bxh7# is checkmate. The bishop takes the pawn with check, and your queen on c2 defends it, so the king can't take it. Every other square around the king is filled with Black's own pieces.",
+      "ja": "Bxh7#でチェックメイト。ビショップがポーンを取ってチェックし、c2のクイーンが守っているのでキングは取れません。キングの周りのほかのマスは、すべて黒自身の駒でふさがっています。"
+     },
+     "arrows": [
+      [
+       "d3",
+       "h7"
+      ],
+      [
+       "c2",
+       "h7"
+      ]
+     ],
+     "highlight": [
+      "g8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "d3c4",
+     "refutation": [
+      "d5c4"
+     ],
+     "why": {
+      "en": "Bxc4 takes a knight, but the pawn takes back with …dxc4, and you have missed mate in one.",
+      "ja": "Bxc4でナイトを取ると、…dxc4で取り返され、1手メイトも逃してしまいます。"
+     }
+    }
+   ]
+  },
+  "Rh2MN": {
+   "hint": {
+    "en": "Look at the pawn on b7. How many of your pieces attack it?",
+    "ja": "b7のポーンを見てください。あなたの駒はいくつそれを攻撃していますか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The pawn on b7 is defended only by the black king, while your queen on b3 and your bishop on f3 both attack it.",
+      "ja": "b7のポーンを守っているのは黒キングだけで、b3のクイーンとf3のビショップがどちらもそれを攻撃しています。"
+     },
+     "highlight": [
+      "b7",
+      "b3",
+      "f3"
+     ]
+    },
+    {
+     "text": {
+      "en": "The other squares around the king, c7, d7, b8 and d8, are all filled with Black's own pieces.",
+      "ja": "キングの周りのc7・d7・b8・d8は、すべて黒自身の駒でふさがっています。"
+     },
+     "highlight": [
+      "c7",
+      "d7",
+      "b8",
+      "d8"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's bishop takes your knight on e5. Black is ahead in material now, but this does nothing to protect the king.",
+      "ja": "黒のビショップがe5のナイトを取りました。黒が駒得になりましたが、キングの守りには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxb7# is checkmate. The queen takes the pawn with check, and your bishop on f3 defends it. The king has no free square, because c7, d7, b8 and d8 are filled with Black's own pieces. Bxb7# is also checkmate.",
+      "ja": "Qxb7#でチェックメイト。クイーンがポーンを取ってチェックし、f3のビショップが守っています。c7・d7・b8・d8は黒自身の駒でふさがっているので、キングに逃げ場はありません。Bxb7#でもチェックメイトです。"
+     },
+     "arrows": [
+      [
+       "b3",
+       "b7"
+      ],
+      [
+       "f3",
+       "b7"
+      ]
+     ],
+     "highlight": [
+      "c8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "e1e5",
+     "refutation": [
+      "d7c6"
+     ],
+     "why": {
+      "en": "Rxe5 takes the bishop back, but after …Bc6 the bishop blocks your diagonal to b7, and the mate is gone.",
+      "ja": "Rxe5でビショップを取り返すと、…Bc6でb7への斜めの筋をふさがれ、メイトが消えます。"
+     }
+    }
+   ]
+  },
+  "SxcK7": {
+   "hint": {
+    "en": "Look at h7. Which of your pieces attack it?",
+    "ja": "h7を見てください。どの駒がそこを攻撃していますか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on e4 and your knight on g5 both attack h7, and only the black king defends it.",
+      "ja": "e4のクイーンとg5のナイトがどちらもh7を攻撃していて、守っているのは黒キングだけです。"
+     },
+     "highlight": [
+      "e4",
+      "g5",
+      "h7"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your bishop on a2 covers g8 along its long diagonal.",
+      "ja": "a2のビショップは、長い斜めの筋でg8に利いています。"
+     },
+     "highlight": [
+      "a2",
+      "g8"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's rook takes your rook on f8 to get out of check. But it does nothing for h7.",
+      "ja": "黒のルークがf8のルークを取ってチェックから逃れました。しかしh7の守りには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxh7# is checkmate. The queen takes the pawn with check, and your knight on g5 defends it. g8 is covered by your bishop on a2, and g7 is blocked by Black's own pawn.",
+      "ja": "Qxh7#でチェックメイト。クイーンがポーンを取ってチェックし、g5のナイトが守っています。g8はa2のビショップが押さえ、g7は黒自身のポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "e4",
+       "h7"
+      ],
+      [
+       "g5",
+       "h7"
+      ]
+     ],
+     "highlight": [
+      "h8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "e4e5",
+     "refutation": [
+      "d6e5"
+     ],
+     "why": {
+      "en": "Qxe5 takes a knight, but Black's queen takes yours with …Qxe5.",
+      "ja": "Qxe5でナイトを取ると、黒のクイーンに…Qxe5でクイーンを取られます。"
+     }
+    }
+   ]
+  },
+  "wmnkn": {
+   "hint": {
+    "en": "Look at the long diagonal from your bishop on b7.",
+    "ja": "b7のビショップから伸びる長い斜めの筋を見てください。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on d5 and your bishop on b7 stand on the same long diagonal, pointing at g2.",
+      "ja": "d5のクイーンとb7のビショップが同じ長い斜めの筋に並び、g2を狙っています。"
+     },
+     "highlight": [
+      "b7",
+      "d5",
+      "g2"
+     ]
+    },
+    {
+     "text": {
+      "en": "The pawn on g2 is defended only by the white king.",
+      "ja": "g2のポーンを守っているのは白キングだけです。"
+     },
+     "highlight": [
+      "g2",
+      "g1"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's knight jumps to g4 and attacks your knight on f6. But it doesn't help defend g2.",
+      "ja": "白のナイトがg4に跳び、f6のナイトを狙っています。しかしg2の守りには役立っていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxg2# is checkmate. The queen takes the pawn with check, and your bishop on b7 defends it. From g2 the queen also covers f1 and h1, and White's own pawns block f2 and h2.",
+      "ja": "Qxg2#でチェックメイト。クイーンがポーンを取ってチェックし、b7のビショップが守っています。g2のクイーンはf1とh1も押さえ、f2とh2は白自身のポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "d5",
+       "g2"
+      ],
+      [
+       "b7",
+       "g2"
+      ]
+     ],
+     "highlight": [
+      "g1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "f6g4",
+     "refutation": [
+      "d3h7"
+     ],
+     "why": {
+      "en": "Nxg4 takes the knight, but your knight no longer guards h7: Qh7# is checkmate.",
+      "ja": "Nxg4でナイトを取ると、h7を守っていたナイトがいなくなり、Qh7#でチェックメイトされます。"
+     }
+    }
+   ]
+  },
+  "5vLPj": {
+   "hint": {
+    "en": "Look at the white king on h2. Which squares can it go to?",
+    "ja": "h2の白キングを見てください。どのマスに逃げられますか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your knight on e2 covers g1 and g3, and your pawn on f3 covers g2.",
+      "ja": "e2のナイトがg1とg3を、f3のポーンがg2を押さえています。"
+     },
+     "highlight": [
+      "e2",
+      "g1",
+      "g3",
+      "f3",
+      "g2"
+     ]
+    },
+    {
+     "text": {
+      "en": "The h-file in front of the white king is open.",
+      "ja": "白キングの前のhファイルは開いています。"
+     },
+     "highlight": [
+      "h3",
+      "h4"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White pushes the pawn to e5 and attacks your pawn on d6. It does nothing for the king.",
+      "ja": "白はポーンをe5に進め、d6のポーンを狙っています。キングの守りには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Rh4# is checkmate. The rook checks along the h-file and covers h1 and h3. Your knight covers g1 and g3, your pawn covers g2, and no white piece can take the rook or block on h3.",
+      "ja": "Rh4#でチェックメイト。ルークがhファイルに沿ってチェックし、h1とh3も押さえます。ナイトがg1とg3を、ポーンがg2を押さえていて、ルークを取る駒も、h3で間に入る駒もありません。"
+     },
+     "arrows": [
+      [
+       "f4",
+       "h4"
+      ]
+     ],
+     "highlight": [
+      "h2"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "d6e5",
+     "refutation": [
+      "h2h3"
+     ],
+     "why": {
+      "en": "dxe5 takes a pawn, but then the king steps out with Kh3, and the mate is gone.",
+      "ja": "dxe5でポーンを取ると、Kh3でキングに逃げられ、メイトが消えます。"
+     }
+    }
+   ]
+  },
+  "u8yFP": {
+   "hint": {
+    "en": "Black just took your queen. Is that rook protected?",
+    "ja": "クイーンを取られました。取ったルークは守られていますか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The black rook on e8 has no defender, and your rook on e1 attacks it.",
+      "ja": "e8の黒ルークは守られておらず、e1のルークがそれを攻撃しています。"
+     },
+     "highlight": [
+      "e8",
+      "e1"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your knight on d5 covers c7, a square next to the black king.",
+      "ja": "d5のナイトは、黒キングの隣のc7に利いています。"
+     },
+     "highlight": [
+      "d5",
+      "c7"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's rook takes your queen on e8. But nothing defends the rook, and the black king stands on the same rank.",
+      "ja": "黒のルークがe8のクイーンを取りました。しかしそのルークを守る駒はなく、黒キングも同じ段にいます。"
+     }
+    },
+    {
+     "why": {
+      "en": "Rxe8# is checkmate. The rook takes with check along the eighth rank and covers b8 and d8. Your knight on d5 covers c7, and b7 and d7 are blocked by Black's own pieces.",
+      "ja": "Rxe8#でチェックメイト。ルークが取りながら8段目に沿ってチェックし、b8とd8も押さえます。d5のナイトがc7を押さえ、b7とd7は黒自身の駒でふさがっています。"
+     },
+     "arrows": [
+      [
+       "e1",
+       "e8"
+      ]
+     ],
+     "highlight": [
+      "c8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "d5b6",
+     "refutation": [
+      "d7b6"
+     ],
+     "why": {
+      "en": "Nb6+ is a check, but the knight on d7 simply takes it.",
+      "ja": "Nb6+もチェックですが、d7のナイトに取られるだけです。"
+     }
+    }
+   ]
+  },
+  "gXbNB": {
+   "hint": {
+    "en": "Look at f7. Which of your pieces attack it?",
+    "ja": "f7を見てください。どの駒がそこを攻撃していますか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The pawn on f7 is defended only by the black king, while your queen on f4 and your knight on e5 both attack it.",
+      "ja": "f7のポーンを守っているのは黒キングだけで、f4のクイーンとe5のナイトがどちらもそれを攻撃しています。"
+     },
+     "highlight": [
+      "f7",
+      "f4",
+      "e5"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's knight goes to a6 and attacks your pawn on c5, but it does nothing for f7.",
+      "ja": "黒のナイトがa6に移動してc5のポーンを狙いますが、f7の守りには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxf7# is checkmate. The queen takes the pawn with check, and your knight on e5 defends it. The queen covers e7 and f8, the queen and knight cover d7, and the black queen blocks d8.",
+      "ja": "Qxf7#でチェックメイト。クイーンがポーンを取ってチェックし、e5のナイトが守っています。クイーンがe7とf8を、クイーンとナイトがd7を押さえ、d8は黒のクイーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "f4",
+       "f7"
+      ],
+      [
+       "e5",
+       "f7"
+      ]
+     ],
+     "highlight": [
+      "e8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "e5f7",
+     "refutation": [
+      "g6g5"
+     ],
+     "why": {
+      "en": "Nxf7 also takes the pawn, but it isn't check, and after …g5 your queen is attacked.",
+      "ja": "Nxf7でもポーンを取れますが、チェックではなく、…g5でクイーンを攻撃されます。"
+     }
+    }
+   ]
+  },
+  "yklHE": {
+   "hint": {
+    "en": "Your rooks are attacked. Before saving them, look for a check.",
+    "ja": "ルークが攻撃されています。逃げる前に、チェックを探しましょう。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on g3 and your bishop on b2 both aim at g7, and only the black king defends it.",
+      "ja": "g3のクイーンとb2のビショップがどちらもg7を狙っていて、守っているのは黒キングだけです。"
+     },
+     "highlight": [
+      "g3",
+      "b2",
+      "g7"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's knight takes your pawn on e3 and attacks both of your rooks. But it does nothing for the king.",
+      "ja": "黒のナイトがe3のポーンを取り、2つのルークを両方狙っています。しかしキングの守りには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxg7# is checkmate. The queen takes the pawn with check, and your bishop on b2 defends it. The queen also covers h7 and h8, and f7 and f8 are blocked by Black's own pieces.",
+      "ja": "Qxg7#でチェックメイト。クイーンがポーンを取ってチェックし、b2のビショップが守っています。クイーンはh7とh8も押さえ、f7とf8は黒自身の駒でふさがっています。"
+     },
+     "arrows": [
+      [
+       "g3",
+       "g7"
+      ],
+      [
+       "b2",
+       "g7"
+      ]
+     ],
+     "highlight": [
+      "g8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "b2g7",
+     "refutation": [
+      "e3f5"
+     ],
+     "why": {
+      "en": "Bxg7 takes the pawn with the bishop instead, but it isn't check, and …Nf5 attacks your queen.",
+      "ja": "代わりにBxg7でビショップで取るとチェックにならず、…Nf5でクイーンを攻撃されます。"
+     }
+    }
+   ]
+  },
+  "ste1X": {
+   "hint": {
+    "en": "The black king is boxed in by its own pieces. Find a check along the back rank.",
+    "ja": "黒キングは自分の駒に囲まれています。8段目からのチェックを探しましょう。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The black king on f8 is surrounded by its own pieces on e7, e8, f7 and g7.",
+      "ja": "f8の黒キングは、e7・e8・f7・g7の自分の駒に囲まれています。"
+     },
+     "highlight": [
+      "f8",
+      "e7",
+      "e8",
+      "f7",
+      "g7"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's king had to move to f8, its only legal move. Now its own pieces box it in.",
+      "ja": "黒キングは、許された唯一の手であるf8への移動をしました。これで自分の駒に囲まれています。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qh8# is checkmate. The queen checks along the eighth rank and covers g8. Every other square next to the king is filled with Black's own pieces, and nothing can take the queen or block on g8.",
+      "ja": "Qh8#でチェックメイト。クイーンが8段目に沿ってチェックし、g8も押さえます。キングの隣のほかのマスはすべて黒自身の駒でふさがり、クイーンを取る駒も、g8で間に入る駒もありません。"
+     },
+     "arrows": [
+      [
+       "h7",
+       "h8"
+      ]
+     ],
+     "highlight": [
+      "f8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "h7g7",
+     "refutation": [
+      "e8g7"
+     ],
+     "why": {
+      "en": "Qxg7+ also gives check, but the knight on e8 takes your queen with …Nxg7.",
+      "ja": "Qxg7+もチェックですが、e8のナイトに…Nxg7でクイーンを取られます。"
+     }
+    }
+   ]
+  },
+  "WMDtV": {
+   "hint": {
+    "en": "White's pawn attacks your rook, but it also opened a diagonal. Which one?",
+    "ja": "白のポーンがルークを狙っていますが、同時に斜めの筋も開きました。どの筋ですか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "With the pawn gone from g3, your queen on c7 has an open diagonal to h2.",
+      "ja": "g3のポーンがいなくなったので、c7のクイーンからh2まで斜めの筋が開いています。"
+     },
+     "highlight": [
+      "c7",
+      "h2"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your rook on h5 defends h2.",
+      "ja": "h5のルークがh2を守っています。"
+     },
+     "highlight": [
+      "h5",
+      "h2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White pushes the pawn from g3 to g4 and attacks your rook on h5. But that opens the diagonal from your queen to h2.",
+      "ja": "白はポーンをg3からg4に進め、h5のルークを狙っています。しかしそれでクイーンからh2への斜めの筋が開きました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxh2# is checkmate. The queen takes the pawn with check, and your rook on h5 defends it. The queen also covers g2 and h1, and f1 and f2 are blocked by White's own pieces.",
+      "ja": "Qxh2#でチェックメイト。クイーンがポーンを取ってチェックし、h5のルークが守っています。クイーンはg2とh1も押さえ、f1とf2は白自身の駒でふさがっています。"
+     },
+     "arrows": [
+      [
+       "c7",
+       "h2"
+      ],
+      [
+       "h5",
+       "h2"
+      ]
+     ],
+     "highlight": [
+      "g1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "h5h2",
+     "refutation": [
+      "c3b5"
+     ],
+     "why": {
+      "en": "Rxh2 takes the pawn with the rook instead, but it isn't mate, and Nb5 attacks your queen.",
+      "ja": "代わりにRxh2でルークで取るとメイトにならず、Nb5でクイーンを攻撃されます。"
+     }
+    }
+   ]
+  },
+  "HOc04": {
+   "hint": {
+    "en": "Your rook and bishop work together. Where can the rook check with protection?",
+    "ja": "ルークとビショップが協力できます。守られたままチェックできるマスはどこですか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your bishop on d6 covers h2 along the diagonal.",
+      "ja": "d6のビショップは、斜めの筋でh2に利いています。"
+     },
+     "highlight": [
+      "d6",
+      "h2"
+     ]
+    },
+    {
+     "text": {
+      "en": "The white king on h1 is next to its own rook on g1, so it has very few squares.",
+      "ja": "h1の白キングは隣のg1に自分のルークがいるので、逃げ場がほとんどありません。"
+     },
+     "highlight": [
+      "h1",
+      "g1"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your rook on f2 and your bishop on d6 were both giving check (a double check), so the king had to move. Kh1 was its only move.",
+      "ja": "f2のルークとd6のビショップが同時にチェックしていた（ダブルチェック）ので、キングは動くしかなく、Kh1が唯一の手でした。"
+     }
+    },
+    {
+     "why": {
+      "en": "Rh2# is checkmate. The rook checks from h2 and also covers g2. The king can't take the rook because your bishop on d6 defends it, and g1 is blocked by White's own rook.",
+      "ja": "Rh2#でチェックメイト。ルークがh2からチェックし、g2も押さえます。d6のビショップがルークを守っているのでキングは取れず、g1は白自身のルークでふさがっています。"
+     },
+     "arrows": [
+      [
+       "f2",
+       "h2"
+      ],
+      [
+       "d6",
+       "h2"
+      ]
+     ],
+     "highlight": [
+      "h1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "d6b4",
+     "refutation": [
+      "d4f2"
+     ],
+     "why": {
+      "en": "Bxb4 takes a pawn, but it leaves your rook on f2 to be taken with Bxf2.",
+      "ja": "Bxb4でポーンを取ると、f2のルークをBxf2で取られます。"
+     }
+    }
+   ]
+  },
+  "AiN8n": {
+   "hint": {
+    "en": "Your knight is already close to the white king. Can your queen join it?",
+    "ja": "ナイトはすでに白キングの近くにいます。クイーンも加われませんか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your knight on e3 covers g2, right next to the white king.",
+      "ja": "e3のナイトは、白キングのすぐ隣のg2に利いています。"
+     },
+     "highlight": [
+      "e3",
+      "g2"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your queen on d2 can reach g2 along the second rank.",
+      "ja": "d2のクイーンは、2段目に沿ってg2まで届きます。"
+     },
+     "highlight": [
+      "d2",
+      "g2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's queen takes the pawn on c6, far away from its own king.",
+      "ja": "白のクイーンがc6のポーンを取りましたが、自分のキングから遠く離れています。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxg2# is checkmate. The queen takes the pawn with check, and your knight on e3 defends it. The queen also covers g1, and h2 is blocked by White's own pawn.",
+      "ja": "Qxg2#でチェックメイト。クイーンがポーンを取ってチェックし、e3のナイトが守っています。クイーンはg1も押さえ、h2は白自身のポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "d2",
+       "g2"
+      ],
+      [
+       "e3",
+       "g2"
+      ]
+     ],
+     "highlight": [
+      "h1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "e3f1",
+     "refutation": [
+      "a1f1"
+     ],
+     "why": {
+      "en": "Nxf1 takes a rook, but after Rxf1 the mate is gone, and the engine rates the position as bad for Black.",
+      "ja": "Nxf1でルークを取ると、Rxf1のあとメイトが消え、エンジンの評価は黒が悪くなります。"
+     }
+    }
+   ]
+  },
+  "tu9UP": {
+   "hint": {
+    "en": "Black offers a queen trade. Is there something better?",
+    "ja": "黒はクイーン交換を狙っています。もっと良い手はありませんか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on h4 and your bishop on d3 both attack h7, and only the black king defends it.",
+      "ja": "h4のクイーンとd3のビショップがどちらもh7を攻撃していて、守っているのは黒キングだけです。"
+     },
+     "highlight": [
+      "h4",
+      "d3",
+      "h7"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's queen moves to f6 and attacks your queen on h4. But it does nothing to protect h7.",
+      "ja": "黒のクイーンがf6に来て、h4のクイーンを狙っています。しかしh7の守りには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxh7# is checkmate. The queen takes the pawn with check, and your bishop on d3 defends it. The queen also covers h8, and f7, g7 and f8 are blocked by Black's own pieces.",
+      "ja": "Qxh7#でチェックメイト。クイーンがポーンを取ってチェックし、d3のビショップが守っています。クイーンはh8も押さえ、f7・g7・f8は黒自身の駒でふさがっています。"
+     },
+     "arrows": [
+      [
+       "h4",
+       "h7"
+      ],
+      [
+       "d3",
+       "h7"
+      ]
+     ],
+     "highlight": [
+      "g8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "h4f6",
+     "refutation": [
+      "d7f6"
+     ],
+     "why": {
+      "en": "Qxf6 trades queens, but after …Nxf6 the chance for mate is gone.",
+      "ja": "Qxf6でクイーンを交換すると、…Nxf6のあとメイトのチャンスが消えます。"
+     }
+    }
+   ]
+  },
+  "tJAdz": {
+   "hint": {
+    "en": "The white rook on f1 has no defender. Can you take it with check?",
+    "ja": "f1の白ルークは守られていません。チェックしながら取れませんか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The white rook on f1 has no defender, and your queen on h3 attacks it.",
+      "ja": "f1の白ルークは守られておらず、h3のクイーンがそれを攻撃しています。"
+     },
+     "highlight": [
+      "f1",
+      "h3"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your bishop on e3 covers g1.",
+      "ja": "e3のビショップがg1に利いています。"
+     },
+     "highlight": [
+      "e3",
+      "g1"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your bishop on e3 was giving check, so the white king stepped to h1.",
+      "ja": "e3のビショップがチェックしていたので、白キングはh1に移動しました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxf1# is checkmate. The queen takes the rook with check along the first rank and also covers g2. Your bishop on e3 covers g1, White's own pawn on h2 blocks the king, and nothing can take the queen or block on g1.",
+      "ja": "Qxf1#でチェックメイト。クイーンがルークを取りながら1段目に沿ってチェックし、g2も押さえます。e3のビショップがg1を押さえ、h2は白自身のポーンでふさがっていて、クイーンを取る駒も、g1で間に入る駒もありません。"
+     },
+     "arrows": [
+      [
+       "h3",
+       "f1"
+      ]
+     ],
+     "highlight": [
+      "h1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "h3h2",
+     "refutation": [
+      "c2h2"
+     ],
+     "why": {
+      "en": "Qxh2+ is a check, but the rook on c2 takes your queen with Rxh2.",
+      "ja": "Qxh2+もチェックですが、c2のルークにRxh2でクイーンを取られます。"
+     }
+    }
+   ]
+  },
+  "elECu": {
+   "hint": {
+    "en": "The white king is in the corner. Which knight jump would give check?",
+    "ja": "白キングは隅にいます。チェックになるナイトの跳び方はどれですか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The white king on h1 has no free squares: its own rook is on g1, its own pawn is on h2, and your pawn on f3 covers g2.",
+      "ja": "h1の白キングには空いているマスがありません。g1は自分のルーク、h2は自分のポーンでふさがり、g2はf3のポーンが押さえています。"
+     },
+     "highlight": [
+      "h1",
+      "g1",
+      "h2",
+      "f3"
+     ]
+    },
+    {
+     "text": {
+      "en": "The white pawn on f2 has no defender, and your knight on e4 attacks it.",
+      "ja": "f2の白ポーンは守られておらず、e4のナイトがそれを攻撃しています。"
+     },
+     "highlight": [
+      "f2",
+      "e4"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's bishop takes the pawn on h6. It does nothing to help the king in the corner.",
+      "ja": "白のビショップがh6のポーンを取りました。隅のキングを助けることには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Nxf2# is checkmate. The knight takes the pawn and checks the king. A knight check can't be blocked, nothing can take the knight, and the king has no free square.",
+      "ja": "Nxf2#でチェックメイト。ナイトがポーンを取ってキングにチェックします。ナイトのチェックは間に駒を入れて防げず、ナイトを取れる駒もなく、キングにも逃げ場がありません。"
+     },
+     "arrows": [
+      [
+       "e4",
+       "f2"
+      ]
+     ],
+     "highlight": [
+      "h1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "d6c5",
+     "refutation": [
+      "g1g7"
+     ],
+     "why": {
+      "en": "dxc5 takes a pawn, but White's rook takes on g7 with check, and the mate is gone.",
+      "ja": "dxc5でポーンを取ると、白のルークにg7をチェック付きで取られ、メイトが消えます。"
+     }
+    }
+   ]
+  },
+  "H27ln": {
+   "hint": {
+    "en": "You lost your queen, but your rook and knight are still close to the white king.",
+    "ja": "クイーンを取られましたが、ルークとナイトはまだ白キングの近くにいます。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your knight on e2 covers g1.",
+      "ja": "e2のナイトがg1に利いています。"
+     },
+     "highlight": [
+      "e2",
+      "g1"
+     ]
+    },
+    {
+     "text": {
+      "en": "The white king on h1 is blocked by its own rook on h2.",
+      "ja": "h1の白キングは、h2の自分のルークでふさがれています。"
+     },
+     "highlight": [
+      "h1",
+      "h2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's rook takes your queen on f3. White is far ahead in material, but the king on h1 has almost no room.",
+      "ja": "白のルークがf3のクイーンを取りました。白は大きく駒得ですが、h1のキングにはほとんど逃げ場がありません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Rg1# is checkmate. The rook checks along the first rank and also covers g2. The king can't take it because your knight on e2 defends it, and h2 is blocked by White's own rook.",
+      "ja": "Rg1#でチェックメイト。ルークが1段目に沿ってチェックし、g2も押さえます。e2のナイトが守っているのでキングは取れず、h2は白自身のルークでふさがっています。"
+     },
+     "arrows": [
+      [
+       "g6",
+       "g1"
+      ],
+      [
+       "e2",
+       "g1"
+      ]
+     ],
+     "highlight": [
+      "h1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "e2g3",
+     "refutation": [
+      "f3g3"
+     ],
+     "why": {
+      "en": "Ng3+ is a check, but the rook simply takes the knight with Rxg3.",
+      "ja": "Ng3+もチェックですが、ルークにRxg3でナイトを取られるだけです。"
+     }
+    }
+   ]
+  },
+  "7AzTV": {
+   "hint": {
+    "en": "Your queen is attacked. Before moving it to safety, look for a check.",
+    "ja": "クイーンが攻撃されています。逃げる前に、チェックを探しましょう。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your bishop on b7 aims down the long diagonal at g2.",
+      "ja": "b7のビショップが長い斜めの筋でg2を狙っています。"
+     },
+     "highlight": [
+      "b7",
+      "g2"
+     ]
+    },
+    {
+     "text": {
+      "en": "The pawn on g2 is defended only by the white king.",
+      "ja": "g2のポーンを守っているのは白キングだけです。"
+     },
+     "highlight": [
+      "g2",
+      "g1"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White pushes the pawn to f4 and attacks both your queen on g5 and your bishop on e5. But it does nothing for g2.",
+      "ja": "白はポーンをf4に進め、g5のクイーンとe5のビショップを両方攻撃しています。しかしg2の守りには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxg2# is checkmate. The queen takes the pawn with check, and your bishop on b7 defends it. The queen also covers f2 and h1, and f1 and h2 are blocked by White's own pieces.",
+      "ja": "Qxg2#でチェックメイト。クイーンがポーンを取ってチェックし、b7のビショップが守っています。クイーンはf2とh1も押さえ、f1とh2は白自身の駒でふさがっています。"
+     },
+     "arrows": [
+      [
+       "g5",
+       "g2"
+      ],
+      [
+       "b7",
+       "g2"
+      ]
+     ],
+     "highlight": [
+      "g1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "e5c3",
+     "refutation": [
+      "f4g5"
+     ],
+     "why": {
+      "en": "Bxc3 takes a knight, but it leaves your queen attacked, and the pawn takes it with fxg5.",
+      "ja": "Bxc3でナイトを取ると、攻撃されているクイーンをそのままにすることになり、fxg5で取られます。"
+     }
+    }
+   ]
+  },
+  "j2NU7": {
+   "hint": {
+    "en": "Black's king is on the edge of the board. Which squares does it still have?",
+    "ja": "黒キングは盤の端にいます。まだ逃げられるマスはどこですか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The black king on h4 is boxed in: its own pieces are on g4, g5 and h5, and your king on f3 covers g3.",
+      "ja": "h4の黒キングは囲まれています。g4・g5・h5は自分の駒でふさがり、g3はf3のキングが押さえています。"
+     },
+     "highlight": [
+      "h4",
+      "g4",
+      "g5",
+      "h5",
+      "f3"
+     ]
+    },
+    {
+     "text": {
+      "en": "The h-file below the king is empty.",
+      "ja": "キングの下のhファイルは空いています。"
+     },
+     "highlight": [
+      "h1",
+      "h2",
+      "h3"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black pushes the pawn from g6 to g5. That takes the g5 square away from its own king.",
+      "ja": "黒はポーンをg6からg5に進めました。これで自分のキングからg5のマスを奪ってしまいました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Rh1# is checkmate. The rook checks along the h-file and covers h3. Your king covers g3, Black's own pieces block g4, g5 and h5, and no black piece can block on h2 or h3.",
+      "ja": "Rh1#でチェックメイト。ルークがhファイルに沿ってチェックし、h3も押さえます。キングがg3を押さえ、g4・g5・h5は黒自身の駒でふさがり、h2やh3で間に入れる黒の駒もありません。"
+     },
+     "arrows": [
+      [
+       "d1",
+       "h1"
+      ]
+     ],
+     "highlight": [
+      "h4"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  "T89PO": {
+   "hint": {
+    "en": "The white king is on the back rank. Can your rook reach it?",
+    "ja": "白キングは1段目にいます。ルークで届きませんか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your king on f3 covers e2, f2 and g2, so the white king on f1 can't step forward.",
+      "ja": "f3のキングがe2・f2・g2を押さえているので、f1の白キングは前に出られません。"
+     },
+     "highlight": [
+      "f3",
+      "f1"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your pawn on e3 blocks the white rook on e8 from coming back down the e-file.",
+      "ja": "e3のポーンが、e8の白ルークがeファイルを戻ってくるのをふさいでいます。"
+     },
+     "highlight": [
+      "e3",
+      "e8"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your knight on g3 was giving check, and White's knight takes it with Nxg3. But the white king is still stuck on the back rank.",
+      "ja": "g3のナイトがチェックしていたので、白はNxg3でそれを取りました。しかし白キングは1段目に閉じ込められたままです。"
+     }
+    },
+    {
+     "why": {
+      "en": "Rc1# is checkmate. The rook checks along the first rank and covers e1 and g1. Your king and pawn cover the second rank, and no white piece can block on d1 or e1.",
+      "ja": "Rc1#でチェックメイト。ルークが1段目に沿ってチェックし、e1とg1も押さえます。2段目はキングとポーンが押さえていて、d1やe1で間に入れる白の駒もありません。"
+     },
+     "arrows": [
+      [
+       "c4",
+       "c1"
+      ]
+     ],
+     "highlight": [
+      "f1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "f3g3",
+     "refutation": [
+      "h5h6"
+     ],
+     "why": {
+      "en": "Kxg3 takes the knight back, but it isn't mate, and the engine rates the position as worse for you.",
+      "ja": "Kxg3でナイトを取り返してもメイトにはならず、エンジンの評価は黒が悪くなります。"
+     }
+    }
+   ]
+  },
+  "ctugE": {
+   "hint": {
+    "en": "Black's queen is stuck in front of its king. Is it protected?",
+    "ja": "黒のクイーンはキングの前で動けません。守られていますか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The black queen on f6 has no defender, and it is pinned: it stands between your queen on g5 and the black king on d8.",
+      "ja": "f6の黒クイーンは守られておらず、g5のクイーンとd8の黒キングの間にいてピンされています。"
+     },
+     "highlight": [
+      "f6",
+      "g5",
+      "d8"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your rook on h7 covers the whole seventh rank, and your bishop on g6 covers e8.",
+      "ja": "h7のルークが7段目全体を、g6のビショップがe8を押さえています。"
+     },
+     "highlight": [
+      "h7",
+      "g6",
+      "e8"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's king takes your rook on d8. Now the king stands on the same diagonal as its queen and your queen on g5.",
+      "ja": "黒キングがd8のルークを取りました。これでキングは、黒クイーンやg5のクイーンと同じ斜めの筋に並んでいます。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxf6# is checkmate. The queen takes the queen with check along the diagonal. Your rook on h7 covers c7 and d7, the queen and rook cover e7, your bishop covers e8, and Black's own bishop blocks c8.",
+      "ja": "Qxf6#でチェックメイト。クイーンがクイーンを取りながら斜めにチェックします。h7のルークがc7とd7を、クイーンとルークがe7を、ビショップがe8を押さえ、c8は黒自身のビショップでふさがっています。"
+     },
+     "arrows": [
+      [
+       "g5",
+       "f6"
+      ]
+     ],
+     "highlight": [
+      "d8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "g5c5",
+     "refutation": [
+      "f6g6"
+     ],
+     "why": {
+      "en": "Qxc5 takes a pawn, but it frees Black's queen, which takes your bishop with check: …Qxg6+.",
+      "ja": "Qxc5でポーンを取ると黒のクイーンのピンが外れ、…Qxg6+でビショップをチェック付きで取られます。"
+     }
+    }
+   ]
+  },
+  "AuKUZ": {
+   "hint": {
+    "en": "Black's knight just left d5. Which line did that open?",
+    "ja": "黒のナイトがd5を離れました。どの筋が開きましたか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on e4 and your bishop on g2 stand on the long diagonal toward b7.",
+      "ja": "e4のクイーンとg2のビショップが、b7に向かう長い斜めの筋に並んでいます。"
+     },
+     "highlight": [
+      "e4",
+      "g2",
+      "b7"
+     ]
+    },
+    {
+     "text": {
+      "en": "The pawn on b7 is defended only by the black king on b8.",
+      "ja": "b7のポーンを守っているのは、b8の黒キングだけです。"
+     },
+     "highlight": [
+      "b7",
+      "b8"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's knight leaves d5 for b6. That opens the long diagonal from your queen on e4 to b7.",
+      "ja": "黒のナイトがd5からb6に移動しました。これでe4のクイーンからb7への長い斜めの筋が開きました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxb7# is checkmate. The queen takes the pawn with check, and your bishop on g2 defends it from behind. The queen covers a7, a8 and c8, and c7 is blocked by Black's own pawn.",
+      "ja": "Qxb7#でチェックメイト。クイーンがポーンを取ってチェックし、後ろのg2のビショップが守っています。クイーンがa7・a8・c8を押さえ、c7は黒自身のポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "e4",
+       "b7"
+      ],
+      [
+       "g2",
+       "b7"
+      ]
+     ],
+     "highlight": [
+      "b8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "b3b6",
+     "refutation": [
+      "c7b6"
+     ],
+     "why": {
+      "en": "Rxb6 takes a knight, but the pawn takes back with …cxb6.",
+      "ja": "Rxb6でナイトを取ると、…cxb6で取り返されます。"
+     }
+    }
+   ]
+  },
+  "7EaSS": {
+   "hint": {
+    "en": "Your queen is attacked. Look at the long diagonal from your bishop on a8.",
+    "ja": "クイーンが攻撃されています。a8のビショップから伸びる長い斜めの筋を見てください。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on c6 and your bishop on a8 stand on the long diagonal toward g2.",
+      "ja": "c6のクイーンとa8のビショップが、g2に向かう長い斜めの筋に並んでいます。"
+     },
+     "highlight": [
+      "c6",
+      "a8",
+      "g2"
+     ]
+    },
+    {
+     "text": {
+      "en": "The white knight on g2 is defended only by the king.",
+      "ja": "g2の白ナイトを守っているのはキングだけです。"
+     },
+     "highlight": [
+      "g2",
+      "g1"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's rook takes your rook on d6 and attacks your queen on c6.",
+      "ja": "白のルークがd6のルークを取り、c6のクイーンを攻撃しています。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxg2# is checkmate. The queen takes the knight with check, and your bishop on a8 defends it. The queen also covers f1, f2 and h1, and h2 is blocked by White's own pawn.",
+      "ja": "Qxg2#でチェックメイト。クイーンがナイトを取ってチェックし、a8のビショップが守っています。クイーンはf1・f2・h1も押さえ、h2は白自身のポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "c6",
+       "g2"
+      ],
+      [
+       "a8",
+       "g2"
+      ]
+     ],
+     "highlight": [
+      "g1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "c6d6",
+     "refutation": [
+      "d1d6"
+     ],
+     "why": {
+      "en": "Qxd6 takes the rook back, but White's queen takes yours with Qxd6+.",
+      "ja": "Qxd6でルークを取り返すと、白のクイーンにQxd6+でクイーンを取られます。"
+     }
+    }
+   ]
+  },
+  "ay6Vd": {
+   "hint": {
+    "en": "The white king is boxed in by its own pieces. Where can your rook give a protected check?",
+    "ja": "白キングは自分の駒に囲まれています。ルークが守られたままチェックできるマスはどこですか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The white king on d4 has its own bishop on c3 and its own rook on d3 right behind it.",
+      "ja": "d4の白キングのすぐ後ろには、c3の自分のビショップとd3の自分のルークがいます。"
+     },
+     "highlight": [
+      "d4",
+      "c3",
+      "d3"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your bishop on d5 covers e4 and c4, and your king on d6 covers c5 and e5.",
+      "ja": "d5のビショップがe4とc4を、d6のキングがc5とe5を押さえています。"
+     },
+     "highlight": [
+      "d5",
+      "e4",
+      "c4",
+      "d6"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your rook on e2 was giving check, and the king moved to d4. Now its own pieces block it from behind.",
+      "ja": "e2のルークがチェックしていたので、キングはd4に移動しました。これで後ろを自分の駒にふさがれています。"
+     }
+    },
+    {
+     "why": {
+      "en": "Re4# is checkmate. The rook checks from e4 and covers e3 and e5. Your bishop on d5 defends it, so the king can't take it, and every other square is covered or blocked.",
+      "ja": "Re4#でチェックメイト。ルークがe4からチェックし、e3とe5も押さえます。d5のビショップが守っているのでキングは取れず、ほかのマスもすべて押さえられているか、ふさがっています。"
+     },
+     "arrows": [
+      [
+       "e2",
+       "e4"
+      ],
+      [
+       "d5",
+       "e4"
+      ]
+     ],
+     "highlight": [
+      "d4"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  "VcCuW": {
+   "hint": {
+    "en": "White blocked your check with a pawn. Can you take it?",
+    "ja": "白はポーンでチェックを防ぎました。そのポーンを取れませんか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The pawn on g4 is defended only by the white king, and your rook on g8 also aims at g4.",
+      "ja": "g4のポーンを守っているのは白キングだけで、g8のルークもg4を狙っています。"
+     },
+     "highlight": [
+      "g4",
+      "g8",
+      "h3"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your queen on e6 was giving check, and White blocks it by pushing the pawn from g2 to g4.",
+      "ja": "e6のクイーンがチェックしていたので、白はポーンをg2からg4に進めて防ぎました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxg4# is checkmate. The queen takes the pawn with check, and your rook on g8 defends it. The queen also covers g2, g3 and h4, and h2 is blocked by White's own pawn.",
+      "ja": "Qxg4#でチェックメイト。クイーンがポーンを取ってチェックし、g8のルークが守っています。クイーンはg2・g3・h4も押さえ、h2は白自身のポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "e6",
+       "g4"
+      ],
+      [
+       "g8",
+       "g4"
+      ]
+     ],
+     "highlight": [
+      "h3"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "g8g4",
+     "refutation": [
+      "d4d5"
+     ],
+     "why": {
+      "en": "Rxg4 takes the pawn with the rook instead, but that isn't even check, and after d5 your queen is attacked.",
+      "ja": "代わりにRxg4でルークで取るとチェックにもならず、d5でクイーンを攻撃されます。"
+     }
+    }
+   ]
+  },
+  "zjIjX": {
+   "hint": {
+    "en": "The pawn on g2 can't move. Which of your pieces can take it?",
+    "ja": "g2のポーンは動けません。どの駒で取れますか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your rook on g6 pins the pawn on g2 to the white king on g1.",
+      "ja": "g6のルークが、g2のポーンをg1の白キングの前でピンしています。"
+     },
+     "highlight": [
+      "g6",
+      "g2",
+      "g1"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your queen on c6 aims down the long diagonal at g2.",
+      "ja": "c6のクイーンが長い斜めの筋でg2を狙っています。"
+     },
+     "highlight": [
+      "c6",
+      "g2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's queen moves from d4 to e3. It does nothing to defend g2.",
+      "ja": "白のクイーンがd4からe3に移動しました。g2の守りには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxg2# is checkmate. The queen takes the pawn with check, and your rook on g6 defends it. The queen also covers f1, h1 and h2, and f2 is blocked by White's own pawn.",
+      "ja": "Qxg2#でチェックメイト。クイーンがポーンを取ってチェックし、g6のルークが守っています。クイーンはf1・h1・h2も押さえ、f2は白自身のポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "c6",
+       "g2"
+      ],
+      [
+       "g6",
+       "g2"
+      ]
+     ],
+     "highlight": [
+      "g1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "g6g2",
+     "refutation": [
+      "g1f1"
+     ],
+     "why": {
+      "en": "Rxg2+ takes with the rook instead, but the king escapes to f1.",
+      "ja": "代わりにRxg2+でルークで取ると、キングにf1へ逃げられます。"
+     }
+    }
+   ]
+  },
+  "Xua9U": {
+   "hint": {
+    "en": "White just took your knight. Look at the long diagonal from your bishop on b7.",
+    "ja": "ナイトを取られました。b7のビショップから伸びる長い斜めの筋を見てください。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on d5 and your bishop on b7 stand on the long diagonal toward g2.",
+      "ja": "d5のクイーンとb7のビショップが、g2に向かう長い斜めの筋に並んでいます。"
+     },
+     "highlight": [
+      "d5",
+      "b7",
+      "g2"
+     ]
+    },
+    {
+     "text": {
+      "en": "The pawn on g2 is defended only by the white king.",
+      "ja": "g2のポーンを守っているのは白キングだけです。"
+     },
+     "highlight": [
+      "g2",
+      "g1"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's queen takes your knight on d2. That wins material, but it does nothing to defend g2.",
+      "ja": "白のクイーンがd2のナイトを取りました。駒得にはなりましたが、g2の守りには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxg2# is checkmate. The queen takes the pawn with check, and your bishop on b7 defends it. The queen also covers h1 and h2, and f1 and f2 are blocked by White's own pieces.",
+      "ja": "Qxg2#でチェックメイト。クイーンがポーンを取ってチェックし、b7のビショップが守っています。クイーンはh1とh2も押さえ、f1とf2は白自身の駒でふさがっています。"
+     },
+     "arrows": [
+      [
+       "d5",
+       "g2"
+      ],
+      [
+       "b7",
+       "g2"
+      ]
+     ],
+     "highlight": [
+      "g1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "d5d4",
+     "refutation": [
+      "d2d4"
+     ],
+     "why": {
+      "en": "Qxd4 takes a knight, but White's queen takes back with Qxd4.",
+      "ja": "Qxd4でナイトを取ると、白のクイーンにQxd4で取り返されます。"
+     }
+    }
+   ]
+  },
+  "l6PzY": {
+   "hint": {
+    "en": "White's pawn left e5. Which diagonal did that open for your queen?",
+    "ja": "白のポーンがe5を離れました。それでクイーンにどの斜めの筋が開きましたか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "With the pawn gone from e5, your queen on c7 has an open diagonal to h2.",
+      "ja": "e5のポーンがいなくなったので、c7のクイーンからh2まで斜めの筋が開いています。"
+     },
+     "highlight": [
+      "c7",
+      "h2"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your knight on g4 covers h2 and f2.",
+      "ja": "g4のナイトがh2とf2に利いています。"
+     },
+     "highlight": [
+      "g4",
+      "h2",
+      "f2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's pawn takes on f6. But it has left e5, and that opens the diagonal from your queen on c7 to h2.",
+      "ja": "白のポーンがf6で取りました。しかしe5を離れたことで、c7のクイーンからh2への斜めの筋が開きました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qh2# is checkmate. The queen checks from h2 and covers h1, and your knight on g4 defends it and covers f2. f1 and g2 are blocked by White's own pieces.",
+      "ja": "Qh2#でチェックメイト。クイーンがh2からチェックしてh1も押さえ、g4のナイトがクイーンを守りながらf2も押さえます。f1とg2は白自身の駒でふさがっています。"
+     },
+     "arrows": [
+      [
+       "c7",
+       "h2"
+      ],
+      [
+       "g4",
+       "h2"
+      ]
+     ],
+     "highlight": [
+      "g1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "c7c3",
+     "refutation": [
+      "b2c3"
+     ],
+     "why": {
+      "en": "Qxc3 takes a pawn, but the pawn on b2 takes your queen with bxc3.",
+      "ja": "Qxc3でポーンを取ると、b2のポーンにbxc3でクイーンを取られます。"
+     }
+    }
+   ]
+  },
+  "TQboG": {
+   "hint": {
+    "en": "Black's knight just left f6. Which diagonal did that open?",
+    "ja": "黒のナイトがf6を離れました。どの斜めの筋が開きましたか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your bishop on b2 now has an open long diagonal to g7.",
+      "ja": "b2のビショップから、g7まで長い斜めの筋が開いています。"
+     },
+     "highlight": [
+      "b2",
+      "g7"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your queen on g3 attacks g7 down the g-file, and only the black king defends it.",
+      "ja": "g3のクイーンがgファイルでg7を攻撃していて、守っているのは黒キングだけです。"
+     },
+     "highlight": [
+      "g3",
+      "g7"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's knight takes your knight on d7. But it has left f6, and that opens the long diagonal from your bishop on b2 to g7.",
+      "ja": "黒のナイトがd7のナイトを取りました。しかしf6を離れたことで、b2のビショップからg7への長い斜めの筋が開きました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxg7# is checkmate. The queen takes the pawn with check, and your bishop on b2 defends it. The queen also covers f8 and h8, and f7 and h7 are blocked by Black's own pawns.",
+      "ja": "Qxg7#でチェックメイト。クイーンがポーンを取ってチェックし、b2のビショップが守っています。クイーンはf8とh8も押さえ、f7とh7は黒自身のポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "g3",
+       "g7"
+      ],
+      [
+       "b2",
+       "g7"
+      ]
+     ],
+     "highlight": [
+      "g8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "b2g7",
+     "refutation": [
+      "b6d8"
+     ],
+     "why": {
+      "en": "Bxg7 takes the pawn with the bishop instead, but that isn't check, and after …Qd8 the mate is gone.",
+      "ja": "代わりにBxg7でビショップで取るとチェックにならず、…Qd8のあとメイトが消えます。"
+     }
+    }
+   ]
+  },
+  "PsgP6": {
+   "hint": {
+    "en": "Black blocked your check with a rook. Is that rook really safe?",
+    "ja": "黒はルークでチェックを防ぎました。そのルークは本当に安全ですか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The rook on g7 is defended only by the black king, while your queen on f7 and your pawn on h6 both attack it.",
+      "ja": "g7のルークを守っているのは黒キングだけで、f7のクイーンとh6のポーンがどちらもそれを攻撃しています。"
+     },
+     "highlight": [
+      "g7",
+      "f7",
+      "h6"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your rook on h3 defends the pawn on h6.",
+      "ja": "h3のルークがh6のポーンを守っています。"
+     },
+     "highlight": [
+      "h3",
+      "h6"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your queen on f7 was giving check, and Black blocks it with the rook on g7. That was the only legal move.",
+      "ja": "f7のクイーンがチェックしていたので、黒はg7にルークを入れて防ぎました。それが唯一の手でした。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxg7# is checkmate. The queen takes the rook with check, and your pawn on h6 defends it. The queen covers g8, the pawn on h6 is defended by your rook on h3, and g6 and h8 are blocked by Black's own pieces. hxg7# is also checkmate.",
+      "ja": "Qxg7#でチェックメイト。クイーンがルークを取ってチェックし、h6のポーンが守っています。クイーンがg8を押さえ、h6のポーンはh3のルークが守っていて、g6とh8は黒自身の駒でふさがっています。hxg7#でもチェックメイトです。"
+     },
+     "arrows": [
+      [
+       "f7",
+       "g7"
+      ],
+      [
+       "h6",
+       "g7"
+      ]
+     ],
+     "highlight": [
+      "h7"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "f7b7",
+     "refutation": [
+      "g7b7"
+     ],
+     "why": {
+      "en": "Qxb7 takes a bishop, but the rook on g7 takes your queen with …Rxb7.",
+      "ja": "Qxb7でビショップを取ると、g7のルークに…Rxb7でクイーンを取られます。"
+     }
+    }
+   ]
+  },
+  "RX6Wt": {
+   "hint": {
+    "en": "Your queen is attacked. Before moving it to safety, look for a check that your bishop supports.",
+    "ja": "クイーンが攻撃されています。逃げる前に、ビショップが支えるチェックを探しましょう。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on e5 and your bishop on d6 stand on the diagonal toward h2.",
+      "ja": "e5のクイーンとd6のビショップが、h2に向かう斜めの筋に並んでいます。"
+     },
+     "highlight": [
+      "e5",
+      "d6",
+      "h2"
+     ]
+    },
+    {
+     "text": {
+      "en": "The white king on g1 is boxed in by its own rook on f1 and its own pawns on f2 and g2.",
+      "ja": "g1の白キングは、f1の自分のルークとf2・g2の自分のポーンに囲まれています。"
+     },
+     "highlight": [
+      "g1",
+      "f1",
+      "f2",
+      "g2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's bishop moves to d4 and attacks your queen on e5. It does nothing to protect the king.",
+      "ja": "白のビショップがd4に移動し、e5のクイーンを攻撃しています。キングの守りには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qh2# is checkmate. The queen checks from h2 and covers h1, and your bishop on d6 defends it, so the king can't take it. Every other square next to the king is filled with White's own pieces.",
+      "ja": "Qh2#でチェックメイト。クイーンがh2からチェックしてh1も押さえ、d6のビショップが守っているのでキングは取れません。キングの隣のほかのマスは、すべて白自身の駒でふさがっています。"
+     },
+     "arrows": [
+      [
+       "e5",
+       "h2"
+      ],
+      [
+       "d6",
+       "h2"
+      ]
+     ],
+     "highlight": [
+      "g1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "e5d4",
+     "refutation": [
+      "c4d4"
+     ],
+     "why": {
+      "en": "Qxd4 takes the bishop, but White's queen takes back with Qxd4.",
+      "ja": "Qxd4でビショップを取ると、白のクイーンにQxd4で取り返されます。"
+     }
+    }
+   ]
+  },
+  "lOmid": {
+   "hint": {
+    "en": "Your queen is attacked. Which black piece is undefended and close to the king?",
+    "ja": "クイーンが攻撃されています。守られておらず、キングに近い黒の駒はどれですか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The black rook on e8 has no defender, and your queen on a4 attacks it along the diagonal.",
+      "ja": "e8の黒ルークは守られておらず、a4のクイーンが斜めの筋でそれを攻撃しています。"
+     },
+     "highlight": [
+      "e8",
+      "a4"
+     ]
+    },
+    {
+     "text": {
+      "en": "The black king on g8 is boxed in by its own pawns on g7 and h7.",
+      "ja": "g8の黒キングは、g7とh7の自分のポーンに囲まれています。"
+     },
+     "highlight": [
+      "g8",
+      "g7",
+      "h7"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's rook takes your knight on b4 and attacks your queen on a4.",
+      "ja": "黒のルークがb4のナイトを取り、a4のクイーンを攻撃しています。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxe8# is checkmate. The queen takes the rook with check along the back rank and covers f7, f8 and h8. Black's own pawns block g7 and h7, and nothing can block on f8.",
+      "ja": "Qxe8#でチェックメイト。クイーンがルークを取りながら8段目に沿ってチェックし、f7・f8・h8も押さえます。g7とh7は黒自身のポーンでふさがり、f8で間に入れる駒もありません。"
+     },
+     "arrows": [
+      [
+       "a4",
+       "e8"
+      ]
+     ],
+     "highlight": [
+      "g8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "a4b4",
+     "refutation": [
+      "e8b8"
+     ],
+     "why": {
+      "en": "Qxb4 takes the rook back, but it misses the mate, and the engine rates the position as only about equal.",
+      "ja": "Qxb4でルークを取り返すとメイトを逃し、エンジンの評価はほぼ互角です。"
+     }
+    }
+   ]
+  },
+  "WnTDe": {
+   "hint": {
+    "en": "Your queen is attacked. Look at f7: which of your pieces aim at it?",
+    "ja": "クイーンが攻撃されています。f7を見てください。どの駒がそこを狙っていますか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on f5 and your bishop on c4 both attack f7, and only the black king defends it.",
+      "ja": "f5のクイーンとc4のビショップがどちらもf7を攻撃していて、守っているのは黒キングだけです。"
+     },
+     "highlight": [
+      "f5",
+      "c4",
+      "f7"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your rook on e5 covers e7 and e8.",
+      "ja": "e5のルークがe7とe8に利いています。"
+     },
+     "highlight": [
+      "e5",
+      "e7",
+      "e8"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's knight jumps from h5 to g3 and attacks your queen on f5. But it does nothing for f7.",
+      "ja": "黒のナイトがh5からg3に跳び、f5のクイーンを攻撃しています。しかしf7の守りには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxf7# is checkmate. The queen takes the pawn with check, and your bishop on c4 defends it. The queen and your rook on e5 cover e7 and e8, the queen covers g8, and Black's own bishop blocks g7.",
+      "ja": "Qxf7#でチェックメイト。クイーンがポーンを取ってチェックし、c4のビショップが守っています。クイーンとe5のルークがe7とe8を、クイーンがg8を押さえ、g7は黒自身のビショップでふさがっています。"
+     },
+     "arrows": [
+      [
+       "f5",
+       "f7"
+      ],
+      [
+       "c4",
+       "f7"
+      ]
+     ],
+     "highlight": [
+      "f8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "f5f4",
+     "refutation": [
+      "g5f4"
+     ],
+     "why": {
+      "en": "Qxf4 takes a pawn, but the pawn on g5 takes your queen with …gxf4.",
+      "ja": "Qxf4でポーンを取ると、g5のポーンに…gxf4でクイーンを取られます。"
+     }
+    }
+   ]
+  },
+  "eqZAL": {
+   "hint": {
+    "en": "Your knight and bishop are attacked. Which white piece is undefended near the king?",
+    "ja": "ナイトとビショップが攻撃されています。キングの近くで守られていない白の駒はどれですか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The white rook on f1 has no defender, and your queen on a6 attacks it along the diagonal.",
+      "ja": "f1の白ルークは守られておらず、a6のクイーンが斜めの筋でそれを攻撃しています。"
+     },
+     "highlight": [
+      "f1",
+      "a6"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your bishop on c5 covers g1.",
+      "ja": "c5のビショップがg1に利いています。"
+     },
+     "highlight": [
+      "c5",
+      "g1"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White pushes the pawn to b4 and attacks both your knight on a5 and your bishop on c5. But the rook on f1 is left without a defender.",
+      "ja": "白はポーンをb4に進め、a5のナイトとc5のビショップを両方攻撃しています。しかしf1のルークは守られていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxf1# is checkmate. The queen takes the rook with check along the first rank and covers g2. Your bishop on c5 also covers g1, White's own pawn blocks h2, and nothing can block on g1.",
+      "ja": "Qxf1#でチェックメイト。クイーンがルークを取りながら1段目に沿ってチェックし、g2も押さえます。c5のビショップもg1に利いていて、h2は白自身のポーンでふさがり、g1で間に入れる駒もありません。"
+     },
+     "arrows": [
+      [
+       "a6",
+       "f1"
+      ]
+     ],
+     "highlight": [
+      "h1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "c5b4",
+     "refutation": [
+      "c3e2"
+     ],
+     "why": {
+      "en": "Bxb4 takes a pawn, but it misses the mate.",
+      "ja": "Bxb4でポーンを取れますが、メイトを逃してしまいます。"
+     }
+    }
+   ]
+  },
+  "i0VSf": {
+   "hint": {
+    "en": "The h-file is open. Which of your pieces covers the corner square h8?",
+    "ja": "hファイルが開いています。隅のh8に利いている駒はどれですか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your rook on h3 has an open h-file all the way to h8.",
+      "ja": "h3のルークから、h8までhファイルが開いています。"
+     },
+     "highlight": [
+      "h3",
+      "h8"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your bishop on b2 covers the long diagonal up to h8, including g7.",
+      "ja": "b2のビショップが、g7を含めてh8までの長い斜めの筋に利いています。"
+     },
+     "highlight": [
+      "b2",
+      "g7",
+      "h8"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's bishop takes your knight on b5. It wins material, but it does nothing for the black king.",
+      "ja": "黒のビショップがb5のナイトを取りました。駒得にはなりましたが、黒キングの守りには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Rh8# is checkmate. The rook checks from h8 and covers h7, and your bishop on b2 defends it and covers g7. Black's own pawn and rook block f7 and f8.",
+      "ja": "Rh8#でチェックメイト。ルークがh8からチェックしてh7も押さえ、b2のビショップがルークを守りながらg7も押さえます。f7とf8は黒自身のポーンとルークでふさがっています。"
+     },
+     "arrows": [
+      [
+       "h3",
+       "h8"
+      ],
+      [
+       "b2",
+       "h8"
+      ]
+     ],
+     "highlight": [
+      "g8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "c4b5",
+     "refutation": [
+      "e8g7"
+     ],
+     "why": {
+      "en": "cxb5 takes the bishop back, but after …Ng7 the knight blocks your bishop's diagonal, and the mate is gone.",
+      "ja": "cxb5でビショップを取り返すと、…Ng7でビショップの斜めの筋をふさがれ、メイトが消えます。"
+     }
+    }
+   ]
+  },
+  "XEbGi": {
+   "hint": {
+    "en": "Your queen is attacked. Is there a check it can give with support?",
+    "ja": "クイーンが攻撃されています。支えのあるチェックはできませんか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on d3 and your bishop on c2 stand on the diagonal toward h7.",
+      "ja": "d3のクイーンとc2のビショップが、h7に向かう斜めの筋に並んでいます。"
+     },
+     "highlight": [
+      "d3",
+      "c2",
+      "h7"
+     ]
+    },
+    {
+     "text": {
+      "en": "The black king on h8 is boxed in by its own pawn on g7 and its own knight on g8.",
+      "ja": "h8の黒キングは、g7の自分のポーンとg8の自分のナイトに囲まれています。"
+     },
+     "highlight": [
+      "h8",
+      "g7",
+      "g8"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black pushes the pawn to c4 and attacks your queen on d3.",
+      "ja": "黒はポーンをc4に進め、d3のクイーンを攻撃しています。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qh7# is checkmate. The queen checks from h7, and your bishop on c2 defends it, so the king can't take it. The king's other squares are filled with Black's own pieces.",
+      "ja": "Qh7#でチェックメイト。クイーンがh7からチェックし、c2のビショップが守っているのでキングは取れません。キングのほかのマスは黒自身の駒でふさがっています。"
+     },
+     "arrows": [
+      [
+       "d3",
+       "h7"
+      ],
+      [
+       "c2",
+       "h7"
+      ]
+     ],
+     "highlight": [
+      "h8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "d3c4",
+     "refutation": [
+      "c6c4"
+     ],
+     "why": {
+      "en": "Qxc4 takes the pawn, but Black's queen takes yours with …Qxc4.",
+      "ja": "Qxc4でポーンを取ると、黒のクイーンに…Qxc4でクイーンを取られます。"
+     }
+    }
+   ]
+  },
+  "VoDMh": {
+   "hint": {
+    "en": "The black king is stuck behind its pawns. Look at the back rank.",
+    "ja": "黒キングはポーンの後ろで動けません。8段目を見てください。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The black king on g8 is boxed in by its own pawns on f7 and g7.",
+      "ja": "g8の黒キングは、f7とg7の自分のポーンに囲まれています。"
+     },
+     "highlight": [
+      "g8",
+      "f7",
+      "g7"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your bishop on d3 covers h7, the king's only other way out.",
+      "ja": "d3のビショップが、キングのもう1つの逃げ道であるh7を押さえています。"
+     },
+     "highlight": [
+      "d3",
+      "h7"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's rook takes the pawn on a4. It does nothing to guard the back rank.",
+      "ja": "黒のルークがa4のポーンを取りました。8段目の守りには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Rc8# is checkmate. The rook checks along the back rank and covers f8 and h8. Your bishop covers h7, Black's own pawns block f7 and g7, and no black piece can block in between.",
+      "ja": "Rc8#でチェックメイト。ルークが8段目に沿ってチェックし、f8とh8も押さえます。ビショップがh7を押さえ、f7とg7は黒自身のポーンでふさがり、間に入れる黒の駒もありません。"
+     },
+     "arrows": [
+      [
+       "c7",
+       "c8"
+      ]
+     ],
+     "highlight": [
+      "g8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "c7f7",
+     "refutation": [
+      "g8f7"
+     ],
+     "why": {
+      "en": "Rxf7 takes a pawn, but the king takes your rook with …Kxf7.",
+      "ja": "Rxf7でポーンを取ると、キングに…Kxf7でルークを取られます。"
+     }
+    }
+   ]
+  },
+  "yOSkj": {
+   "hint": {
+    "en": "Black threatens mate on f2. Can you mate first?",
+    "ja": "黒はf2でのメイトを狙っています。先にメイトできませんか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on h3 and your rook on h1 line up on the h-file toward h7.",
+      "ja": "h3のクイーンとh1のルークが、hファイルでh7に向かって並んでいます。"
+     },
+     "highlight": [
+      "h3",
+      "h1",
+      "h7"
+     ]
+    },
+    {
+     "text": {
+      "en": "Black's queen on f7 now blocks its own king's escape square, and your pawn on e5 covers f6.",
+      "ja": "f7の黒クイーンが自分のキングの逃げ道をふさぎ、e5のポーンがf6に利いています。"
+     },
+     "highlight": [
+      "f7",
+      "e5",
+      "f6"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's queen moves to f7 and threatens mate with Qxf2#. But it also takes f7 away from its own king.",
+      "ja": "黒のクイーンがf7に移動し、Qxf2#のメイトを狙っています。しかし同時に、自分のキングからf7のマスを奪ってしまいました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxh7# is checkmate. The queen takes the pawn with check, and your rook on h1 defends it. The queen covers g8, h8 and h6, your pawn covers f6, and Black's own pieces block f7, f8 and g6.",
+      "ja": "Qxh7#でチェックメイト。クイーンがポーンを取ってチェックし、h1のルークが守っています。クイーンがg8・h8・h6を、ポーンがf6を押さえ、f7・f8・g6は黒自身の駒でふさがっています。"
+     },
+     "arrows": [
+      [
+       "h3",
+       "h7"
+      ],
+      [
+       "h1",
+       "h7"
+      ]
+     ],
+     "highlight": [
+      "g7"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "h3e6",
+     "refutation": [
+      "f7f2"
+     ],
+     "why": {
+      "en": "Qxe6 takes a pawn, but it ignores Black's threat: …Qxf2# is checkmate.",
+      "ja": "Qxe6でポーンを取ると黒の狙いを放置することになり、…Qxf2#でチェックメイトされます。"
+     }
+    }
+   ]
+  },
+  "s7quZ": {
+   "hint": {
+    "en": "White just took your knight. Look at the diagonal from your queen toward h2.",
+    "ja": "ナイトを取られました。クイーンからh2に向かう斜めの筋を見てください。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on c7 has an open diagonal to h2.",
+      "ja": "c7のクイーンから、h2まで斜めの筋が開いています。"
+     },
+     "highlight": [
+      "c7",
+      "h2"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your knight on g4 covers h2 and f2.",
+      "ja": "g4のナイトがh2とf2に利いています。"
+     },
+     "highlight": [
+      "g4",
+      "h2",
+      "f2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's bishop takes your knight on f6. It does nothing to protect h2.",
+      "ja": "白のビショップがf6のナイトを取りました。h2の守りには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxh2# is checkmate. The queen takes the pawn with check and covers h1, and your knight on g4 defends it and covers f2. White's own rook and pawn block f1 and g2.",
+      "ja": "Qxh2#でチェックメイト。クイーンがポーンを取ってチェックしh1も押さえ、g4のナイトがクイーンを守りながらf2も押さえます。f1とg2は白自身のルークとポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "c7",
+       "h2"
+      ],
+      [
+       "g4",
+       "h2"
+      ]
+     ],
+     "highlight": [
+      "g1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "g4f6",
+     "refutation": [
+      "c2c4"
+     ],
+     "why": {
+      "en": "Nxf6 takes the bishop back, but your knight leaves g4, and the mate is gone.",
+      "ja": "Nxf6でビショップを取り返すと、ナイトがg4を離れてメイトが消えます。"
+     }
+    }
+   ]
+  },
+  "9IkBG": {
+   "hint": {
+    "en": "Your queen is attacked. Look down the h-file.",
+    "ja": "クイーンが攻撃されています。hファイルを見てください。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on h6 has an open h-file down to h2.",
+      "ja": "h6のクイーンから、h2までhファイルが開いています。"
+     },
+     "highlight": [
+      "h6",
+      "h2"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your knight on g4 covers h2 and f2.",
+      "ja": "g4のナイトがh2とf2に利いています。"
+     },
+     "highlight": [
+      "g4",
+      "h2",
+      "f2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's knight takes the pawn on f5 and attacks your queen on h6.",
+      "ja": "白のナイトがf5のポーンを取り、h6のクイーンを攻撃しています。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxh2# is checkmate. The queen takes the pawn with check and covers h1, and your knight on g4 defends it and covers f2. White's own rook and bishop block f1 and g2.",
+      "ja": "Qxh2#でチェックメイト。クイーンがポーンを取ってチェックしh1も押さえ、g4のナイトがクイーンを守りながらf2も押さえます。f1とg2は白自身のルークとビショップでふさがっています。"
+     },
+     "arrows": [
+      [
+       "h6",
+       "h2"
+      ],
+      [
+       "g4",
+       "h2"
+      ]
+     ],
+     "highlight": [
+      "g1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "f8f5",
+     "refutation": [
+      "h2h3"
+     ],
+     "why": {
+      "en": "Rxf5 takes the knight, but after h3 the knight on g4 is attacked and the mate is gone.",
+      "ja": "Rxf5でナイトを取ると、h3でg4のナイトを攻撃され、メイトが消えます。"
+     }
+    }
+   ]
+  },
+  "xejVJ": {
+   "hint": {
+    "en": "Your bishop is attacked. Can it give check instead of just running away?",
+    "ja": "ビショップが攻撃されています。ただ逃げるのではなく、チェックできませんか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your pawn on d7 covers c8 and e8, and your bishop on e6 defends it.",
+      "ja": "d7のポーンがc8とe8に利き、e6のビショップがそのポーンを守っています。"
+     },
+     "highlight": [
+      "d7",
+      "c8",
+      "e8",
+      "e6"
+     ]
+    },
+    {
+     "text": {
+      "en": "The black king on d8 is blocked by its own bishop on e7.",
+      "ja": "d8の黒キングは、e7の自分のビショップでふさがれています。"
+     },
+     "highlight": [
+      "d8",
+      "e7"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's rook moves to d2 and attacks your bishop on d4.",
+      "ja": "黒のルークがd2に移動し、d4のビショップを攻撃しています。"
+     }
+    },
+    {
+     "why": {
+      "en": "Bb6# is checkmate. The bishop checks along the diagonal and covers c7. Your pawn covers c8 and e8, the king can't take the pawn because your bishop on e6 defends it, and Black's own bishop blocks e7.",
+      "ja": "Bb6#でチェックメイト。ビショップが斜めにチェックし、c7も押さえます。ポーンがc8とe8を押さえ、e6のビショップが守っているのでキングはポーンを取れず、e7は黒自身のビショップでふさがっています。"
+     },
+     "arrows": [
+      [
+       "d4",
+       "b6"
+      ]
+     ],
+     "highlight": [
+      "d8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "e6a2",
+     "refutation": [
+      "d2d4"
+     ],
+     "why": {
+      "en": "Bxa2 takes a pawn, but it leaves your bishop on d4 to be taken with …Rxd4.",
+      "ja": "Bxa2でポーンを取ると、d4のビショップを…Rxd4で取られます。"
+     }
+    }
+   ]
+  },
+  "HRK9G": {
+   "hint": {
+    "en": "Black took your knight. Look at f7: which of your pieces aim at it?",
+    "ja": "ナイトを取られました。f7を見てください。どの駒がそこを狙っていますか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on b3 has an open diagonal to f7, and your bishop on g6 covers f7 too.",
+      "ja": "b3のクイーンからf7まで斜めの筋が開いていて、g6のビショップもf7に利いています。"
+     },
+     "highlight": [
+      "b3",
+      "g6",
+      "f7"
+     ]
+    },
+    {
+     "text": {
+      "en": "The black king on f8 is blocked by its own bishop on e7 and its own pawn on g7.",
+      "ja": "f8の黒キングは、e7の自分のビショップとg7の自分のポーンでふさがれています。"
+     },
+     "highlight": [
+      "f8",
+      "e7",
+      "g7"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's pawn takes your knight on g5. It wins material, but it does nothing to defend f7.",
+      "ja": "黒のポーンがg5のナイトを取りました。駒得にはなりましたが、f7の守りには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qf7# is checkmate. The queen checks from f7 and covers e8 and g8, and your bishop on g6 defends it, so the king can't take it. Black's own pieces block e7 and g7.",
+      "ja": "Qf7#でチェックメイト。クイーンがf7からチェックしてe8とg8も押さえ、g6のビショップが守っているのでキングは取れません。e7とg7は黒自身の駒でふさがっています。"
+     },
+     "arrows": [
+      [
+       "b3",
+       "f7"
+      ],
+      [
+       "g6",
+       "f7"
+      ]
+     ],
+     "highlight": [
+      "f8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "b3b7",
+     "refutation": [
+      "c8b7"
+     ],
+     "why": {
+      "en": "Qxb7 takes a pawn, but the bishop on c8 takes your queen with …Bxb7.",
+      "ja": "Qxb7でポーンを取ると、c8のビショップに…Bxb7でクイーンを取られます。"
+     }
+    }
+   ]
+  },
+  "tlSy9": {
+   "hint": {
+    "en": "White's knight just left d4. Which of your pieces got a longer reach?",
+    "ja": "白のナイトがd4を離れました。どの駒の利きが伸びましたか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your bishop on g7 now has an open long diagonal to b2.",
+      "ja": "g7のビショップから、b2まで長い斜めの筋が開いています。"
+     },
+     "highlight": [
+      "g7",
+      "b2"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your queen on b8 has an open b-file down to b2.",
+      "ja": "b8のクイーンから、b2までbファイルが開いています。"
+     },
+     "highlight": [
+      "b8",
+      "b2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's knight takes your rook on c2. But it has left d4, and that opens the long diagonal from your bishop on g7 to b2.",
+      "ja": "白のナイトがc2のルークを取りました。しかしd4を離れたことで、g7のビショップからb2への長い斜めの筋が開きました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxb2# is checkmate. The queen takes the pawn with check and covers b1, and your bishop on g7 defends it, so the king can't take it. White's own pawn blocks a2.",
+      "ja": "Qxb2#でチェックメイト。クイーンがポーンを取ってチェックしb1も押さえ、g7のビショップが守っているのでキングは取れません。a2は白自身のポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "b8",
+       "b2"
+      ],
+      [
+       "g7",
+       "b2"
+      ]
+     ],
+     "highlight": [
+      "a1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "c8c2",
+     "refutation": [
+      "d2c2"
+     ],
+     "why": {
+      "en": "Rxc2 takes the knight back, but White's queen takes your rook with Qxc2.",
+      "ja": "Rxc2でナイトを取り返すと、白のクイーンにQxc2でルークを取られます。"
+     }
+    }
+   ]
+  },
+  "wJRwp": {
+   "hint": {
+    "en": "Black's knight just left f6. Which diagonal did that open?",
+    "ja": "黒のナイトがf6を離れました。どの斜めの筋が開きましたか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on c3 now has an open diagonal to g7.",
+      "ja": "c3のクイーンから、g7まで斜めの筋が開いています。"
+     },
+     "highlight": [
+      "c3",
+      "g7"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your rook on g2 pins the pawn on g7 to the black king and defends g7.",
+      "ja": "g2のルークがg7のポーンを黒キングの前でピンしていて、g7に利いています。"
+     },
+     "highlight": [
+      "g2",
+      "g7",
+      "g8"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's knight takes your bishop on e4 and attacks your queen. But it has left f6, and that opens the diagonal from your queen to g7.",
+      "ja": "黒のナイトがe4のビショップを取り、クイーンを攻撃しています。しかしf6を離れたことで、クイーンからg7への斜めの筋が開きました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxg7# is checkmate. The queen takes the pawn with check, and your rook on g2 defends it. The queen also covers f8 and h8, and Black's own pawns block f7 and h7.",
+      "ja": "Qxg7#でチェックメイト。クイーンがポーンを取ってチェックし、g2のルークが守っています。クイーンはf8とh8も押さえ、f7とh7は黒自身のポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "c3",
+       "g7"
+      ],
+      [
+       "g2",
+       "g7"
+      ]
+     ],
+     "highlight": [
+      "g8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "g2g7",
+     "refutation": [
+      "g8f8"
+     ],
+     "why": {
+      "en": "Rxg7+ takes with the rook instead, but the king escapes to f8.",
+      "ja": "代わりにRxg7+でルークで取ると、キングにf8へ逃げられます。"
+     }
+    }
+   ]
+  },
+  "aCUM7": {
+   "hint": {
+    "en": "Look at the white king in the corner and the h-file in front of it.",
+    "ja": "隅の白キングと、その前のhファイルを見てください。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The white pawn on h4 has no defender, and your queen on e7 attacks it.",
+      "ja": "h4の白ポーンは守られておらず、e7のクイーンがそれを攻撃しています。"
+     },
+     "highlight": [
+      "h4",
+      "e7"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your pawn on f2 covers g1, and White's own pawn on g2 blocks the king.",
+      "ja": "f2のポーンがg1に利き、g2は白自身のポーンでふさがっています。"
+     },
+     "highlight": [
+      "f2",
+      "g1",
+      "g2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's queen takes the pawn on c6, far away from its own king.",
+      "ja": "白のクイーンがc6のポーンを取りましたが、自分のキングから遠く離れています。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxh4# is checkmate. The queen takes the pawn and checks down the h-file, covering h2. Your pawn covers g1, White's own pawn blocks g2, and no white piece can block on h2 or h3.",
+      "ja": "Qxh4#でチェックメイト。クイーンがポーンを取ってhファイルでチェックし、h2も押さえます。ポーンがg1を押さえ、g2は白自身のポーンでふさがり、h2やh3で間に入れる白の駒もありません。"
+     },
+     "arrows": [
+      [
+       "e7",
+       "h4"
+      ]
+     ],
+     "highlight": [
+      "h1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "e7e4",
+     "refutation": [
+      "c6e4"
+     ],
+     "why": {
+      "en": "Qxe4 takes a pawn, but White's queen takes yours with Qxe4.",
+      "ja": "Qxe4でポーンを取ると、白のクイーンにQxe4でクイーンを取られます。"
+     }
+    }
+   ]
+  },
+  "6GiGm": {
+   "hint": {
+    "en": "The white king is completely surrounded by its own pieces. Which piece can check it anyway?",
+    "ja": "白キングは自分の駒に完全に囲まれています。それでもチェックできる駒はどれですか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The white king on h1 has no free squares: its own rook is on g1 and its own pawns are on g2 and h2.",
+      "ja": "h1の白キングには空いているマスがありません。g1は自分のルーク、g2とh2は自分のポーンでふさがっています。"
+     },
+     "highlight": [
+      "h1",
+      "g1",
+      "g2",
+      "h2"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your knight on h3 can jump to f2, and no white piece covers f2.",
+      "ja": "h3のナイトはf2に跳べて、f2に利いている白の駒はありません。"
+     },
+     "highlight": [
+      "h3",
+      "f2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your queen on g1 was giving check, and White's rook takes it. Now the rook sits on g1 and fills the king's last free square.",
+      "ja": "g1のクイーンがチェックしていたので、白のルークがそれを取りました。これでルークがg1に入り、キングの最後の空きマスをふさいでいます。"
+     }
+    },
+    {
+     "why": {
+      "en": "Nf2# is checkmate. The knight checks the king, and a knight check can't be blocked. Nothing can take the knight, and the king is smothered by its own pieces.",
+      "ja": "Nf2#でチェックメイト。ナイトがキングにチェックし、ナイトのチェックは間に駒を入れて防げません。ナイトを取れる駒もなく、キングは自分の駒に囲まれて動けません（スマザードメイト）。"
+     },
+     "arrows": [
+      [
+       "h3",
+       "f2"
+      ]
+     ],
+     "highlight": [
+      "h1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "h3g1",
+     "refutation": [
+      "d1g1"
+     ],
+     "why": {
+      "en": "Nxg1 takes the rook back, but White's queen takes the knight with Qxg1, and you are down a queen for a rook.",
+      "ja": "Nxg1でルークを取り返すと、白のクイーンにQxg1でナイトを取られ、クイーンとルークの交換で損をします。"
+     }
+    }
+   ]
+  },
+  "36Syf": {
+   "hint": {
+    "en": "Look at f7. Which of your pieces attack it?",
+    "ja": "f7を見てください。どの駒がそこを攻撃していますか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on f3 and your rook on b7 both attack f7, and only the black king defends it.",
+      "ja": "f3のクイーンとb7のルークがどちらもf7を攻撃していて、守っているのは黒キングだけです。"
+     },
+     "highlight": [
+      "f3",
+      "b7",
+      "f7"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your bishop on e5 covers g7 and h8.",
+      "ja": "e5のビショップがg7とh8に利いています。"
+     },
+     "highlight": [
+      "e5",
+      "g7",
+      "h8"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's pawn takes on d4. It does nothing to defend f7.",
+      "ja": "黒のポーンがd4で取りました。f7の守りには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxf7# is checkmate. The queen takes the pawn with check, and your rook on b7 defends it. The queen covers f8, g7 and h7, and your bishop on e5 covers h8.",
+      "ja": "Qxf7#でチェックメイト。クイーンがポーンを取ってチェックし、b7のルークが守っています。クイーンがf8・g7・h7を、e5のビショップがh8を押さえています。"
+     },
+     "arrows": [
+      [
+       "f3",
+       "f7"
+      ],
+      [
+       "b7",
+       "f7"
+      ]
+     ],
+     "highlight": [
+      "g8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "b7f7",
+     "refutation": [
+      "d4c3"
+     ],
+     "why": {
+      "en": "Rxf7 takes with the rook instead, but it isn't check, and …dxc3+ hits your king.",
+      "ja": "代わりにRxf7でルークで取るとチェックにならず、…dxc3+でキングにチェックされます。"
+     }
+    }
+   ]
+  },
+  "8TS2v": {
+   "hint": {
+    "en": "Black's bishop just left c2. What did that open for your rook?",
+    "ja": "黒のビショップがc2を離れました。それでルークに何が開きましたか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your rook on c1 now has an open c-file up to c7.",
+      "ja": "c1のルークから、c7までcファイルが開いています。"
+     },
+     "highlight": [
+      "c1",
+      "c7"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your knight on a6 covers c7 and b8.",
+      "ja": "a6のナイトがc7とb8に利いています。"
+     },
+     "highlight": [
+      "a6",
+      "c7",
+      "b8"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's bishop moves from c2 to d3. But that opens the c-file for your rook on c1.",
+      "ja": "黒のビショップがc2からd3に移動しました。しかしそれでc1のルークのcファイルが開きました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Rxc7# is checkmate. The rook takes the pawn with check and covers b7 and d7, and your knight on a6 defends it and covers b8. Black's own rook blocks d8.",
+      "ja": "Rxc7#でチェックメイト。ルークがポーンを取ってチェックしb7とd7も押さえ、a6のナイトがルークを守りながらb8も押さえます。d8は黒自身のルークでふさがっています。"
+     },
+     "arrows": [
+      [
+       "c1",
+       "c7"
+      ],
+      [
+       "a6",
+       "c7"
+      ]
+     ],
+     "highlight": [
+      "c8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "a6c7",
+     "refutation": [
+      "f8b4"
+     ],
+     "why": {
+      "en": "Nxc7 takes the pawn with the knight instead, but it isn't mate, and …Bxb4+ hits your king.",
+      "ja": "代わりにNxc7でナイトで取るとメイトにならず、…Bxb4+でキングにチェックされます。"
+     }
+    }
+   ]
+  },
+  "wjP70": {
+   "hint": {
+    "en": "White's knight just left f3. Which square did it stop guarding?",
+    "ja": "白のナイトがf3を離れました。どのマスを守らなくなりましたか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on h5 and your bishop on b8 both aim at h2.",
+      "ja": "h5のクイーンとb8のビショップがどちらもh2を狙っています。"
+     },
+     "highlight": [
+      "h5",
+      "b8",
+      "h2"
+     ]
+    },
+    {
+     "text": {
+      "en": "The white king on g1 is boxed in by its own rook on f1 and its own pawns on f2 and g2.",
+      "ja": "g1の白キングは、f1の自分のルークとf2・g2の自分のポーンに囲まれています。"
+     },
+     "highlight": [
+      "g1",
+      "f1",
+      "f2",
+      "g2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's knight moves from f3 to d4. From f3 it was guarding h2; now nothing but the king defends that pawn.",
+      "ja": "白のナイトがf3からd4に移動しました。f3ではh2を守っていましたが、これでh2のポーンを守るのはキングだけです。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxh2# is checkmate. The queen takes the pawn with check and covers h1, and your bishop on b8 defends it, so the king can't take it. Every other square next to the king is filled with White's own pieces.",
+      "ja": "Qxh2#でチェックメイト。クイーンがポーンを取ってチェックしh1も押さえ、b8のビショップが守っているのでキングは取れません。キングの隣のほかのマスは、すべて白自身の駒でふさがっています。"
+     },
+     "arrows": [
+      [
+       "h5",
+       "h2"
+      ],
+      [
+       "b8",
+       "h2"
+      ]
+     ],
+     "highlight": [
+      "g1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "h5e2",
+     "refutation": [
+      "c2e2"
+     ],
+     "why": {
+      "en": "Qxe2 takes a bishop, but White's queen takes yours with Qxe2.",
+      "ja": "Qxe2でビショップを取ると、白のクイーンにQxe2でクイーンを取られます。"
+     }
+    }
+   ]
+  },
+  "Vea7j": {
+   "hint": {
+    "en": "Black's bishop took your knight. Look at the back rank instead of taking back.",
+    "ja": "ナイトを取られました。取り返す前に、8段目を見てください。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The black rook on e8 has no defender, and your rook on e1 attacks it down the open e-file.",
+      "ja": "e8の黒ルークは守られておらず、e1のルークが開いたeファイルでそれを攻撃しています。"
+     },
+     "highlight": [
+      "e8",
+      "e1"
+     ]
+    },
+    {
+     "text": {
+      "en": "The black king on g8 is boxed in by its own pawns on f7, g7 and h7.",
+      "ja": "g8の黒キングは、f7・g7・h7の自分のポーンに囲まれています。"
+     },
+     "highlight": [
+      "g8",
+      "f7",
+      "g7",
+      "h7"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's bishop takes your knight on f4. It leaves the back rank with only the rook on e8 to guard it.",
+      "ja": "黒のビショップがf4のナイトを取りました。8段目を守るのはe8のルークだけです。"
+     }
+    },
+    {
+     "why": {
+      "en": "Rxe8# is checkmate. The rook takes the rook with check along the back rank and covers f8 and h8. Black's own pawns block the king, and nothing can block on f8. This is a back-rank mate.",
+      "ja": "Rxe8#でチェックメイト。ルークがルークを取りながら8段目に沿ってチェックし、f8とh8も押さえます。キングは自分のポーンにふさがれ、f8で間に入れる駒もありません。バックランクメイトです。"
+     },
+     "arrows": [
+      [
+       "e1",
+       "e8"
+      ]
+     ],
+     "highlight": [
+      "g8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "d2f4",
+     "refutation": [
+      "e8e6"
+     ],
+     "why": {
+      "en": "Bxf4 takes the bishop back, but after …Re6 the rook leaves e8, and the mate is gone.",
+      "ja": "Bxf4でビショップを取り返すと、…Re6でルークがe8を離れ、メイトが消えます。"
+     }
+    }
+   ]
+  },
+  "M5ONu": {
+   "hint": {
+    "en": "Look at the long diagonal from your bishop on b7.",
+    "ja": "b7のビショップから伸びる長い斜めの筋を見てください。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on d5 and your bishop on b7 stand on the long diagonal toward g2.",
+      "ja": "d5のクイーンとb7のビショップが、g2に向かう長い斜めの筋に並んでいます。"
+     },
+     "highlight": [
+      "d5",
+      "b7",
+      "g2"
+     ]
+    },
+    {
+     "text": {
+      "en": "The pawn on g2 is defended only by the white king.",
+      "ja": "g2のポーンを守っているのは白キングだけです。"
+     },
+     "highlight": [
+      "g2",
+      "g1"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's pawn takes your knight on e5. It wins material, but it does nothing to defend g2.",
+      "ja": "白のポーンがe5のナイトを取りました。駒得にはなりましたが、g2の守りには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxg2# is checkmate. The queen takes the pawn with check and covers h1, and your bishop on b7 defends it. White's own pieces block f1, f2 and h2.",
+      "ja": "Qxg2#でチェックメイト。クイーンがポーンを取ってチェックしh1も押さえ、b7のビショップが守っています。f1・f2・h2は白自身の駒でふさがっています。"
+     },
+     "arrows": [
+      [
+       "d5",
+       "g2"
+      ],
+      [
+       "b7",
+       "g2"
+      ]
+     ],
+     "highlight": [
+      "g1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "d5d1",
+     "refutation": [
+      "f1d1"
+     ],
+     "why": {
+      "en": "Qxd1 trades queens, but after Rfxd1 the mate is gone.",
+      "ja": "Qxd1でクイーンを交換すると、Rfxd1のあとメイトが消えます。"
+     }
+    }
+   ]
+  },
+  "gvY27": {
+   "hint": {
+    "en": "The black king went back to e8. Which square next to it is weak?",
+    "ja": "黒キングはe8に戻りました。隣のどのマスが弱いですか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your bishop on g8 covers f7, and your queen on a2 has an open diagonal to f7.",
+      "ja": "g8のビショップがf7に利き、a2のクイーンからf7まで斜めの筋が開いています。"
+     },
+     "highlight": [
+      "g8",
+      "a2",
+      "f7"
+     ]
+    },
+    {
+     "text": {
+      "en": "The black king on e8 is boxed in by its own pieces on d7, d8 and f8.",
+      "ja": "e8の黒キングは、d7・d8・f8の自分の駒に囲まれています。"
+     },
+     "highlight": [
+      "e8",
+      "d7",
+      "d8",
+      "f8"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's king steps back from e7 to e8, next to its own pieces.",
+      "ja": "黒キングがe7からe8に戻り、自分の駒の隣に入りました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qf7# is checkmate. The queen checks from f7 and covers e7, and your bishop on g8 defends it, so the king can't take it. Black's own pieces block d7, d8 and f8.",
+      "ja": "Qf7#でチェックメイト。クイーンがf7からチェックしてe7も押さえ、g8のビショップが守っているのでキングは取れません。d7・d8・f8は黒自身の駒でふさがっています。"
+     },
+     "arrows": [
+      [
+       "a2",
+       "f7"
+      ],
+      [
+       "g8",
+       "f7"
+      ]
+     ],
+     "highlight": [
+      "e8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "a4b5",
+     "refutation": [
+      "f8b4"
+     ],
+     "why": {
+      "en": "axb5 takes a rook, but after …Bxb4+ the engine finds a forced mate for Black.",
+      "ja": "axb5でルークを取ると、…Bxb4+のあと、エンジンは黒の強制メイトを見つけています。"
+     }
+    }
+   ]
+  },
+  "UnkRO": {
+   "hint": {
+    "en": "The black king is on the h-file. Which pawn in front of it can you take with check?",
+    "ja": "黒キングはhファイルにいます。その前のどのポーンを、チェックしながら取れますか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The black pawn on h5 has no defender, and your queen on e2 attacks it.",
+      "ja": "h5の黒ポーンは守られておらず、e2のクイーンがそれを攻撃しています。"
+     },
+     "highlight": [
+      "h5",
+      "e2"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your rook on g6 covers g7, g8 and h6.",
+      "ja": "g6のルークがg7・g8・h6に利いています。"
+     },
+     "highlight": [
+      "g6",
+      "g7",
+      "g8",
+      "h6"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your rook on g6 was giving check, and the black king steps to h7.",
+      "ja": "g6のルークがチェックしていたので、黒キングはh7に移動しました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxh5# is checkmate. The queen takes the pawn with check up the h-file and covers h6 and h8. Your rook covers g7 and g8, the queen defends the rook on g6, and nothing can block on h6.",
+      "ja": "Qxh5#でチェックメイト。クイーンがポーンを取ってhファイルでチェックし、h6とh8も押さえます。ルークがg7とg8を押さえ、クイーンがg6のルークを守っていて、h6で間に入れる駒もありません。"
+     },
+     "arrows": [
+      [
+       "e2",
+       "h5"
+      ]
+     ],
+     "highlight": [
+      "h7"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "g6d6",
+     "refutation": [
+      "h3f4"
+     ],
+     "why": {
+      "en": "Rxd6 takes a pawn, but it lets the black king out, and …Nxf4 takes a pawn back.",
+      "ja": "Rxd6でポーンを取ると黒キングが自由になり、…Nxf4でポーンを取り返されます。"
+     }
+    }
+   ]
+  },
+  "nkuY2": {
+   "hint": {
+    "en": "White's knight just left h3. Which square did it stop guarding?",
+    "ja": "白のナイトがh3を離れました。どのマスを守らなくなりましたか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on h2 can reach h1 and check along the first rank.",
+      "ja": "h2のクイーンはh1に行けて、1段目に沿ってチェックできます。"
+     },
+     "highlight": [
+      "h2",
+      "h1"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your pawn on e3 covers f2, and the white king on f1 is blocked by its own rook on e2 and pawn on g2.",
+      "ja": "e3のポーンがf2に利き、f1の白キングはe2の自分のルークとg2の自分のポーンでふさがれています。"
+     },
+     "highlight": [
+      "e3",
+      "f2",
+      "f1",
+      "e2",
+      "g2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's knight moves from h3 to f4 and attacks your rook on e6. From h3 it was guarding g1; now it doesn't.",
+      "ja": "白のナイトがh3からf4に移動し、e6のルークを攻撃しています。h3ではg1を守っていましたが、もう守っていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qh1# is checkmate. The queen checks along the first rank and covers e1 and g1. Your pawn covers f2, White's own pieces block e2 and g2, and nothing can block on g1.",
+      "ja": "Qh1#でチェックメイト。クイーンが1段目に沿ってチェックし、e1とg1も押さえます。ポーンがf2を押さえ、e2とg2は白自身の駒でふさがり、g1で間に入れる駒もありません。"
+     },
+     "arrows": [
+      [
+       "h2",
+       "h1"
+      ]
+     ],
+     "highlight": [
+      "f1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "h2f4",
+     "refutation": [
+      "e2c2"
+     ],
+     "why": {
+      "en": "Qxf4 takes the knight, but it misses the mate.",
+      "ja": "Qxf4でナイトを取れますが、メイトを逃してしまいます。"
+     }
+    }
+   ]
+  },
+  "3i3h5": {
+   "hint": {
+    "en": "White took your bishop. Look at g2 and your pawn on h3.",
+    "ja": "ビショップを取られました。g2と、h3のポーンを見てください。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on c6 has an open long diagonal to g2.",
+      "ja": "c6のクイーンから、g2まで長い斜めの筋が開いています。"
+     },
+     "highlight": [
+      "c6",
+      "g2"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your pawn on h3 attacks g2.",
+      "ja": "h3のポーンがg2に利いています。"
+     },
+     "highlight": [
+      "h3",
+      "g2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's bishop takes your bishop on h5. It does nothing to defend g2.",
+      "ja": "白のビショップがh5のビショップを取りました。g2の守りには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxg2# is checkmate. The queen takes the pawn with check and covers h1 and h2, and your pawn on h3 defends it, so the king can't take it. White's own rook and pawn block f1 and f2.",
+      "ja": "Qxg2#でチェックメイト。クイーンがポーンを取ってチェックしh1とh2も押さえ、h3のポーンが守っているのでキングは取れません。f1とf2は白自身のルークとポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "c6",
+       "g2"
+      ],
+      [
+       "h3",
+       "g2"
+      ]
+     ],
+     "highlight": [
+      "g1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "f6h5",
+     "refutation": [
+      "d1g4"
+     ],
+     "why": {
+      "en": "Nxh5 takes the bishop back, but White's queen comes in with Qg4+.",
+      "ja": "Nxh5でビショップを取り返すと、白のクイーンにQg4+とチェックされます。"
+     }
+    }
+   ]
+  },
+  "k2vSv": {
+   "hint": {
+    "en": "Black took your bishop. Look at f7: which of your pieces aim at it?",
+    "ja": "ビショップを取られました。f7を見てください。どの駒がそこを狙っていますか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on f3 and your knight on g5 both attack f7, and only the black king defends it.",
+      "ja": "f3のクイーンとg5のナイトがどちらもf7を攻撃していて、守っているのは黒キングだけです。"
+     },
+     "highlight": [
+      "f3",
+      "g5",
+      "f7"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's knight takes your bishop on e3. It does nothing to defend f7.",
+      "ja": "黒のナイトがe3のビショップを取りました。f7の守りには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxf7# is checkmate. The queen takes the pawn with check, and your knight on g5 defends it. The queen covers d7, e7 and f8, and Black's own queen blocks d8.",
+      "ja": "Qxf7#でチェックメイト。クイーンがポーンを取ってチェックし、g5のナイトが守っています。クイーンがd7・e7・f8を押さえ、d8は黒自身のクイーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "f3",
+       "f7"
+      ],
+      [
+       "g5",
+       "f7"
+      ]
+     ],
+     "highlight": [
+      "e8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "f3e3",
+     "refutation": [
+      "c7c6"
+     ],
+     "why": {
+      "en": "Qxe3 takes the knight back, but it misses the mate, and the engine rates the position as about equal.",
+      "ja": "Qxe3でナイトを取り返すとメイトを逃し、エンジンの評価はほぼ互角です。"
+     }
+    }
+   ]
+  },
+  "fkT2F": {
+   "hint": {
+    "en": "Black's queen took your rook and left the back rank. Look down the d-file.",
+    "ja": "黒のクイーンがルークを取り、8段目を離れました。dファイルを見てください。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on d1 has an open d-file up to d8.",
+      "ja": "d1のクイーンから、d8までdファイルが開いています。"
+     },
+     "highlight": [
+      "d1",
+      "d8"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your bishop on b5 covers e8, and the black king on f8 is blocked by its own pieces on e7, f7 and g7.",
+      "ja": "b5のビショップがe8に利き、f8の黒キングはe7・f7・g7の自分の駒でふさがれています。"
+     },
+     "highlight": [
+      "b5",
+      "e8",
+      "f8",
+      "e7",
+      "f7",
+      "g7"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's queen takes your rook on a1 and attacks your queen on d1. But it has left the back rank.",
+      "ja": "黒のクイーンがa1のルークを取り、d1のクイーンを攻撃しています。しかし8段目を離れてしまいました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qd8# is checkmate. The queen checks along the back rank and covers e8 and g8. Your bishop on b5 also covers e8, Black's own pieces block e7, f7 and g7, and nothing can block on e8.",
+      "ja": "Qd8#でチェックメイト。クイーンが8段目に沿ってチェックし、e8とg8も押さえます。b5のビショップもe8に利き、e7・f7・g7は黒自身の駒でふさがり、e8で間に入れる駒もありません。"
+     },
+     "arrows": [
+      [
+       "d1",
+       "d8"
+      ]
+     ],
+     "highlight": [
+      "f8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "d1a1",
+     "refutation": [
+      "g7a1"
+     ],
+     "why": {
+      "en": "Qxa1 takes the queen, but the bishop on g7 takes yours back with …Bxa1.",
+      "ja": "Qxa1でクイーンを取ると、g7のビショップに…Bxa1で取り返されます。"
+     }
+    }
+   ]
+  },
+  "15nUl": {
+   "hint": {
+    "en": "Your queen is attacked. Is there a check where it is safe?",
+    "ja": "クイーンが攻撃されています。安全にチェックできるマスはありませんか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your bishop on g5 covers d8 and e7, two squares next to the black king.",
+      "ja": "g5のビショップが、黒キングの隣のd8とe7に利いています。"
+     },
+     "highlight": [
+      "g5",
+      "d8",
+      "e7"
+     ]
+    },
+    {
+     "text": {
+      "en": "The diagonal from b5 to the king on e8 is open.",
+      "ja": "b5からe8のキングまでの斜めの筋は開いています。"
+     },
+     "highlight": [
+      "b5",
+      "c6",
+      "d7",
+      "e8"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's queen takes your knight on d4 and attacks your queen on d3.",
+      "ja": "黒のクイーンがd4のナイトを取り、d3のクイーンを攻撃しています。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qb5# is checkmate. The queen checks along the diagonal and covers d7. Your bishop on g5 covers d8 and e7, Black's own pieces block f7 and f8, and nothing can block on c6 or d7.",
+      "ja": "Qb5#でチェックメイト。クイーンが斜めにチェックし、d7も押さえます。g5のビショップがd8とe7を押さえ、f7とf8は黒自身の駒でふさがり、c6やd7で間に入れる駒もありません。"
+     },
+     "arrows": [
+      [
+       "d3",
+       "b5"
+      ]
+     ],
+     "highlight": [
+      "e8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "d3d4",
+     "refutation": [
+      "f5d4"
+     ],
+     "why": {
+      "en": "Qxd4 trades queens, but after …Nxd4 you are just down a knight.",
+      "ja": "Qxd4でクイーンを交換すると、…Nxd4のあとナイト1つ損したままです。"
+     }
+    }
+   ]
+  },
+  "FElr9": {
+   "hint": {
+    "en": "White took your bishop on f6. Look at the g-file in front of the white king.",
+    "ja": "f6のビショップを取られました。白キングの前のgファイルを見てください。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your bishop on f3 covers g2 and h1.",
+      "ja": "f3のビショップがg2とh1に利いています。"
+     },
+     "highlight": [
+      "f3",
+      "g2",
+      "h1"
+     ]
+    },
+    {
+     "text": {
+      "en": "The white king on g1 is blocked by its own rook on f1 and its own pawns on f2 and h2.",
+      "ja": "g1の白キングは、f1の自分のルークとf2・h2の自分のポーンでふさがれています。"
+     },
+     "highlight": [
+      "g1",
+      "f1",
+      "f2",
+      "h2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's rook takes your bishop on f6. But your bishop on f3 still controls the squares around the white king.",
+      "ja": "白のルークがf6のビショップを取りました。しかしf3のビショップは、まだ白キングの周りのマスを押さえています。"
+     }
+    },
+    {
+     "why": {
+      "en": "Rg5# is checkmate. The rook checks down the open g-file. Your bishop on f3 covers g2 and h1, White's own pieces block f1, f2 and h2, and nothing can block on the g-file.",
+      "ja": "Rg5#でチェックメイト。ルークが開いたgファイルでチェックします。f3のビショップがg2とh1を押さえ、f1・f2・h2は白自身の駒でふさがり、gファイルで間に入れる駒もありません。"
+     },
+     "arrows": [
+      [
+       "e5",
+       "g5"
+      ]
+     ],
+     "highlight": [
+      "g1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "g7f6",
+     "refutation": [
+      "f1a1"
+     ],
+     "why": {
+      "en": "gxf6 takes the rook back, but it misses the mate.",
+      "ja": "gxf6でルークを取り返せますが、メイトを逃してしまいます。"
+     }
+    }
+   ]
+  },
+  "luNr2": {
+   "hint": {
+    "en": "The white king is on the edge, surrounded by your pieces. Which knight jump gives check?",
+    "ja": "白キングは盤の端で、あなたの駒に囲まれています。チェックになるナイトの跳び方はどれですか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your bishop on g4 covers h3 and defends the pawn on h5, and your pawn on h5 defends the bishop.",
+      "ja": "g4のビショップがh3に利いてh5のポーンを守り、h5のポーンがビショップを守っています。"
+     },
+     "highlight": [
+      "g4",
+      "h3",
+      "h5"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your king on f6 covers g5, and White's own pawn blocks g3.",
+      "ja": "f6のキングがg5を押さえ、g3は白自身のポーンでふさがっています。"
+     },
+     "highlight": [
+      "f6",
+      "g5",
+      "g3"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White pushes the pawn to b5. It does nothing for the trapped king on h4.",
+      "ja": "白はポーンをb5に進めました。h4で閉じ込められたキングには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Nf5# is checkmate. The knight checks the king, and a knight check can't be blocked. Your bishop and king defend the knight, and every square around the king is covered or blocked.",
+      "ja": "Nf5#でチェックメイト。ナイトがキングにチェックし、ナイトのチェックは間に駒を入れて防げません。ビショップとキングがナイトを守り、キングの周りのマスはすべて押さえられているか、ふさがっています。"
+     },
+     "arrows": [
+      [
+       "d6",
+       "f5"
+      ]
+     ],
+     "highlight": [
+      "h4"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "d6b5",
+     "refutation": [
+      "a5b5"
+     ],
+     "why": {
+      "en": "Nxb5 takes a pawn, but the rook takes your knight with Rxb5.",
+      "ja": "Nxb5でポーンを取ると、ルークにRxb5でナイトを取られます。"
+     }
+    }
+   ]
+  },
+  "LvU3W": {
+   "hint": {
+    "en": "White took your rook. Your queen and bishop are both close to the white king.",
+    "ja": "ルークを取られました。クイーンとビショップは、どちらも白キングの近くにいます。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your bishop on e4 covers g2 along the diagonal.",
+      "ja": "e4のビショップが、斜めの筋でg2に利いています。"
+     },
+     "highlight": [
+      "e4",
+      "g2"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your queen on g4 can reach g2 down the g-file.",
+      "ja": "g4のクイーンは、gファイルを下りてg2まで届きます。"
+     },
+     "highlight": [
+      "g4",
+      "g2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your rook on h4 was giving check, and White's pawn takes it. But the king on h2 is still exposed.",
+      "ja": "h4のルークがチェックしていたので、白のポーンがそれを取りました。しかしh2のキングはむき出しのままです。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qg2# is checkmate. The queen checks from g2 and covers g1, h1, g3 and h3, and your bishop on e4 defends it, so the king can't take it.",
+      "ja": "Qg2#でチェックメイト。クイーンがg2からチェックしてg1・h1・g3・h3を押さえ、e4のビショップが守っているのでキングは取れません。"
+     },
+     "arrows": [
+      [
+       "g4",
+       "g2"
+      ],
+      [
+       "e4",
+       "g2"
+      ]
+     ],
+     "highlight": [
+      "h2"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "g4h4",
+     "refutation": [
+      "e1h4"
+     ],
+     "why": {
+      "en": "Qxh4+ takes the pawn with check, but White's queen takes yours with Qxh4.",
+      "ja": "Qxh4+でポーンをチェック付きで取ると、白のクイーンにQxh4でクイーンを取られます。"
+     }
+    }
+   ]
+  },
+  "jbj0b": {
+   "hint": {
+    "en": "The king ran to h2. Can your queen follow with support from your bishop?",
+    "ja": "キングはh2に逃げました。ビショップに支えられたクイーンで追えませんか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your bishop on e4 covers the long diagonal to h1, including g2.",
+      "ja": "e4のビショップが、g2を含めてh1までの長い斜めの筋に利いています。"
+     },
+     "highlight": [
+      "e4",
+      "g2",
+      "h1"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your queen on d1 has an open first rank to h1.",
+      "ja": "d1のクイーンから、h1まで1段目が開いています。"
+     },
+     "highlight": [
+      "d1",
+      "h1"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your queen on d1 was giving check, and the king steps from g1 to h2.",
+      "ja": "d1のクイーンがチェックしていたので、キングはg1からh2に移動しました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qh1# is checkmate. The queen checks from h1 and covers g1 and h3, and your bishop on e4 defends it and covers g2. White's own pawn blocks g3.",
+      "ja": "Qh1#でチェックメイト。クイーンがh1からチェックしてg1とh3も押さえ、e4のビショップがクイーンを守りながらg2も押さえます。g3は白自身のポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "d1",
+       "h1"
+      ],
+      [
+       "e4",
+       "h1"
+      ]
+     ],
+     "highlight": [
+      "h2"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "d8d4",
+     "refutation": [
+      "e3e4"
+     ],
+     "why": {
+      "en": "Rxd4 takes a pawn, but White's rook takes your bishop with Rxe4.",
+      "ja": "Rxd4でポーンを取ると、白のルークにRxe4でビショップを取られます。"
+     }
+    }
+   ]
+  },
+  "4qXw1": {
+   "hint": {
+    "en": "The black king is out in the open. Which square next to it can your queen reach with support?",
+    "ja": "黒キングはむき出しです。クイーンが支えを受けて入れる、キングの隣のマスはどこですか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your pawn on h5 covers g6, and your rook on h1 defends the pawn.",
+      "ja": "h5のポーンがg6に利き、h1のルークがそのポーンを守っています。"
+     },
+     "highlight": [
+      "h5",
+      "g6",
+      "h1"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your queen on g3 has an open g-file up to g6.",
+      "ja": "g3のクイーンから、g6までgファイルが開いています。"
+     },
+     "highlight": [
+      "g3",
+      "g6"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your queen on g3 was giving check, and the black king steps from g5 to h6.",
+      "ja": "g3のクイーンがチェックしていたので、黒キングはg5からh6に移動しました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qg6# is checkmate. The queen checks from g6 and covers g5 and h7, and your pawn on h5 defends it. The king can't take the pawn because your rook on h1 defends it, and Black's own pawn blocks g7.",
+      "ja": "Qg6#でチェックメイト。クイーンがg6からチェックしてg5とh7も押さえ、h5のポーンが守っています。h1のルークがポーンを守っているのでキングはポーンも取れず、g7は黒自身のポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "g3",
+       "g6"
+      ],
+      [
+       "h5",
+       "g6"
+      ]
+     ],
+     "highlight": [
+      "h6"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "g3g7",
+     "refutation": [
+      "e7g7"
+     ],
+     "why": {
+      "en": "Qxg7+ is a check, but Black's queen takes yours with …Qxg7.",
+      "ja": "Qxg7+もチェックですが、黒のクイーンに…Qxg7でクイーンを取られます。"
+     }
+    }
+   ]
+  },
+  "ZqR3G": {
+   "hint": {
+    "en": "Black's pawn left g7 to take your knight. Look at h7.",
+    "ja": "黒のポーンがナイトを取るためにg7を離れました。h7を見てください。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on c2 and your knight on g5 both attack h7, and only the black king defends it.",
+      "ja": "c2のクイーンとg5のナイトがどちらもh7を攻撃していて、守っているのは黒キングだけです。"
+     },
+     "highlight": [
+      "c2",
+      "g5",
+      "h7"
+     ]
+    },
+    {
+     "text": {
+      "en": "The black king on g8 is blocked by its own pawn on f7 and its own rook on f8.",
+      "ja": "g8の黒キングは、f7の自分のポーンとf8の自分のルークでふさがれています。"
+     },
+     "highlight": [
+      "g8",
+      "f7",
+      "f8"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your knight on f6 was giving check, and Black's pawn takes it. Now g7 is empty and the black king has no pawn shield there.",
+      "ja": "f6のナイトがチェックしていたので、黒のポーンがそれを取りました。これでg7が空き、黒キングの前のポーンの壁がなくなりました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxh7# is checkmate. The queen takes the pawn with check and covers g7 and h8, and your knight on g5 defends it. Black's own pieces block f7 and f8.",
+      "ja": "Qxh7#でチェックメイト。クイーンがポーンを取ってチェックしg7とh8も押さえ、g5のナイトが守っています。f7とf8は黒自身の駒でふさがっています。"
+     },
+     "arrows": [
+      [
+       "c2",
+       "h7"
+      ],
+      [
+       "g5",
+       "h7"
+      ]
+     ],
+     "highlight": [
+      "g8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "c3d4",
+     "refutation": [
+      "c8c2"
+     ],
+     "why": {
+      "en": "cxd4 takes the bishop, but Black's queen takes yours with …Qxc2.",
+      "ja": "cxd4でビショップを取ると、黒のクイーンに…Qxc2でクイーンを取られます。"
+     }
+    }
+   ]
+  },
+  "WL3ln": {
+   "hint": {
+    "en": "Your queen is attacked. Is there a black piece it can take with check?",
+    "ja": "クイーンが攻撃されています。チェックしながら取れる黒の駒はありませんか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The black rook on h8 has no defender, and your queen on c3 attacks it along the long diagonal.",
+      "ja": "h8の黒ルークは守られておらず、c3のクイーンが長い斜めの筋でそれを攻撃しています。"
+     },
+     "highlight": [
+      "h8",
+      "c3"
+     ]
+    },
+    {
+     "text": {
+      "en": "The black king on f8 is blocked by its own bishop on e7 and its own pawn on f7.",
+      "ja": "f8の黒キングは、e7の自分のビショップとf7の自分のポーンでふさがれています。"
+     },
+     "highlight": [
+      "f8",
+      "e7",
+      "f7"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black pushes the pawn to b4 and attacks your queen on c3.",
+      "ja": "黒はポーンをb4に進め、c3のクイーンを攻撃しています。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxh8# is checkmate. The queen takes the rook with check along the back rank and covers e8, g8 and g7. Black's own pieces block e7 and f7, and nothing can block on g8.",
+      "ja": "Qxh8#でチェックメイト。クイーンがルークを取りながら8段目に沿ってチェックし、e8・g8・g7も押さえます。e7とf7は黒自身の駒でふさがり、g8で間に入れる駒もありません。"
+     },
+     "arrows": [
+      [
+       "c3",
+       "h8"
+      ]
+     ],
+     "highlight": [
+      "f8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "c3b4",
+     "refutation": [
+      "a5b4"
+     ],
+     "why": {
+      "en": "Qxb4 takes the pawn, but the pawn on a5 takes your queen with …axb4.",
+      "ja": "Qxb4でポーンを取ると、a5のポーンに…axb4でクイーンを取られます。"
+     }
+    }
+   ]
+  },
+  "DLkZ8": {
+   "hint": {
+    "en": "Your rook controls the d-file. Can your queen land on it with check?",
+    "ja": "ルークがdファイルを支配しています。クイーンがそのファイルでチェックできませんか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your rook on d8 has an open d-file all the way to d1.",
+      "ja": "d8のルークから、d1までdファイルが開いています。"
+     },
+     "highlight": [
+      "d8",
+      "d1"
+     ]
+    },
+    {
+     "text": {
+      "en": "The white king on c2 is blocked by its own pawns on b2 and c3.",
+      "ja": "c2の白キングは、b2とc3の自分のポーンでふさがれています。"
+     },
+     "highlight": [
+      "c2",
+      "b2",
+      "c3"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your queen on g1 was giving check, and the king steps from c1 to c2.",
+      "ja": "g1のクイーンがチェックしていたので、キングはc1からc2に移動しました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qd1# is checkmate. The queen checks from d1 and covers b1, c1, d2, d3 and b3, and your rook on d8 defends it, so the king can't take it. White's own pawns block b2 and c3.",
+      "ja": "Qd1#でチェックメイト。クイーンがd1からチェックしてb1・c1・d2・d3・b3を押さえ、d8のルークが守っているのでキングは取れません。b2とc3は白自身のポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "g1",
+       "d1"
+      ],
+      [
+       "d8",
+       "d1"
+      ]
+     ],
+     "highlight": [
+      "c2"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "g1g3",
+     "refutation": [
+      "f5f7"
+     ],
+     "why": {
+      "en": "Qxg3 grabs a pawn, but after Qf7+ the engine finds a mate for White.",
+      "ja": "Qxg3でポーンを取ると、Qf7+のあと、エンジンは白のメイトを見つけています。"
+     }
+    }
+   ]
+  },
+  "nxOKY": {
+   "hint": {
+    "en": "White's queen just left f4. What did that open for your rook?",
+    "ja": "白のクイーンがf4を離れました。それでルークに何が開きましたか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your rook on f6 now has an open f-file down to f2.",
+      "ja": "f6のルークから、f2までfファイルが開いています。"
+     },
+     "highlight": [
+      "f6",
+      "f2"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your queen on d2 attacks f2 along the second rank.",
+      "ja": "d2のクイーンが、2段目に沿ってf2を攻撃しています。"
+     },
+     "highlight": [
+      "d2",
+      "f2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's queen moves from f4 to h4 and attacks your rook on f6. But it has left the f-file, and now your rook looks straight down at f2.",
+      "ja": "白のクイーンがf4からh4に移動し、f6のルークを攻撃しています。しかしfファイルを離れたので、ルークがまっすぐf2を狙えるようになりました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxf2# is checkmate. The queen takes the pawn with check and covers e1, e2 and g1, and your rook on f6 defends it, so the king can't take it. White's own pawn blocks g2.",
+      "ja": "Qxf2#でチェックメイト。クイーンがポーンを取ってチェックしe1・e2・g1を押さえ、f6のルークが守っているのでキングは取れません。g2は白自身のポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "d2",
+       "f2"
+      ],
+      [
+       "f6",
+       "f2"
+      ]
+     ],
+     "highlight": [
+      "f1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "d7d4",
+     "refutation": [
+      "h7f7"
+     ],
+     "why": {
+      "en": "Rxd4 takes a pawn, but White's rook takes on f7 with check.",
+      "ja": "Rxd4でポーンを取ると、白のルークにf7をチェック付きで取られます。"
+     }
+    }
+   ]
+  },
+  "aZzdX": {
+   "hint": {
+    "en": "The black king walked to e4. Which file can your other rook check on?",
+    "ja": "黒キングはe4に来ました。もう1つのルークでチェックできるファイルはどれですか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your rook on f3 covers d3, e3, f4 and f5, and your king on g2 defends that rook.",
+      "ja": "f3のルークがd3・e3・f4・f5に利き、g2のキングがそのルークを守っています。"
+     },
+     "highlight": [
+      "f3",
+      "g2"
+     ]
+    },
+    {
+     "text": {
+      "en": "The black king on e4 is blocked by its own pawns on d4 and d5.",
+      "ja": "e4の黒キングは、d4とd5の自分のポーンでふさがれています。"
+     },
+     "highlight": [
+      "e4",
+      "d4",
+      "d5"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your rook on f3 was giving check, and the black king steps from d3 to e4.",
+      "ja": "f3のルークがチェックしていたので、黒キングはd3からe4に移動しました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Re7# is checkmate. The rook checks up the e-file and covers e5. Your other rook and your pawn on f2 cover every other square, the king can't take the rook on f3 because your king defends it, and nothing can block on e5 or e6.",
+      "ja": "Re7#でチェックメイト。ルークがeファイルでチェックし、e5も押さえます。ほかのマスはもう1つのルークとf2のポーンが押さえ、f3のルークはキングが守っているので取れず、e5やe6で間に入れる駒もありません。"
+     },
+     "arrows": [
+      [
+       "c7",
+       "e7"
+      ]
+     ],
+     "highlight": [
+      "e4"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "f3f4",
+     "refutation": [
+      "d2f4"
+     ],
+     "why": {
+      "en": "Rf4+ is a check, but Black's queen takes the rook with …Qxf4.",
+      "ja": "Rf4+もチェックですが、黒のクイーンに…Qxf4でルークを取られます。"
+     }
+    }
+   ]
+  },
+  "CbD5e": {
+   "hint": {
+    "en": "Black's queen just left f6. Which square did it stop guarding?",
+    "ja": "黒のクイーンがf6を離れました。どのマスを守らなくなりましたか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The black king on c8 is completely surrounded by its own pieces on b7, c7, d7, b8 and d8.",
+      "ja": "c8の黒キングは、b7・c7・d7・b8・d8の自分の駒に完全に囲まれています。"
+     },
+     "highlight": [
+      "c8",
+      "b7",
+      "c7",
+      "d7",
+      "b8",
+      "d8"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your knight on d5 can jump to e7, and no black piece covers e7 now.",
+      "ja": "d5のナイトはe7に跳べて、いまe7に利いている黒の駒はありません。"
+     },
+     "highlight": [
+      "d5",
+      "e7"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Black's queen moves from f6 to c6 and attacks your bishop and knight. But from f6 it was guarding e7; now nothing does.",
+      "ja": "黒のクイーンがf6からc6に移動し、ビショップとナイトを攻撃しています。しかしf6ではe7を守っていましたが、もう誰も守っていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Ne7# is checkmate. The knight checks the king, and a knight check can't be blocked. Nothing can take the knight, and the king is smothered by its own pieces.",
+      "ja": "Ne7#でチェックメイト。ナイトがキングにチェックし、ナイトのチェックは間に駒を入れて防げません。ナイトを取れる駒もなく、キングは自分の駒に囲まれて動けません（スマザードメイト）。"
+     },
+     "arrows": [
+      [
+       "d5",
+       "e7"
+      ]
+     ],
+     "highlight": [
+      "c8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "a8b7",
+     "refutation": [
+      "c8b7"
+     ],
+     "why": {
+      "en": "Qxb7+ is a check, but the king simply takes your queen with …Kxb7.",
+      "ja": "Qxb7+もチェックですが、キングに…Kxb7でクイーンを取られるだけです。"
+     }
+    }
+   ]
+  },
+  "tfL2j": {
+   "hint": {
+    "en": "Your knight on d7 is attacked. Can it jump away with check?",
+    "ja": "d7のナイトが攻撃されています。チェックしながら跳んで逃げられませんか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The white king on d5 is far up the board, surrounded by your pieces.",
+      "ja": "d5の白キングは盤の奥まで出てきて、あなたの駒に囲まれています。"
+     },
+     "highlight": [
+      "d5"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your bishop on c3 covers d4, e5 and f6.",
+      "ja": "c3のビショップがd4・e5・f6に利いています。"
+     },
+     "highlight": [
+      "c3",
+      "d4",
+      "e5",
+      "f6"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's rook moves to e7 and attacks your knight on d7 and your pawn on f7.",
+      "ja": "白のルークがe7に移動し、d7のナイトとf7のポーンを攻撃しています。"
+     }
+    },
+    {
+     "why": {
+      "en": "Nf6# is checkmate. The knight jumps out of the attack with check, and a knight check can't be blocked. Your bishop on c3 defends it, and your pieces cover every square around the king.",
+      "ja": "Nf6#でチェックメイト。ナイトが攻撃から逃げながらチェックし、ナイトのチェックは間に駒を入れて防げません。c3のビショップがナイトを守り、キングの周りのマスはすべてあなたの駒が押さえています。"
+     },
+     "arrows": [
+      [
+       "d7",
+       "f6"
+      ]
+     ],
+     "highlight": [
+      "d5"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  "dVfss": {
+   "hint": {
+    "en": "White took your rook. Do you still have a rook that can reach the back rank?",
+    "ja": "ルークを取られました。まだ1段目に届くルークはありませんか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The white rook on c1 has no defender, and your rook on c8 attacks it down the open c-file.",
+      "ja": "c1の白ルークは守られておらず、c8のルークが開いたcファイルでそれを攻撃しています。"
+     },
+     "highlight": [
+      "c1",
+      "c8"
+     ]
+    },
+    {
+     "text": {
+      "en": "The white king on a1 is blocked by its own pawns on a2 and b2, and your queen on d3 covers b1.",
+      "ja": "a1の白キングはa2とb2の自分のポーンでふさがれ、d3のクイーンがb1に利いています。"
+     },
+     "highlight": [
+      "a1",
+      "a2",
+      "b2",
+      "d3",
+      "b1"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your rook on c1 was giving check, and White's rook takes it. But now that rook on c1 has no defender.",
+      "ja": "c1のルークがチェックしていたので、白のルークがそれを取りました。しかしc1に来たルークを守る駒はありません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Rxc1# is checkmate. The rook takes the rook with check along the first rank. Your queen and rook cover b1, White's own pawns block a2 and b2, and nothing can block on b1. This is a back-rank mate.",
+      "ja": "Rxc1#でチェックメイト。ルークがルークを取りながら1段目に沿ってチェックします。クイーンとルークがb1を押さえ、a2とb2は白自身のポーンでふさがり、b1で間に入れる駒もありません。バックランクメイトです。"
+     },
+     "arrows": [
+      [
+       "c8",
+       "c1"
+      ]
+     ],
+     "highlight": [
+      "a1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "d3a3",
+     "refutation": [
+      "c1c8"
+     ],
+     "why": {
+      "en": "Qxa3 takes the queen, but White's rook takes yours on c8 with check.",
+      "ja": "Qxa3でクイーンを取ると、白のルークにc8のルークをチェック付きで取られます。"
+     }
+    }
+   ]
+  },
+  "ucfqn": {
+   "hint": {
+    "en": "The black king took your rook. Look at the diagonal from your bishop on d3.",
+    "ja": "黒キングがルークを取りました。d3のビショップから伸びる斜めの筋を見てください。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your bishop on d3 covers h7 and g6.",
+      "ja": "d3のビショップがh7とg6に利いています。"
+     },
+     "highlight": [
+      "d3",
+      "h7",
+      "g6"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your queen on h4 has an open h-file up to h7.",
+      "ja": "h4のクイーンから、h7までhファイルが開いています。"
+     },
+     "highlight": [
+      "h4",
+      "h7"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your rook on g7 was giving check, and the black king takes it. Now the king stands on g7, next to its own pawn on f6 and rook on f8.",
+      "ja": "g7のルークがチェックしていたので、黒キングがそれを取りました。これでキングはg7に出て、f6の自分のポーンとf8の自分のルークの隣にいます。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qh7# is checkmate. The queen checks from h7 and covers f7, g8, h8, h6 and g6, and your bishop on d3 defends it, so the king can't take it. Black's own pieces block f6 and f8.",
+      "ja": "Qh7#でチェックメイト。クイーンがh7からチェックしてf7・g8・h8・h6・g6を押さえ、d3のビショップが守っているのでキングは取れません。f6とf8は黒自身の駒でふさがっています。"
+     },
+     "arrows": [
+      [
+       "h4",
+       "h7"
+      ],
+      [
+       "d3",
+       "h7"
+      ]
+     ],
+     "highlight": [
+      "g7"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "h4f6",
+     "refutation": [
+      "f8f6"
+     ],
+     "why": {
+      "en": "Qxf6+ is a check, but the rook on f8 takes your queen with …Rxf6.",
+      "ja": "Qxf6+もチェックですが、f8のルークに…Rxf6でクイーンを取られます。"
+     }
+    }
+   ]
+  },
+  "GJzRj": {
+   "hint": {
+    "en": "The black king stepped to g8. Your pawn on g6 is close to it. How can it help?",
+    "ja": "黒キングはg8に移動しました。g6のポーンがすぐ近くにいます。どう役立ちますか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your pawn on g6 covers f7 and h7.",
+      "ja": "g6のポーンがf7とh7に利いています。"
+     },
+     "highlight": [
+      "g6",
+      "f7",
+      "h7"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your queen on h2 has an open h-file up to h7.",
+      "ja": "h2のクイーンから、h7までhファイルが開いています。"
+     },
+     "highlight": [
+      "h2",
+      "h7"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your queen on h2 was giving check, and the black king steps from h8 to g8.",
+      "ja": "h2のクイーンがチェックしていたので、黒キングはh8からg8に移動しました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qh7# is checkmate. The queen checks from h7 and covers h8, and your pawn on g6 defends it and covers f7. Black's own pieces block f8 and g7.",
+      "ja": "Qh7#でチェックメイト。クイーンがh7からチェックしてh8も押さえ、g6のポーンがクイーンを守りながらf7も押さえます。f8とg7は黒自身の駒でふさがっています。"
+     },
+     "arrows": [
+      [
+       "h2",
+       "h7"
+      ],
+      [
+       "g6",
+       "h7"
+      ]
+     ],
+     "highlight": [
+      "g8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "d4e5",
+     "refutation": [
+      "d8c7"
+     ],
+     "why": {
+      "en": "dxe5 takes a pawn, but it misses the mate, and …Qc7+ checks your king.",
+      "ja": "dxe5でポーンを取るとメイトを逃し、…Qc7+でキングにチェックされます。"
+     }
+    }
+   ]
+  },
+  "Lr38v": {
+   "hint": {
+    "en": "Your queen is attacked. Is there a check it can give with support from your bishop?",
+    "ja": "クイーンが攻撃されています。ビショップに支えられたチェックはできませんか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on g3 and your bishop on d6 stand on the diagonal toward h2.",
+      "ja": "g3のクイーンとd6のビショップが、h2に向かう斜めの筋に並んでいます。"
+     },
+     "highlight": [
+      "g3",
+      "d6",
+      "h2"
+     ]
+    },
+    {
+     "text": {
+      "en": "The white king on h1 is blocked by its own pawn on g2.",
+      "ja": "h1の白キングは、g2の自分のポーンでふさがれています。"
+     },
+     "highlight": [
+      "h1",
+      "g2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's queen takes your rook on f3 and offers a queen trade.",
+      "ja": "白のクイーンがf3のルークを取り、クイーン交換を迫っています。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qh2# is checkmate. The queen checks from h2 and covers g1, and your bishop on d6 defends it, so the king can't take it. White's own pawn blocks g2.",
+      "ja": "Qh2#でチェックメイト。クイーンがh2からチェックしてg1も押さえ、d6のビショップが守っているのでキングは取れません。g2は白自身のポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "g3",
+       "h2"
+      ],
+      [
+       "d6",
+       "h2"
+      ]
+     ],
+     "highlight": [
+      "h1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "g3f3",
+     "refutation": [
+      "g2f3"
+     ],
+     "why": {
+      "en": "Qxf3 trades queens, but after gxf3 the mate is gone.",
+      "ja": "Qxf3でクイーンを交換すると、gxf3のあとメイトが消えます。"
+     }
+    }
+   ]
+  },
+  "A3FeR": {
+   "hint": {
+    "en": "The black king took your rook. Which square next to it can your queen reach with support?",
+    "ja": "黒キングがルークを取りました。クイーンが支えを受けて入れる、キングの隣のマスはどこですか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your knight on e5 covers g6.",
+      "ja": "e5のナイトがg6に利いています。"
+     },
+     "highlight": [
+      "e5",
+      "g6"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your pawn on f4 covers g5.",
+      "ja": "f4のポーンがg5に利いています。"
+     },
+     "highlight": [
+      "f4",
+      "g5"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your rook on h6 was giving check, and the black king takes it. Now the king stands on h6.",
+      "ja": "h6のルークがチェックしていたので、黒キングがそれを取りました。これでキングはh6にいます。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qg6# is checkmate. The queen checks from g6 and covers g5, h5 and h7, and your knight on e5 defends it, so the king can't take it. Black's own pawn blocks g7.",
+      "ja": "Qg6#でチェックメイト。クイーンがg6からチェックしてg5・h5・h7を押さえ、e5のナイトが守っているのでキングは取れません。g7は黒自身のポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "f7",
+       "g6"
+      ],
+      [
+       "e5",
+       "g6"
+      ]
+     ],
+     "highlight": [
+      "h6"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "f7g7",
+     "refutation": [
+      "h6g7"
+     ],
+     "why": {
+      "en": "Qxg7+ is a check, but the king simply takes your queen with …Kxg7.",
+      "ja": "Qxg7+もチェックですが、キングに…Kxg7でクイーンを取られるだけです。"
+     }
+    }
+   ]
+  },
+  "7ZxCD": {
+   "hint": {
+    "en": "Your rook is already deep in White's camp. Can your queen join it?",
+    "ja": "ルークはすでに白の陣地の奥にいます。クイーンも加われませんか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your rook on f2 attacks g2 and covers f1.",
+      "ja": "f2のルークがg2を攻撃し、f1にも利いています。"
+     },
+     "highlight": [
+      "f2",
+      "g2",
+      "f1"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your queen on g7 has an open g-file down to g2.",
+      "ja": "g7のクイーンから、g2までgファイルが開いています。"
+     },
+     "highlight": [
+      "g7",
+      "g2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's queen takes your knight on d3. It does nothing to defend g2.",
+      "ja": "白のクイーンがd3のナイトを取りました。g2の守りには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxg2# is checkmate. The queen takes the pawn with check and covers f1 and h1, and your rook on f2 defends it. The king can't take the rook either, because your queen defends it, and White's own pawn blocks h2.",
+      "ja": "Qxg2#でチェックメイト。クイーンがポーンを取ってチェックしf1とh1も押さえ、f2のルークが守っています。ルークもクイーンが守っているのでキングは取れず、h2は白自身のポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "g7",
+       "g2"
+      ],
+      [
+       "f2",
+       "g2"
+      ]
+     ],
+     "highlight": [
+      "g1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "g7h6",
+     "refutation": [
+      "d3g3"
+     ],
+     "why": {
+      "en": "Qxh6 takes a rook, but White's queen checks with Qg3+, and the mate is gone.",
+      "ja": "Qxh6でルークを取ると、白のクイーンにQg3+とチェックされ、メイトが消えます。"
+     }
+    }
+   ]
+  },
+  "91Czc": {
+   "hint": {
+    "en": "The black king is surrounded by its own pieces. Which knight jump gives check?",
+    "ja": "黒キングは自分の駒に囲まれています。チェックになるナイトの跳び方はどれですか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The black king on h8 has no free squares: its own pieces are on g7, h7 and g8.",
+      "ja": "h8の黒キングには空いているマスがありません。g7・h7・g8は自分の駒でふさがっています。"
+     },
+     "highlight": [
+      "h8",
+      "g7",
+      "h7",
+      "g8"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your knight on h6 can jump to f7, and no black piece covers f7.",
+      "ja": "h6のナイトはf7に跳べて、f7に利いている黒の駒はありません。"
+     },
+     "highlight": [
+      "h6",
+      "f7"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your queen on g8 was giving check, and Black's rook takes it. Now the rook sits on g8 and fills the king's last free square.",
+      "ja": "g8のクイーンがチェックしていたので、黒のルークがそれを取りました。これでルークがg8に入り、キングの最後の空きマスをふさいでいます。"
+     }
+    },
+    {
+     "why": {
+      "en": "Nf7# is checkmate. The knight checks the king, and a knight check can't be blocked. Nothing can take the knight, and the king is smothered by its own pieces.",
+      "ja": "Nf7#でチェックメイト。ナイトがキングにチェックし、ナイトのチェックは間に駒を入れて防げません。ナイトを取れる駒もなく、キングは自分の駒に囲まれて動けません（スマザードメイト）。"
+     },
+     "arrows": [
+      [
+       "h6",
+       "f7"
+      ]
+     ],
+     "highlight": [
+      "h8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "h6g8",
+     "refutation": [
+      "a8g8"
+     ],
+     "why": {
+      "en": "Nxg8 takes the rook, but the other rook takes back with …Rxg8, and you are down a queen.",
+      "ja": "Nxg8でルークを取ると、もう1つのルークに…Rxg8で取り返され、クイーン損のままです。"
+     }
+    }
+   ]
+  },
+  "hP0QQ": {
+   "hint": {
+    "en": "Your rook is attacked by a pawn. Look down the d-file first.",
+    "ja": "ルークがポーンに攻撃されています。その前に、dファイルを見てください。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on d7 and your rook on d8 line up on the open d-file toward the white rook on d1.",
+      "ja": "d7のクイーンとd8のルークが、開いたdファイルでd1の白ルークに向かって並んでいます。"
+     },
+     "highlight": [
+      "d7",
+      "d8",
+      "d1"
+     ]
+    },
+    {
+     "text": {
+      "en": "The white king on c1 is blocked by its own pawns on b2 and c2.",
+      "ja": "c1の白キングは、b2とc2の自分のポーンでふさがれています。"
+     },
+     "highlight": [
+      "c1",
+      "b2",
+      "c2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's pawn takes on c7 and attacks your rook on d8. But the d-file stays open toward the white king.",
+      "ja": "白のポーンがc7で取り、d8のルークを攻撃しています。しかしdファイルは白キングに向かって開いたままです。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxd1# is checkmate. The queen takes the rook with check and covers b1 and d2, and your rook on d8 defends it, so the king can't take it. White's own pawns block b2 and c2.",
+      "ja": "Qxd1#でチェックメイト。クイーンがルークを取ってチェックしb1とd2も押さえ、d8のルークが守っているのでキングは取れません。b2とc2は白自身のポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "d7",
+       "d1"
+      ],
+      [
+       "d8",
+       "d1"
+      ]
+     ],
+     "highlight": [
+      "c1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "d7c7",
+     "refutation": [
+      "d1d8"
+     ],
+     "why": {
+      "en": "Qxc7 takes the pawn, but White's rook takes yours on d8 with check.",
+      "ja": "Qxc7でポーンを取ると、白のルークにd8のルークをチェック付きで取られます。"
+     }
+    }
+   ]
+  },
+  "eH1bf": {
+   "hint": {
+    "en": "The king stepped to h7. Which square next to it does your knight cover?",
+    "ja": "キングはh7に移動しました。ナイトが利いている、キングの隣のマスはどこですか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your knight on e7 covers g8 and g6.",
+      "ja": "e7のナイトがg8とg6に利いています。"
+     },
+     "highlight": [
+      "e7",
+      "g8",
+      "g6"
+     ]
+    },
+    {
+     "text": {
+      "en": "The black king on h7 is blocked by its own pawns on g7 and h6.",
+      "ja": "h7の黒キングは、g7とh6の自分のポーンでふさがれています。"
+     },
+     "highlight": [
+      "h7",
+      "g7",
+      "h6"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your queen on d8 was giving check, and the black king steps from h8 to h7. That was its only move.",
+      "ja": "d8のクイーンがチェックしていたので、黒キングはh8からh7に移動しました。それが唯一の手でした。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qg8# is checkmate. The queen checks from g8 and covers h8, and your knight on e7 defends it and covers g6. Black's own pawns block g7 and h6.",
+      "ja": "Qg8#でチェックメイト。クイーンがg8からチェックしてh8も押さえ、e7のナイトがクイーンを守りながらg6も押さえます。g7とh6は黒自身のポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "d8",
+       "g8"
+      ],
+      [
+       "e7",
+       "g8"
+      ]
+     ],
+     "highlight": [
+      "h7"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "d8h8",
+     "refutation": [
+      "h7h8"
+     ],
+     "why": {
+      "en": "Qh8+ is a check, but the king simply takes your queen with …Kxh8.",
+      "ja": "Qh8+もチェックですが、キングに…Kxh8でクイーンを取られるだけです。"
+     }
+    }
+   ]
+  },
+  "saP7H": {
+   "hint": {
+    "en": "The black king is completely surrounded by its own pieces. Which knight jump gives check?",
+    "ja": "黒キングは自分の駒に完全に囲まれています。チェックになるナイトの跳び方はどれですか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The black king on d8 has no free squares: its own pieces are on c7, d7, e7, c8 and e8.",
+      "ja": "d8の黒キングには空いているマスがありません。c7・d7・e7・c8・e8は自分の駒でふさがっています。"
+     },
+     "highlight": [
+      "d8",
+      "c7",
+      "d7",
+      "e7",
+      "c8",
+      "e8"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your knight on d6 can jump to f7, and no black piece covers f7.",
+      "ja": "d6のナイトはf7に跳べて、f7に利いている黒の駒はありません。"
+     },
+     "highlight": [
+      "d6",
+      "f7"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your queen on e8 was giving check, and Black's knight takes it. Now the knight sits on e8 and fills the king's last free square.",
+      "ja": "e8のクイーンがチェックしていたので、黒のナイトがそれを取りました。これでナイトがe8に入り、キングの最後の空きマスをふさいでいます。"
+     }
+    },
+    {
+     "why": {
+      "en": "Nf7# is checkmate. The knight checks the king, and a knight check can't be blocked. Nothing can take the knight, and the king is smothered by its own pieces.",
+      "ja": "Nf7#でチェックメイト。ナイトがキングにチェックし、ナイトのチェックは間に駒を入れて防げません。ナイトを取れる駒もなく、キングは自分の駒に囲まれて動けません（スマザードメイト）。"
+     },
+     "arrows": [
+      [
+       "d6",
+       "f7"
+      ]
+     ],
+     "highlight": [
+      "d8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "d6e8",
+     "refutation": [
+      "d8e8"
+     ],
+     "why": {
+      "en": "Nxe8 takes the knight, but the king takes back with …Kxe8, and you are down a queen.",
+      "ja": "Nxe8でナイトを取ると、キングに…Kxe8で取り返され、クイーン損のままです。"
+     }
+    }
+   ]
+  },
+  "d9VO2": {
+   "hint": {
+    "en": "The white king is completely surrounded by its own pieces. Which piece can check it anyway?",
+    "ja": "白キングは自分の駒に完全に囲まれています。それでもチェックできる駒はどれですか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "The white king on h1 has no free squares: its own pieces are on g1, g2 and h2.",
+      "ja": "h1の白キングには空いているマスがありません。g1・g2・h2は自分の駒でふさがっています。"
+     },
+     "highlight": [
+      "h1",
+      "g1",
+      "g2",
+      "h2"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your knight on h3 can jump to f2, and no white piece covers f2.",
+      "ja": "h3のナイトはf2に跳べて、f2に利いている白の駒はありません。"
+     },
+     "highlight": [
+      "h3",
+      "f2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your queen on g1 was giving check, and White's rook takes it. Now the rook sits on g1 and fills the king's last free square.",
+      "ja": "g1のクイーンがチェックしていたので、白のルークがそれを取りました。これでルークがg1に入り、キングの最後の空きマスをふさいでいます。"
+     }
+    },
+    {
+     "why": {
+      "en": "Nf2# is checkmate. The knight checks the king, and a knight check can't be blocked. Nothing can take the knight, and the king is smothered by its own pieces.",
+      "ja": "Nf2#でチェックメイト。ナイトがキングにチェックし、ナイトのチェックは間に駒を入れて防げません。ナイトを取れる駒もなく、キングは自分の駒に囲まれて動けません（スマザードメイト）。"
+     },
+     "arrows": [
+      [
+       "h3",
+       "f2"
+      ]
+     ],
+     "highlight": [
+      "h1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "h3g1",
+     "refutation": [
+      "a1g1"
+     ],
+     "why": {
+      "en": "Nxg1 takes the rook, but the other rook takes back with Rxg1, and you are down a queen for a rook.",
+      "ja": "Nxg1でルークを取ると、もう1つのルークにRxg1で取り返され、クイーンとルークの交換で損をします。"
+     }
+    }
+   ]
+  },
+  "1f28y": {
+   "hint": {
+    "en": "The black king stepped to e7. Your bishop already covers some squares near it. Find a queen check.",
+    "ja": "黒キングはe7に出てきました。ビショップがすでに近くのマスに利いています。クイーンでのチェックを探しましょう。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your bishop on b5 covers d7 and e8, and your pawn on c7 covers d8.",
+      "ja": "b5のビショップがd7とe8に、c7のポーンがd8に利いています。"
+     },
+     "highlight": [
+      "b5",
+      "d7",
+      "e8",
+      "c7",
+      "d8"
+     ]
+    },
+    {
+     "text": {
+      "en": "The black king on e7 is blocked by its own pieces on e6, f6, f7 and f8.",
+      "ja": "e7の黒キングは、e6・f6・f7・f8の自分の駒でふさがれています。"
+     },
+     "highlight": [
+      "e7",
+      "e6",
+      "f6",
+      "f7",
+      "f8"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your bishop on b5 was giving check, and the black king steps from e8 to e7.",
+      "ja": "b5のビショップがチェックしていたので、黒キングはe8からe7に移動しました。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qb4# is checkmate. The queen checks along the diagonal and covers d6. Your bishop covers d7 and e8, your pawn covers d8, Black's own pieces block the other squares, and nothing can block on c5 or d6. Qa3# is also checkmate.",
+      "ja": "Qb4#でチェックメイト。クイーンが斜めにチェックし、d6も押さえます。ビショップがd7とe8を、ポーンがd8を押さえ、ほかのマスは黒自身の駒でふさがり、c5やd6で間に入れる駒もありません。Qa3#でもチェックメイトです。"
+     },
+     "arrows": [
+      [
+       "a4",
+       "b4"
+      ]
+     ],
+     "highlight": [
+      "e7"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "a4a7",
+     "refutation": [
+      "a8a7"
+     ],
+     "why": {
+      "en": "Qxa7 takes a pawn, but the rook on a8 takes your queen with …Rxa7.",
+      "ja": "Qxa7でポーンを取ると、a8のルークに…Rxa7でクイーンを取られます。"
+     }
+    }
+   ]
+  },
+  "SrQ8i": {
+   "hint": {
+    "en": "The king attacks your rook. Can your queen defend it with check?",
+    "ja": "キングがルークを攻撃しています。クイーンでチェックしながらルークを守れませんか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on d6 has an open diagonal to h2.",
+      "ja": "d6のクイーンから、h2まで斜めの筋が開いています。"
+     },
+     "highlight": [
+      "d6",
+      "h2"
+     ]
+    },
+    {
+     "text": {
+      "en": "Your rook on h1 covers f1 and g1, and the white king on g2 is blocked by its own pawn on f3.",
+      "ja": "h1のルークがf1とg1に利き、g2の白キングはf3の自分のポーンでふさがれています。"
+     },
+     "highlight": [
+      "h1",
+      "f1",
+      "g1",
+      "g2",
+      "f3"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your rook on h1 was giving check, and the king steps from f1 to g2, where it attacks the rook.",
+      "ja": "h1のルークがチェックしていたので、キングはf1からg2に移動し、ルークを攻撃しています。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qh2# is checkmate. The queen checks from h2 and covers f2, g3 and h3, and your rook on h1 defends it. The queen defends the rook in turn, the rook covers f1 and g1, and White's own pawn blocks f3.",
+      "ja": "Qh2#でチェックメイト。クイーンがh2からチェックしてf2・g3・h3を押さえ、h1のルークが守っています。ルークもクイーンが守っていて、ルークがf1とg1を押さえ、f3は白自身のポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "d6",
+       "h2"
+      ],
+      [
+       "h1",
+       "h2"
+      ]
+     ],
+     "highlight": [
+      "g2"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "h1e1",
+     "refutation": [
+      "a1e1"
+     ],
+     "why": {
+      "en": "Rxe1 takes a rook, but the other rook takes back with Rxe1.",
+      "ja": "Rxe1でルークを取ると、もう1つのルークにRxe1で取り返されます。"
+     }
+    }
+   ]
+  },
+  "VvBat": {
+   "hint": {
+    "en": "Your knight and queen are already near the white king. Look at f2.",
+    "ja": "ナイトとクイーンはすでに白キングの近くにいます。f2を見てください。"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your knight on g4 covers f2, and your bishop on h2 covers g1.",
+      "ja": "g4のナイトがf2に、h2のビショップがg1に利いています。"
+     },
+     "highlight": [
+      "g4",
+      "f2",
+      "h2",
+      "g1"
+     ]
+    },
+    {
+     "text": {
+      "en": "The white king on f1 is blocked by its own pawn on g2.",
+      "ja": "f1の白キングは、g2の自分のポーンでふさがれています。"
+     },
+     "highlight": [
+      "f1",
+      "g2"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "White's knight moves from a2 to c1. It does nothing to protect f2.",
+      "ja": "白のナイトがa2からc1に移動しました。f2の守りには何もしていません。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qf2# is checkmate. The queen checks from f2 and covers e1, e2 and g1, and your knight on g4 defends it, so the king can't take it. White's own pawn blocks g2.",
+      "ja": "Qf2#でチェックメイト。クイーンがf2からチェックしてe1・e2・g1を押さえ、g4のナイトが守っているのでキングは取れません。g2は白自身のポーンでふさがっています。"
+     },
+     "arrows": [
+      [
+       "g3",
+       "f2"
+      ],
+      [
+       "g4",
+       "f2"
+      ]
+     ],
+     "highlight": [
+      "f1"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "g3f3",
+     "refutation": [
+      "d1f3"
+     ],
+     "why": {
+      "en": "Qxf3+ takes a bishop with check, but White's queen takes yours with Qxf3.",
+      "ja": "Qxf3+でビショップをチェック付きで取ると、白のクイーンにQxf3でクイーンを取られます。"
+     }
+    }
+   ]
+  },
+  "cKFml": {
+   "hint": {
+    "en": "The black king ran to f8. Look at f7: which of your pieces aim at it?",
+    "ja": "黒キングはf8に逃げました。f7を見てください。どの駒がそこを狙っていますか？"
+   },
+   "observations": [
+    {
+     "text": {
+      "en": "Your queen on h7 and your knight on g5 both attack f7, and only the black king defends it.",
+      "ja": "h7のクイーンとg5のナイトがどちらもf7を攻撃していて、守っているのは黒キングだけです。"
+     },
+     "highlight": [
+      "h7",
+      "g5",
+      "f7"
+     ]
+    },
+    {
+     "text": {
+      "en": "The black king on f8 is blocked by its own rook on e8.",
+      "ja": "f8の黒キングは、e8の自分のルークでふさがれています。"
+     },
+     "highlight": [
+      "f8",
+      "e8"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "why": {
+      "en": "Your queen on h7 was giving check, and the black king steps from g8 to f8. That was its only move.",
+      "ja": "h7のクイーンがチェックしていたので、黒キングはg8からf8に移動しました。それが唯一の手でした。"
+     }
+    },
+    {
+     "why": {
+      "en": "Qxf7# is checkmate. The queen takes the pawn with check and covers e7, g7 and g8, and your knight on g5 defends it. Black's own rook blocks e8.",
+      "ja": "Qxf7#でチェックメイト。クイーンがポーンを取ってチェックしe7・g7・g8を押さえ、g5のナイトが守っています。e8は黒自身のルークでふさがっています。"
+     },
+     "arrows": [
+      [
+       "h7",
+       "f7"
+      ],
+      [
+       "g5",
+       "f7"
+      ]
+     ],
+     "highlight": [
+      "f8"
+     ]
+    }
+   ],
+   "alternatives": [
+    {
+     "atMove": 1,
+     "move": "h7h5",
+     "refutation": [
+      "d8d7"
+     ],
+     "why": {
+      "en": "Qxh5 takes a knight, but it misses the mate.",
+      "ja": "Qxh5でナイトを取れますが、メイトを逃してしまいます。"
      }
     }
    ]
