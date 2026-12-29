@@ -153,7 +153,7 @@ Each step is small; stop for review after each.
 | 1 | Puzzle player: board + 3 hand-entered puzzles, move checking, opponent replies | ✅ Done |
 | 2 | Explanations UI: walkthrough player, hint ladder, EN/JA toggle, 3 handwritten explanations | ✅ Done |
 | 3 | Puzzle selection: Lichess CSV → puzzles for the first 2 weeks (`data/puzzles/`, 90 hanging pieces + 90 mate in 1) | ✅ Done |
-| 4 | Analysis: Stockfish + fact extraction | |
+| 4 | Analysis: Stockfish + fact extraction (`pipeline/analyze.py` → `data/facts/`, 180 puzzles) | ✅ Done |
 | 5 | Explanations: write EN + JA from the facts, verify with `verify.py` | |
 | 6 | Wrong-move feedback: Stockfish WASM in the browser | |
 | 7 | Daily session + progress: spaced repetition, review cap, calendar unlock | |
