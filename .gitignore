@@ -1,0 +1,13 @@
+# Large downloaded data (Lichess puzzle database, etc.)
+data/raw/
+
+# Secrets (API keys)
+.env
+.env.*
+
+# Python
+__pycache__/
+.venv/
+
+# macOS
+.DS_Store
