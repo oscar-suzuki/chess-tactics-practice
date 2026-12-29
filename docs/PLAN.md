@@ -117,11 +117,13 @@ chess-tactics-practice/
 
 | Weeks | Stage (Lichess puzzle rating) | Motifs |
 |---|---|---|
-| 1–5 | Stage 1 (~400–900) | Free pieces, counting attackers/defenders, mate in 1, forks, pins |
+| 1–5 | Stage 1 (~400–900) | Week 1 hanging pieces, week 2 mate in 1, week 3 counting attackers/defenders, week 4 forks, week 5 pins |
 | 6–11 | Stage 2 (~900–1300) | Skewers, discovered attacks, back-rank mate, removing the defender, threat awareness |
 | 12–18 | Stage 3 (~1300–1600) | Deflection, decoy, overloading, in-between moves, f7/f2 attacks |
 | 19–24 | Stage 4 (~1600–1900) | X-ray, interference, clearance, desperado, multi-motif combinations, 3–4 move calculation |
 | 25–26 | Final review | Mixed puzzles from all stages, final test |
+
+Lichess has no tag for counting attackers/defenders, so week 3 uses hanging-piece puzzles where the capture is defended, or hand-picked puzzles.
 
 Also covered across the stages: mating patterns (ladder mate, queen + king, smothered mate, simple mate in 2), promotion tactics, trapped pieces, double check.
 
@@ -150,7 +152,7 @@ Each step is small; stop for review after each.
 | 0 | Setup: Node.js, Stockfish, zstd, git, empty Vite app, public GitHub repo | ✅ Done |
 | 1 | Puzzle player: board + 3 hand-entered puzzles, move checking, opponent replies | ✅ Done |
 | 2 | Explanations UI: walkthrough player, hint ladder, EN/JA toggle, 3 handwritten explanations | ✅ Done |
-| 3 | Puzzle selection: Lichess CSV → puzzles for the first 2 weeks | |
+| 3 | Puzzle selection: Lichess CSV → puzzles for the first 2 weeks (`data/puzzles/`, 90 hanging pieces + 90 mate in 1) | ✅ Done |
 | 4 | Analysis: Stockfish + fact extraction | |
 | 5 | Explanations: write EN + JA from the facts, verify with `verify.py` | |
 | 6 | Wrong-move feedback: Stockfish WASM in the browser | |
