@@ -14,10 +14,11 @@ import type { Card, Outcome } from './srs'
 /**
  * new        = first time, from today's lesson (starts a card)
  * checkpoint = first time, on a weekly checkpoint day (starts a card, like new)
+ * reserve    = first time, extra puzzle for a motif that was weak at a checkpoint (starts a card, like new)
  * review     = a due review (moves the card)
  * extra      = extra practice (logged only; the schedule doesn't change)
  */
-export type PlayKind = 'new' | 'checkpoint' | 'review' | 'extra'
+export type PlayKind = 'new' | 'checkpoint' | 'reserve' | 'review' | 'extra'
 
 export type LogEntry = Outcome & { id: string; date: DateKey; day: number; kind: PlayKind }
 
@@ -31,6 +32,11 @@ export type Progress = {
   log: LogEntry[]
   /** Today's course session (in progress or finished), so a reload resumes it. See sessionBuilder.ts. */
   session?: SavedSession | null
+  /**
+   * Motifs that scored under 70% at a checkpoint, oldest first. Each one adds reserve
+   * puzzles to the week after `day` (see reservePlan in sessionBuilder.ts).
+   */
+  weakMotifs?: { day: number; motif: string }[]
 }
 
 export type SessionItem = { id: string; kind: PlayKind }

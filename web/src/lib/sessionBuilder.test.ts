@@ -5,6 +5,8 @@ import type { Progress } from './progress'
 import {
   checkpointScores,
   extraPracticeItems,
+  reserveAssignments,
+  reservePlan,
   isFinished,
   solveCurrent,
   summarize,
@@ -12,6 +14,7 @@ import {
 } from './sessionBuilder'
 import type { DayPlan } from './sessionBuilder'
 import type { Card } from './srs'
+import { curriculum } from '../data/curriculum'
 
 const clean = { hintsUsed: 0, mistakes: 0 }
 const hinted = { hintsUsed: 2, mistakes: 0 }
@@ -197,5 +200,93 @@ describe('checkpointScores', () => {
   it('counts only solved items, and is empty on a normal day', () => {
     expect(checkpointScores([cp('a'), cp('b')], [clean], motifOf)).toEqual([{ motif: 'fork', clean: 1, total: 1, weak: false }])
     expect(checkpointScores([{ id: 'a', kind: 'new' }], [hinted], motifOf)).toEqual([])
+  })
+})
+
+describe('weak motifs and the reserve', () => {
+  // Day 1: puzzles, day 2: checkpoint, days 3–5: next week, day 6: next checkpoint.
+  const course: DayPlan[] = [
+    ...puzzleDays(['a1', 'a2']),
+    { type: 'checkpoint', puzzles: ['c1', 'c2', 'c3'] },
+    ...puzzleDays(['b1'], ['b2'], ['b3']),
+    { type: 'checkpoint', puzzles: ['c4'] },
+  ]
+  const reserve = { fork: ['f1', 'f2', 'f3', 'f4', 'f5'], pin: ['p1'] }
+  const motifs: Record<string, string> = { c1: 'fork', c2: 'fork', c3: 'pin' }
+  const motifOf = (id: string) => motifs[id]
+
+  /** Play a whole day, with the outcome chosen per puzzle id. */
+  function play(progress: Progress, date: string, outcome: (id: string) => typeof clean): Progress {
+    const session = todaySession(progress, date, course, exists, reserve)!
+    let p: Progress = { ...progress, session }
+    for (const item of session.items) p = solveCurrent(p, p.session!, outcome(item.id), date, motifOf)
+    return p
+  }
+
+  it('saves the motifs under 70% when a checkpoint is finished', () => {
+    const day1 = play(emptyProgress(), today, () => clean)
+    expect(day1.weakMotifs).toBeUndefined()
+    // fork: c1 clean, c2 hinted = 50% (weak); pin: 100%.
+    const day2 = play(day1, addDays(today, 1), (id) => (id === 'c2' ? hinted : clean))
+    expect(day2.weakMotifs).toEqual([{ day: 2, motif: 'fork' }])
+  })
+
+  it('spreads the reserve over the next week, after the new puzzles', () => {
+    const day2 = play(play(emptyProgress(), today, () => clean), addDays(today, 1), (id) => (id === 'c2' ? hinted : clean))
+    const s = todaySession(day2, addDays(today, 2), course, exists, reserve)!
+    expect(s.day).toBe(3)
+    // c2 (failed) is due for review; new b1; then reserve f1, f2 (5 over 3 days: 2, 2, 1).
+    expect(s.items.map((i) => `${i.kind}:${i.id}`)).toEqual(['review:c2', 'new:b1', 'reserve:f1', 'reserve:f2'])
+    expect(reservePlan(course, reserve, day2.weakMotifs)).toEqual({ 3: ['f1', 'f2'], 4: ['f3', 'f4'], 5: ['f5'] })
+  })
+
+  it('reserve puzzles start review cards, like new puzzles', () => {
+    let p = play(emptyProgress(), today, () => clean)
+    p = play(p, addDays(today, 1), (id) => (id === 'c2' ? hinted : clean))
+    p = play(p, addDays(today, 2), () => clean)
+    expect(p.cards.f1).toMatchObject({ box: 2, due: addDays(today, 5) })
+    expect(p.log.filter((e) => e.kind === 'reserve').map((e) => e.id)).toEqual(['f1', 'f2'])
+  })
+
+  it('a later weak result for the same motif gets the next unused reserve puzzles, at most 12', () => {
+    const many = { fork: Array.from({ length: 30 }, (_, i) => `f${i}`) }
+    const weak = [
+      { day: 2, motif: 'fork' },
+      { day: 6, motif: 'fork' },
+    ]
+    const [first, second] = reserveAssignments(many, weak)
+    expect(first.ids).toEqual(many.fork.slice(0, 12))
+    expect(second.ids).toEqual(many.fork.slice(12, 24))
+    // Day 6 is the last day: its puzzles wait for days that don't exist yet.
+    expect(Object.keys(reservePlan(course, many, weak))).toEqual(['3', '4', '5'])
+  })
+
+  it('an unknown motif or an empty reserve adds nothing', () => {
+    expect(reservePlan(course, reserve, [{ day: 2, motif: 'skewer' }])).toEqual({})
+    expect(reserveAssignments({ pin: ['p1'] }, [{ day: 2, motif: 'pin' }, { day: 6, motif: 'pin' }]).map((a) => a.ids)).toEqual([['p1'], []])
+  })
+
+  it('does not save a weak motif twice for the same day', () => {
+    const s = { date: today, day: 2, items: [{ id: 'c1', kind: 'checkpoint' as const }], results: [] }
+    const p: Progress = { ...emptyProgress(), lastCompleted: { day: 1, date: '2026-12-29' }, weakMotifs: [{ day: 2, motif: 'fork' }] }
+    expect(solveCurrent(p, s, hinted, today, motifOf).weakMotifs).toEqual([{ day: 2, motif: 'fork' }])
+  })
+})
+
+describe('reserve with the real curriculum', () => {
+  const { days, reserve } = curriculum
+
+  it('weak hanging pieces on day 7 add all 10 reserve puzzles to days 8–13', () => {
+    const plan = reservePlan(days, reserve, [{ day: 7, motif: 'hangingPiece' }])
+    expect(Object.entries(plan).map(([d, ids]) => [Number(d), ids.length])).toEqual([
+      [8, 2], [9, 2], [10, 2], [11, 2], [12, 1], [13, 1],
+    ])
+    expect(Object.values(plan).flat()).toEqual(reserve.hangingPiece)
+  })
+
+  it('weak motifs on day 14 wait for week 3, but keep their puzzles', () => {
+    const weak = [{ day: 14, motif: 'mateIn1' }]
+    expect(reservePlan(days, reserve, weak)).toEqual({})
+    expect(reserveAssignments(reserve, weak)[0].ids).toHaveLength(12)
   })
 })

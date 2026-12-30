@@ -43,6 +43,7 @@ export function Home({ status, session, todayMotif, checkpoint, courseDays, seen
   const reviews = items.filter((i) => i.kind === 'review').length
   const fresh = items.filter((i) => i.kind === 'new').length
   const checkpointCount = items.filter((i) => i.kind === 'checkpoint').length
+  const reserveCount = items.filter((i) => i.kind === 'reserve').length
   const done = session?.results.length ?? 0
 
   return (
@@ -58,6 +59,7 @@ export function Home({ status, session, todayMotif, checkpoint, courseDays, seen
               ? t('home_countsCheckpoint', { reviews, n: checkpointCount })
               : t('home_counts', { reviews, fresh })}
           </p>
+          {reserveCount > 0 && <p>{t('home_reserve', { n: reserveCount })}</p>}
           {todayMotif && <p>{t('home_todayMotif', { motif: motif(todayMotif) })}</p>}
           {checkpoint && checkpointCount > 0 && (
             <p>

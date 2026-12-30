@@ -10,7 +10,14 @@ import { localDateKey } from './lib/dates'
 import type { DateKey } from './lib/dates'
 import { dayStatus, loadProgress, recordResult, saveProgress, seenPuzzles } from './lib/progress'
 import type { Progress, SessionItem } from './lib/progress'
-import { checkpointScores, extraPracticeItems, solveCurrent, summarize, todaySession } from './lib/sessionBuilder'
+import {
+  checkpointScores,
+  extraPracticeItems,
+  reserveAssignments,
+  solveCurrent,
+  summarize,
+  todaySession,
+} from './lib/sessionBuilder'
 import type { Outcome } from './lib/srs'
 import './App.css'
 
@@ -60,7 +67,7 @@ function App() {
   }
 
   const status = dayStatus(progress, today)
-  const session = todaySession(progress, today, course, exists)
+  const session = todaySession(progress, today, course, exists, curriculum.reserve)
   const saved = progress.session
   const todayMotif = session?.items.find((i) => i.kind === 'new')
   const goHome = () => setScreen({ kind: 'home' })
@@ -74,7 +81,7 @@ function App() {
 
   function solveCourse(outcome: Outcome) {
     // Use the session's own date, so a session started before midnight stays on its day.
-    setProgress((p) => (p.session ? solveCurrent(p, p.session, outcome, p.session.date) : p))
+    setProgress((p) => (p.session ? solveCurrent(p, p.session, outcome, p.session.date, motifOf) : p))
   }
 
   function startExtra() {
@@ -107,7 +114,17 @@ function App() {
         summary={summarize(saved.items, saved.results)}
         day={saved.day}
         courseDays={course.length}
-        checkpoint={cp && { week: cp.week, scores: checkpointScores(saved.items, saved.results, motifOf) }}
+        checkpoint={
+          cp && {
+            week: cp.week,
+            scores: checkpointScores(saved.items, saved.results, motifOf),
+            reserveAdded: Object.fromEntries(
+              reserveAssignments(curriculum.reserve, progress.weakMotifs)
+                .filter((a) => a.day === saved.day)
+                .map((a) => [a.motif, a.ids.length]),
+            ),
+          }
+        }
         onHome={goHome}
       />
     )

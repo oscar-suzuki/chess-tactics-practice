@@ -6,8 +6,11 @@ type Props = {
   /** The course day, or null for extra practice. */
   day: number | null
   courseDays: number
-  /** Set on a checkpoint day: the week and the score per motif. */
-  checkpoint?: { week: number; scores: MotifScore[] } | null
+  /**
+   * Set on a checkpoint day: the week, the score per motif, and for each weak motif
+   * how many reserve puzzles it adds to next week.
+   */
+  checkpoint?: { week: number; scores: MotifScore[]; reserveAdded: Record<string, number> } | null
   onHome: () => void
 }
 
@@ -15,7 +18,7 @@ const pct = (part: number, total: number) => (total === 0 ? 0 : Math.round((100 
 
 export function Summary({ summary, day, courseDays, checkpoint, onHome }: Props) {
   const { t, motif } = useLang()
-  const { review, new: fresh, checkpoint: tested } = summary.byKind
+  const { review, new: fresh, checkpoint: tested, reserve } = summary.byKind
   const failed = summary.total - summary.clean
 
   return (
@@ -33,6 +36,7 @@ export function Summary({ summary, day, courseDays, checkpoint, onHome }: Props)
       <ul>
         {review && <li>{t('summary_reviews', { clean: review.clean, total: review.total })}</li>}
         {fresh && <li>{t('summary_new', { clean: fresh.clean, total: fresh.total })}</li>}
+        {reserve && <li>{t('summary_reserveDone', { clean: reserve.clean, total: reserve.total })}</li>}
         {tested && <li>{t('summary_checkpoint', { clean: tested.clean, total: tested.total })}</li>}
         <li>{t('summary_mistakes', { n: summary.mistakes, h: summary.hintsUsed })}</li>
       </ul>
@@ -51,6 +55,18 @@ export function Summary({ summary, day, courseDays, checkpoint, onHome }: Props)
               </li>
             ))}
           </ul>
+          {checkpoint.scores
+            .filter((s) => s.weak)
+            .map((s) => {
+              const n = checkpoint.reserveAdded[s.motif] ?? 0
+              return (
+                <p key={s.motif}>
+                  {n > 0
+                    ? t('summary_weakAdded', { n, motif: motif(s.motif) })
+                    : t('summary_weakNoReserve', { motif: motif(s.motif) })}
+                </p>
+              )
+            })}
         </>
       )}
       {day !== null && failed > 0 && <p>{t('summary_failedNote')}</p>}
