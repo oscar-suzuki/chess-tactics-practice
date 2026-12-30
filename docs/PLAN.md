@@ -46,7 +46,7 @@ Puzzle (FEN + solution)
 ```
 
 - **MVP:** explanations are written in Claude Code sessions (no extra cost).
-- **Full course:** Claude Batch API (50% cheaper). Compare Haiku 5.5 and Sonnet 5.5 on 20–30 puzzles first, especially the Japanese quality.
+- **Full course:** Claude Batch API (50% cheaper). Use Claude Haiku 5.5 (lowest cost). Run a Haiku-only pilot on 20–30 puzzles first to check the Japanese quality and how many pass `verify.py`; regenerate the ones that fail.
 
 ## 4. Tech stack
 
@@ -188,7 +188,7 @@ After step 8, use the first two weeks for real, then scale up to all 26 weeks.
 |---|---|
 | Tools, libraries, Lichess data, local hosting | Free |
 | MVP explanations (written in Claude Code) | Included in the Claude plan |
-| Full course explanations (~2,200 puzzles, Batch API, incl. ~25% regeneration) | ~$2 (Haiku 5.5) to ~$35 (Sonnet 5.5), one-time; API minimum purchase $5 |
+| Full course explanations (~2,200 puzzles, Batch API, incl. ~25% regeneration) | ~$2 (Haiku 5.5), one-time; API minimum purchase $5 |
 | Running cost | $0 a month |
 
 ## 10. Cautions
