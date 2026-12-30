@@ -68,15 +68,18 @@ chess-tactics-practice/
 ├── web/                       # React app
 │   └── src/
 │       ├── components/        # Board, PuzzlePlayer, HintLadder, Walkthrough
-│       ├── data/              # puzzles, explanations, curriculum.json
+│       ├── data/              # loads the JSON from ../data (puzzles, explanations, curriculum)
 │       ├── i18n/              # en.ts, ja.ts
 │       └── lib/               # puzzle logic, sessionBuilder.ts, progress.ts
 ├── pipeline/                  # Python
 │   ├── select_puzzles.py      # filter the Lichess CSV by theme and rating
 │   ├── analyze.py             # Stockfish analysis + tactical facts
 │   ├── verify.py              # check explanations against the board
-│   └── build_curriculum.py    # assign puzzles to course days
-└── data/raw/                  # Lichess download (gitignored)
+│   └── build_curriculum.py    # assign puzzles to course days → data/curriculum.json
+└── data/
+    ├── puzzles/ facts/ explanations/   # pipeline output, one file per motif
+    ├── curriculum.json        # course days + reserve (generated, don't edit)
+    └── raw/                   # Lichess download (gitignored)
 ```
 
 ## 6. Data formats
@@ -106,12 +109,18 @@ chess-tactics-practice/
 }
 ```
 
-**Course day** (`curriculum.json`)
+**Course plan** (`data/curriculum.json`, made by `build_curriculum.py`)
 
 ```json
-{ "day": 12, "week": 2, "stage": 1, "lesson": "fork-intro",
-  "newPuzzles": ["00sHx", "..."], "mixedFrom": ["hanging", "mate1"] }
+{ "version": 1,
+  "days": [
+    { "day": 1, "week": 1, "stage": 1, "type": "puzzles", "motif": "hangingPiece", "puzzles": ["...", "..."] },
+    { "day": 7, "week": 1, "stage": 1, "type": "checkpoint", "motifs": ["hangingPiece"], "puzzles": ["..."] }
+  ],
+  "reserve": { "hangingPiece": ["..."], "mateIn1": ["..."] } }
 ```
+
+The weeks are set in the `WEEKS` table at the top of `build_curriculum.py`. For each motif the puzzles are sorted by rating; checkpoint and reserve puzzles are held out evenly across the rating range, and the rest become the new puzzles, easiest first through the week.
 
 ## 7. Course (26 weeks)
 
@@ -138,7 +147,8 @@ Also covered across the stages: mating patterns (ladder mate, queen + king, smot
 
 ### Rules
 
-- **Weekly checkpoint (day 7):** ~15 mixed puzzles. A motif under 70% gets reserve puzzles added to next week.
+- **Weekly checkpoint (day 7):** due reviews, then ~15 unseen puzzles from the motifs so far, in mixed order and without the theme shown. Checkpoint puzzles start review cards like new ones. The summary shows a score per motif.
+- **Weak motifs:** a motif under 70% (solved without hints or wrong moves) is saved in progress. Up to 12 of its unused reserve puzzles are spread over the next week's puzzle days, after the new puzzles ("weak theme practice"). If that week isn't in the course yet, they wait for it.
 - **Review cap:** at most ~20 reviews a day; overdue reviews spread over the next days.
 - **Calendar unlock:** only one new day per calendar day; missed days don't pile up, and the course waits where you stopped.
 - **Extra practice:** after today's session, redo seen puzzles without advancing the course or changing the review schedule.
@@ -157,7 +167,18 @@ Each step is small; stop for review after each.
 | 5 | Explanations: write EN + JA from the facts, verify with `verify.py` (`data/explanations/`, 180 puzzles) | ✅ Done |
 | 6 | Wrong-move feedback: Stockfish WASM in the browser (`web/src/lib/engine.ts`, stored refutations first) | ✅ Done |
 | 7 | Daily session + progress: spaced repetition, review cap, calendar unlock (`web/src/lib/srs.ts`, `progress.ts`, `sessionBuilder.ts`; placeholder 16-day course until step 8) | ✅ Done |
-| 8 | Course plan for weeks 1–2 + weekly checkpoint | |
+| 8 | Course plan for weeks 1–2 + weekly checkpoint (`pipeline/build_curriculum.py` → `data/curriculum.json`; checkpoint scores and weak-motif reserve in `sessionBuilder.ts`) | ✅ Done |
+
+**Weeks 1–2 as built (180 puzzles):**
+
+| | Hanging pieces (90) | Mate in 1 (90) |
+|---|---|---|
+| New puzzles | Days 1–6, 10 a day (60) | Days 8–13, 11 a day (66) |
+| Day 7 checkpoint | 15 | – |
+| Day 14 checkpoint | 5 | 10 |
+| Reserve | 10 | 14 |
+
+The daily "mixed puzzles" section is left out for weeks 1–2: hanging-piece reviews already mix into week 2. Add it when week 3+ puzzles exist.
 
 After step 8, use the first two weeks for real, then scale up to all 26 weeks.
 
