@@ -5,13 +5,19 @@ import type { Square } from 'chess.js'
 import type { Puzzle } from '../data/puzzles'
 import { useLang } from '../i18n/lang'
 import type { MessageKey } from '../i18n/en'
+import { analyse, prepareEngine } from '../lib/engine'
+import type { EngineScore } from '../lib/engine'
+import { describeRefutation, storedReply } from '../lib/feedback'
+import type { Refutation } from '../lib/feedback'
 import { checkPlayerMove, parseUci, playerColor, playUci } from '../lib/puzzle'
 import { Board } from './Board'
 import { ARROW_COLORS, SQUARE_STYLES } from './boardStyles'
 import type { BoardArrow } from './boardStyles'
 import { Walkthrough } from './Walkthrough'
+import { WrongMoveFeedback } from './WrongMoveFeedback'
 
-type Status = 'opponent' | 'yourTurn' | 'wrong' | 'solved'
+/** refuting = a wrong move is on the board and the opponent's reply is coming; wrong = the reply is shown. */
+type Status = 'opponent' | 'yourTurn' | 'refuting' | 'wrong' | 'solved'
 
 const OPPONENT_DELAY_MS = 600
 const MAX_HINT_LEVEL = 3
@@ -19,8 +25,16 @@ const MAX_HINT_LEVEL = 3
 const statusKey: Record<Status, MessageKey> = {
   opponent: 'statusOpponent',
   yourTurn: 'statusYourTurn',
+  refuting: 'statusThinking',
   wrong: 'statusWrong',
   solved: 'statusSolved',
+}
+
+/** What to restore when the player presses "Try again". */
+type Mistake = {
+  fenBefore: string
+  lastMoveBefore: [string, string] | null
+  refutation: Refutation | null
 }
 
 type Props = {
@@ -42,9 +56,13 @@ export function PuzzlePlayer({ puzzle, onNext, hasNext }: Props) {
   const [hintLevel, setHintLevel] = useState(0)
   const [hintsUsed, setHintsUsed] = useState(0)
   const [showWalkthrough, setShowWalkthrough] = useState(false)
+  const [mistake, setMistake] = useState<Mistake | null>(null)
+  const [mistakes, setMistakes] = useState(0)
+  /** Bumped on restart and unmount, so a late engine answer for an old attempt is ignored. */
+  const attemptRef = useRef(0)
 
   const color = playerColor(puzzle)
-  const myTurn = status === 'yourTurn' || status === 'wrong'
+  const myTurn = status === 'yourTurn'
 
   /** Play the opponent's move at `index` after a short delay. */
   const scheduleOpponent = useCallback(
@@ -64,6 +82,7 @@ export function PuzzlePlayer({ puzzle, onNext, hasNext }: Props) {
   )
 
   const restart = useCallback(() => {
+    attemptRef.current++
     gameRef.current = new Chess(puzzle.fen)
     setFen(puzzle.fen)
     setLastMove(null)
@@ -72,6 +91,8 @@ export function PuzzlePlayer({ puzzle, onNext, hasNext }: Props) {
     setHintLevel(0)
     setHintsUsed(0)
     setShowWalkthrough(false)
+    setMistake(null)
+    setMistakes(0)
     setStatus('opponent')
     scheduleOpponent(0)
   }, [puzzle, scheduleOpponent])
@@ -80,8 +101,69 @@ export function PuzzlePlayer({ puzzle, onNext, hasNext }: Props) {
   // (App gives each puzzle its own `key`, so a new puzzle mounts a fresh player.)
   useEffect(() => {
     scheduleOpponent(0)
-    return () => window.clearTimeout(timerRef.current)
+    prepareEngine()
+    const attempts = attemptRef
+    return () => {
+      window.clearTimeout(timerRef.current)
+      attempts.current++
+    }
   }, [scheduleOpponent])
+
+  /**
+   * A wrong move: leave it on the board, then play the opponent's best reply.
+   * The reply comes from the stored explanation if it has one, otherwise from Stockfish.
+   */
+  async function refute(uci: string) {
+    const attempt = ++attemptRef.current
+    const fenBefore = gameRef.current.fen()
+    const lastMoveBefore = lastMove
+    const index = moveIndex
+    playUci(gameRef.current, uci)
+    const fenAfter = gameRef.current.fen()
+    const { from, to } = parseUci(uci)
+    setLastMove([from, to])
+    setFen(fenAfter)
+    setMistakes((n) => n + 1)
+    setStatus('refuting')
+
+    // A stored refutation was found by Stockfish in the pipeline and comes with its own explanation;
+    // only moves without one need the browser engine.
+    let replyUci = storedReply(puzzle, index, uci)
+    let score: EngineScore | null = null
+    let engineFailed = false
+    const minDelay = new Promise((resolve) => window.setTimeout(resolve, OPPONENT_DELAY_MS))
+    if (!replyUci) {
+      try {
+        const analysis = await analyse(fenAfter)
+        score = analysis.score
+        replyUci = analysis.bestMove
+      } catch {
+        engineFailed = true
+      }
+    }
+    await minDelay
+    if (attempt !== attemptRef.current) return // restarted or left meanwhile
+
+    if (replyUci) playUci(gameRef.current, replyUci)
+    const refutation = engineFailed ? null : describeRefutation(puzzle, index, fenBefore, uci, replyUci, score)
+    if (refutation?.reply) {
+      setLastMove([refutation.reply.from, refutation.reply.to])
+      setFen(gameRef.current.fen())
+    }
+    setMistake({ fenBefore, lastMoveBefore, refutation })
+    setStatus('wrong')
+  }
+
+  /** Take back the wrong move and its reply. */
+  function tryAgain() {
+    if (!mistake) return
+    attemptRef.current++
+    gameRef.current = new Chess(mistake.fenBefore)
+    setFen(mistake.fenBefore)
+    setLastMove(mistake.lastMoveBefore)
+    setMistake(null)
+    setStatus('yourTurn')
+  }
 
   /** Try the player's move. Returns true if the piece should stay on the target square. */
   function tryMove(from: string, to: string): boolean {
@@ -94,8 +176,8 @@ export function PuzzlePlayer({ puzzle, onNext, hasNext }: Props) {
     setSelected(null)
     if (result === 'illegal') return false
     if (result === 'wrong') {
-      setStatus('wrong')
-      return false
+      void refute(uci)
+      return true
     }
 
     setLastMove([from, to])
@@ -136,6 +218,8 @@ export function PuzzlePlayer({ puzzle, onNext, hasNext }: Props) {
   if (lastMove) {
     for (const sq of lastMove) squareStyles[sq] = SQUARE_STYLES.lastMove
   }
+  const reply = status === 'wrong' ? mistake?.refutation?.reply : null
+  if (reply) arrows.push({ from: reply.from, to: reply.to, color: ARROW_COLORS.alternative })
   const expected = myTurn ? parseUci(puzzle.moves[moveIndex]) : null
   if (expected && hintLevel >= 2) squareStyles[expected.from] = SQUARE_STYLES.focus
   if (expected && hintLevel >= 3) arrows.push({ from: expected.from, to: expected.to, color: ARROW_COLORS.hint })
@@ -166,6 +250,8 @@ export function PuzzlePlayer({ puzzle, onNext, hasNext }: Props) {
         </p>
         <p className={`status status-${status}`}>{t(statusKey[status])}</p>
 
+        {status === 'wrong' && mistake && <WrongMoveFeedback refutation={mistake.refutation} />}
+
         {myTurn && hintLevel > 0 && (
           <div className="hint">
             <p>💡 {L(puzzle.explanation.hint)}</p>
@@ -180,10 +266,16 @@ export function PuzzlePlayer({ puzzle, onNext, hasNext }: Props) {
               {t('theme')}: {puzzle.motifs.map(motif).join(' · ')}
             </p>
             <p className="motif">{hintsUsed === 0 ? t('solvedNoHints') : t('solvedWithHints', { n: hintsUsed })}</p>
+            {mistakes > 0 && <p className="motif">{t('solvedMistakes', { n: mistakes })}</p>}
           </>
         )}
 
         <div className="buttons">
+          {status === 'wrong' && (
+            <button className="primary" onClick={tryAgain}>
+              {t('tryAgain')}
+            </button>
+          )}
           {myTurn && (
             <button onClick={showHint} disabled={hintLevel >= MAX_HINT_LEVEL}>
               {hintLevel === 0 ? t('hint') : t('hintMore')}
