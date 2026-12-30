@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { PuzzlePlayer } from './components/PuzzlePlayer'
-import { puzzles } from './data/puzzles'
+import { coursePuzzles as puzzles } from './data/loadPuzzles'
 import { initialLang, LangContext, saveLang, translate } from './i18n/lang'
 import type { Lang } from './i18n/lang'
 import './App.css'

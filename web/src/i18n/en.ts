@@ -54,6 +54,7 @@ export const en = {
   showOnBoard: 'Show on board',
   keyboardTip: 'Tip: use the ← → keys.',
 
+  motif_hangingPiece: 'Hanging piece',
   motif_backRankMate: 'Back-rank mate',
   motif_mateIn1: 'Mate in 1',
   motif_fork: 'Fork',

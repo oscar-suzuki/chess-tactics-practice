@@ -37,13 +37,18 @@ type Mistake = {
   refutation: Refutation | null
 }
 
+/** How the first solve of a puzzle went. Hints and wrong moves before a restart still count. */
+export type SolveResult = { hintsUsed: number; mistakes: number }
+
 type Props = {
   puzzle: Puzzle
   onNext: () => void
   hasNext: boolean
+  /** Called once, the first time the puzzle is solved. */
+  onSolved?: (result: SolveResult) => void
 }
 
-export function PuzzlePlayer({ puzzle, onNext, hasNext }: Props) {
+export function PuzzlePlayer({ puzzle, onNext, hasNext, onSolved }: Props) {
   const { t, L, motif } = useLang()
   const gameRef = useRef(new Chess(puzzle.fen))
   const timerRef = useRef<number | undefined>(undefined)
@@ -60,6 +65,9 @@ export function PuzzlePlayer({ puzzle, onNext, hasNext }: Props) {
   const [mistakes, setMistakes] = useState(0)
   /** Bumped on restart and unmount, so a late engine answer for an old attempt is ignored. */
   const attemptRef = useRef(0)
+  /** Totals since this puzzle was opened; unlike the counters above, restart doesn't clear them. */
+  const totalRef = useRef<SolveResult>({ hintsUsed: 0, mistakes: 0 })
+  const reportedRef = useRef(false)
 
   const color = playerColor(puzzle)
   const myTurn = status === 'yourTurn'
@@ -124,6 +132,7 @@ export function PuzzlePlayer({ puzzle, onNext, hasNext }: Props) {
     setLastMove([from, to])
     setFen(fenAfter)
     setMistakes((n) => n + 1)
+    totalRef.current.mistakes++
     setStatus('refuting')
 
     // A stored refutation was found by Stockfish in the pipeline and comes with its own explanation;
@@ -185,6 +194,10 @@ export function PuzzlePlayer({ puzzle, onNext, hasNext }: Props) {
     setHintLevel(0)
     if (result === 'solved') {
       setStatus('solved')
+      if (!reportedRef.current) {
+        reportedRef.current = true
+        onSolved?.({ ...totalRef.current })
+      }
     } else {
       setStatus('opponent')
       scheduleOpponent(moveIndex + 1)
@@ -206,6 +219,7 @@ export function PuzzlePlayer({ puzzle, onNext, hasNext }: Props) {
   function showHint() {
     setHintLevel((level) => Math.min(MAX_HINT_LEVEL, level + 1))
     setHintsUsed((n) => n + 1)
+    totalRef.current.hintsUsed++
   }
 
   if (showWalkthrough) {

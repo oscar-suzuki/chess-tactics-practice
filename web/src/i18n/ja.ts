@@ -56,6 +56,7 @@ export const ja: Record<MessageKey, string> = {
   showOnBoard: '盤面で見る',
   keyboardTip: 'ヒント：← → キーでも操作できます。',
 
+  motif_hangingPiece: '浮き駒',
   motif_backRankMate: 'バックランクメイト',
   motif_mateIn1: '1手メイト',
   motif_fork: 'フォーク（両取り）',
