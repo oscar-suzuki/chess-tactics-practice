@@ -46,9 +46,11 @@ type Props = {
   hasNext: boolean
   /** Called once, the first time the puzzle is solved. */
   onSolved?: (result: SolveResult) => void
+  /** Text for the next button (default: "Next puzzle →"). */
+  nextLabel?: string
 }
 
-export function PuzzlePlayer({ puzzle, onNext, hasNext, onSolved }: Props) {
+export function PuzzlePlayer({ puzzle, onNext, hasNext, onSolved, nextLabel }: Props) {
   const { t, L, motif } = useLang()
   const gameRef = useRef(new Chess(puzzle.fen))
   const timerRef = useRef<number | undefined>(undefined)
@@ -301,7 +303,7 @@ export function PuzzlePlayer({ puzzle, onNext, hasNext, onSolved }: Props) {
             </button>
           )}
           <button onClick={restart}>{t('restart')}</button>
-          {status === 'solved' && hasNext && <button onClick={onNext}>{t('next')}</button>}
+          {status === 'solved' && hasNext && <button onClick={onNext}>{nextLabel ?? t('next')}</button>}
         </div>
       </div>
     </div>

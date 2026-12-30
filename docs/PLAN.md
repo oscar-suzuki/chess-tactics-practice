@@ -156,7 +156,7 @@ Each step is small; stop for review after each.
 | 4 | Analysis: Stockfish + fact extraction (`pipeline/analyze.py` → `data/facts/`, 180 puzzles) | ✅ Done |
 | 5 | Explanations: write EN + JA from the facts, verify with `verify.py` (`data/explanations/`, 180 puzzles) | ✅ Done |
 | 6 | Wrong-move feedback: Stockfish WASM in the browser (`web/src/lib/engine.ts`, stored refutations first) | ✅ Done |
-| 7 | Daily session + progress: spaced repetition, review cap, calendar unlock | |
+| 7 | Daily session + progress: spaced repetition, review cap, calendar unlock (`web/src/lib/srs.ts`, `progress.ts`, `sessionBuilder.ts`; placeholder 16-day course until step 8) | ✅ Done |
 | 8 | Course plan for weeks 1–2 + weekly checkpoint | |
 
 After step 8, use the first two weeks for real, then scale up to all 26 weeks.

@@ -28,6 +28,18 @@ export type Progress = {
   cards: Record<string, Card>
   /** Every puzzle played, oldest first. */
   log: LogEntry[]
+  /** Today's course session (in progress or finished), so a reload resumes it. See sessionBuilder.ts. */
+  session?: SavedSession | null
+}
+
+export type SessionItem = { id: string; kind: PlayKind }
+
+export type SavedSession = {
+  date: DateKey
+  day: number
+  items: SessionItem[]
+  /** One per solved item, in order; items.length results means the session is finished. */
+  results: Outcome[]
 }
 
 export const STORAGE_KEY = 'progress'
