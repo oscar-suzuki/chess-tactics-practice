@@ -2,19 +2,20 @@ import { useEffect, useState } from 'react'
 import { Home } from './components/Home'
 import { SessionPlayer } from './components/SessionPlayer'
 import { Summary } from './components/Summary'
-import { coursePuzzles, getPuzzle } from './data/loadPuzzles'
+import { curriculum } from './data/curriculum'
+import { getPuzzle } from './data/loadPuzzles'
 import { initialLang, LangContext, saveLang, translate } from './i18n/lang'
 import type { Lang } from './i18n/lang'
 import { localDateKey } from './lib/dates'
 import type { DateKey } from './lib/dates'
 import { dayStatus, loadProgress, recordResult, saveProgress, seenPuzzles } from './lib/progress'
 import type { Progress, SessionItem } from './lib/progress'
-import { buildPlaceholderCourse, extraPracticeItems, solveCurrent, summarize, todaySession } from './lib/sessionBuilder'
+import { extraPracticeItems, solveCurrent, summarize, todaySession } from './lib/sessionBuilder'
 import type { Outcome } from './lib/srs'
 import './App.css'
 
-/** Placeholder course until step 8 adds curriculum.json. */
-const course = buildPlaceholderCourse(coursePuzzles)
+/** The puzzle ids of each course day (index 0 is day 1). */
+const course = curriculum.days.map((d) => d.puzzles)
 const exists = (id: string) => getPuzzle(id) !== undefined
 
 type Screen =

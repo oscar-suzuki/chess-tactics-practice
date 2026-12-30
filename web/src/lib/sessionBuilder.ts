@@ -1,44 +1,15 @@
 /**
  * Builds and runs a day's session: warm-up reviews first, then the day's new puzzles.
  *
- * Until step 8 adds curriculum.json, the course is a placeholder: each motif's puzzles
- * (in file order: hanging pieces, then mate in 1) sorted by rating and split into days
- * of about 12.
+ * `course` is the puzzle ids of each course day (index 0 is day 1), from curriculum.json.
  */
-import type { Puzzle } from '../data/puzzles'
 import type { DateKey } from './dates'
 import { completeDay, dayStatus, recordResult } from './progress'
 import type { PlayKind, Progress, SavedSession, SessionItem } from './progress'
 import { dueReviews, passed } from './srs'
 import type { Outcome } from './srs'
 
-export const NEW_PER_DAY = 12
 export const EXTRA_PRACTICE_SIZE = 10
-
-/** Split `ids` into the fewest days of at most `perDay`, as even as possible (earlier days get the extra one). */
-export function splitEvenly<T>(ids: T[], perDay: number): T[][] {
-  const days = Math.ceil(ids.length / perDay)
-  const out: T[][] = []
-  let start = 0
-  for (let d = 0; d < days; d++) {
-    const size = Math.floor(ids.length / days) + (d < ids.length % days ? 1 : 0)
-    out.push(ids.slice(start, start + size))
-    start += size
-  }
-  return out
-}
-
-/** Placeholder course: one block of days per motif, easiest puzzles first. Index 0 is day 1. */
-export function buildPlaceholderCourse(puzzles: Puzzle[], perDay: number = NEW_PER_DAY): string[][] {
-  const motifs = [...new Set(puzzles.map((p) => p.motifs[0]))]
-  return motifs.flatMap((motif) => {
-    const sorted = puzzles.filter((p) => p.motifs[0] === motif).sort((a, b) => a.rating - b.rating)
-    return splitEvenly(
-      sorted.map((p) => p.id),
-      perDay,
-    )
-  })
-}
 
 /**
  * Today's course session, or null if the day isn't available (already done today).

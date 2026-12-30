@@ -1,14 +1,11 @@
 import { describe, expect, it } from 'vitest'
-import { coursePuzzles } from '../data/loadPuzzles'
 import { addDays } from './dates'
 import { dayStatus, emptyProgress, recordResult } from './progress'
 import type { Progress } from './progress'
 import {
-  buildPlaceholderCourse,
   extraPracticeItems,
   isFinished,
   solveCurrent,
-  splitEvenly,
   summarize,
   todaySession,
 } from './sessionBuilder'
@@ -26,34 +23,6 @@ function playDay(progress: Progress, date: string, course: string[][], outcome =
   for (let i = 0; i < session.items.length; i++) p = solveCurrent(p, p.session!, outcome, date)
   return p
 }
-
-describe('splitEvenly', () => {
-  it('uses the fewest days and keeps them even', () => {
-    const ids = Array.from({ length: 90 }, (_, i) => i)
-    expect(splitEvenly(ids, 12).map((d) => d.length)).toEqual([12, 12, 11, 11, 11, 11, 11, 11])
-    expect(splitEvenly(ids, 12).flat()).toEqual(ids)
-    expect(splitEvenly([1, 2, 3], 12)).toEqual([[1, 2, 3]])
-    expect(splitEvenly([], 12)).toEqual([])
-  })
-})
-
-describe('placeholder course', () => {
-  const course = buildPlaceholderCourse(coursePuzzles)
-
-  it('has 16 days: 8 of hanging pieces, then 8 of mate in 1, each puzzle once', () => {
-    expect(course).toHaveLength(16)
-    expect(course.flat()).toHaveLength(180)
-    expect(new Set(course.flat()).size).toBe(180)
-    const motifOf = (id: string) => coursePuzzles.find((p) => p.id === id)!.motifs[0]
-    expect(course.slice(0, 8).flat().every((id) => motifOf(id) === 'hangingPiece')).toBe(true)
-    expect(course.slice(8).flat().every((id) => motifOf(id) === 'mateIn1')).toBe(true)
-  })
-
-  it('gets harder within each motif', () => {
-    const ratings = course.slice(0, 8).flat().map((id) => coursePuzzles.find((p) => p.id === id)!.rating)
-    expect([...ratings].sort((a, b) => a - b)).toEqual(ratings)
-  })
-})
 
 describe('todaySession', () => {
   const course = [['a', 'b', 'c'], ['d', 'e'], ['f']]
