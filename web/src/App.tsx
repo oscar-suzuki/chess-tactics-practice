@@ -10,13 +10,19 @@ import { localDateKey } from './lib/dates'
 import type { DateKey } from './lib/dates'
 import { dayStatus, loadProgress, recordResult, saveProgress, seenPuzzles } from './lib/progress'
 import type { Progress, SessionItem } from './lib/progress'
-import { extraPracticeItems, solveCurrent, summarize, todaySession } from './lib/sessionBuilder'
+import { checkpointScores, extraPracticeItems, solveCurrent, summarize, todaySession } from './lib/sessionBuilder'
 import type { Outcome } from './lib/srs'
 import './App.css'
 
-/** The puzzle ids of each course day (index 0 is day 1). */
-const course = curriculum.days.map((d) => d.puzzles)
+const course = curriculum.days
 const exists = (id: string) => getPuzzle(id) !== undefined
+const motifOf = (id: string) => getPuzzle(id)?.motifs[0]
+
+/** The week and motifs of a checkpoint day, or null for any other day. */
+function checkpointOf(day: number) {
+  const d = course[day - 1]
+  return d?.type === 'checkpoint' ? { week: d.week, motifs: d.motifs } : null
+}
 
 type Screen =
   | { kind: 'home' }
@@ -95,7 +101,16 @@ function App() {
       />
     )
   } else if (screen.kind === 'courseSummary' && saved) {
-    body = <Summary summary={summarize(saved.items, saved.results)} day={saved.day} courseDays={course.length} onHome={goHome} />
+    const cp = checkpointOf(saved.day)
+    body = (
+      <Summary
+        summary={summarize(saved.items, saved.results)}
+        day={saved.day}
+        courseDays={course.length}
+        checkpoint={cp && { week: cp.week, scores: checkpointScores(saved.items, saved.results, motifOf) }}
+        onHome={goHome}
+      />
+    )
   } else if (screen.kind === 'extra') {
     body = (
       <SessionPlayer
@@ -113,7 +128,8 @@ function App() {
       <Home
         status={status}
         session={session}
-        todayMotif={todayMotif ? (getPuzzle(todayMotif.id)?.motifs[0] ?? null) : null}
+        todayMotif={todayMotif ? (motifOf(todayMotif.id) ?? null) : null}
+        checkpoint={status.kind === 'available' ? checkpointOf(status.day) : null}
         courseDays={course.length}
         seenCount={seenPuzzles(progress).length}
         hasTodaySummary={!!saved && saved.date === today && saved.results.length >= saved.items.length}

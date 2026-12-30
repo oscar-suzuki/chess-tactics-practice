@@ -1,8 +1,10 @@
 /**
  * Builds and runs a day's session: warm-up reviews first, then the day's new puzzles.
  *
- * `course` is the puzzle ids of each course day (index 0 is day 1), from curriculum.json.
+ * `course` is the course days from curriculum.json (index 0 is day 1). On a checkpoint
+ * day the day's puzzles are checkpoint puzzles instead of new ones.
  */
+import type { CourseDay } from '../data/curriculum'
 import type { DateKey } from './dates'
 import { completeDay, dayStatus, recordResult } from './progress'
 import type { PlayKind, Progress, SavedSession, SessionItem } from './progress'
@@ -10,6 +12,11 @@ import { dueReviews, passed } from './srs'
 import type { Outcome } from './srs'
 
 export const EXTRA_PRACTICE_SIZE = 10
+/** A checkpoint motif under this share solved without help counts as weak. */
+export const CHECKPOINT_PASS = 0.7
+
+/** What a session needs to know about a course day. */
+export type DayPlan = Pick<CourseDay, 'type' | 'puzzles'>
 
 /**
  * Today's course session, or null if the day isn't available (already done today).
@@ -20,7 +27,7 @@ export const EXTRA_PRACTICE_SIZE = 10
 export function todaySession(
   progress: Progress,
   today: DateKey,
-  course: string[][],
+  course: DayPlan[],
   exists: (id: string) => boolean,
 ): SavedSession | null {
   const status = dayStatus(progress, today)
@@ -31,9 +38,11 @@ export function todaySession(
   const reviews: SessionItem[] = dueReviews(progress.cards, today)
     .filter(exists)
     .map((id) => ({ id, kind: 'review' }))
-  const fresh: SessionItem[] = (course[status.day - 1] ?? [])
+  const plan = course[status.day - 1]
+  const kind = plan?.type === 'checkpoint' ? 'checkpoint' : 'new'
+  const fresh: SessionItem[] = (plan?.puzzles ?? [])
     .filter((id) => exists(id) && !(id in progress.cards))
-    .map((id) => ({ id, kind: 'new' }))
+    .map((id) => ({ id, kind }))
   return { date: today, day: status.day, items: [...reviews, ...fresh], results: [] }
 }
 
@@ -88,4 +97,29 @@ export function summarize(items: SessionItem[], results: Outcome[]): Summary {
     }
   })
   return { ...all, byKind }
+}
+
+export type MotifScore = { motif: string; clean: number; total: number; weak: boolean }
+
+/**
+ * Checkpoint result per motif: how many checkpoint puzzles were solved without help.
+ * A motif under CHECKPOINT_PASS is weak. Motifs are in the order they first appear.
+ */
+export function checkpointScores(
+  items: SessionItem[],
+  results: Outcome[],
+  motifOf: (id: string) => string | undefined,
+): MotifScore[] {
+  const scores = new Map<string, MotifScore>()
+  results.forEach((r, i) => {
+    const item = items[i]
+    const motif = item.kind === 'checkpoint' ? motifOf(item.id) : undefined
+    if (motif === undefined) return
+    const score = scores.get(motif) ?? { motif, clean: 0, total: 0, weak: false }
+    score.total++
+    if (passed(r)) score.clean++
+    score.weak = score.clean < CHECKPOINT_PASS * score.total
+    scores.set(motif, score)
+  })
+  return [...scores.values()]
 }

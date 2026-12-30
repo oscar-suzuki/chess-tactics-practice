@@ -9,6 +9,7 @@ import { PuzzlePlayer } from './PuzzlePlayer'
 const sectionKey: Record<PlayKind, MessageKey> = {
   review: 'section_review',
   new: 'section_new',
+  checkpoint: 'section_checkpoint',
   extra: 'section_extra',
 }
 

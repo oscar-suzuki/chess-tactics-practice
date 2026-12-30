@@ -12,11 +12,12 @@ import { schedule } from './srs'
 import type { Card, Outcome } from './srs'
 
 /**
- * new    = first time, from today's lesson (starts a card)
- * review = a due review (moves the card)
- * extra  = extra practice (logged only; the schedule doesn't change)
+ * new        = first time, from today's lesson (starts a card)
+ * checkpoint = first time, on a weekly checkpoint day (starts a card, like new)
+ * review     = a due review (moves the card)
+ * extra      = extra practice (logged only; the schedule doesn't change)
  */
-export type PlayKind = 'new' | 'review' | 'extra'
+export type PlayKind = 'new' | 'checkpoint' | 'review' | 'extra'
 
 export type LogEntry = Outcome & { id: string; date: DateKey; day: number; kind: PlayKind }
 

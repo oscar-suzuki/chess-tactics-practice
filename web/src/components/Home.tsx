@@ -7,6 +7,8 @@ type Props = {
   session: SavedSession | null
   /** The motif of today's new puzzles, if any. */
   todayMotif: string | null
+  /** Set when today is a checkpoint day. */
+  checkpoint: { week: number; motifs: string[] } | null
   courseDays: number
   seenCount: number
   hasTodaySummary: boolean
@@ -15,8 +17,8 @@ type Props = {
   onSummary: () => void
 }
 
-export function Home({ status, session, todayMotif, courseDays, seenCount, hasTodaySummary, onStart, onExtra, onSummary }: Props) {
-  const { t, motif } = useLang()
+export function Home({ status, session, todayMotif, checkpoint, courseDays, seenCount, hasTodaySummary, onStart, onExtra, onSummary }: Props) {
+  const { t, lang, motif } = useLang()
   const dayLabel = status.day <= courseDays ? t('home_dayOf', { n: status.day, total: courseDays }) : t('home_day', { n: status.day })
 
   const extra = seenCount > 0 && (
@@ -40,6 +42,7 @@ export function Home({ status, session, todayMotif, courseDays, seenCount, hasTo
   const items = session?.items ?? []
   const reviews = items.filter((i) => i.kind === 'review').length
   const fresh = items.filter((i) => i.kind === 'new').length
+  const checkpointCount = items.filter((i) => i.kind === 'checkpoint').length
   const done = session?.results.length ?? 0
 
   return (
@@ -50,8 +53,20 @@ export function Home({ status, session, todayMotif, courseDays, seenCount, hasTo
         <p>{t('home_nothingToday')}</p>
       ) : (
         <>
-          <p>{t('home_counts', { reviews, fresh })}</p>
+          <p>
+            {checkpointCount > 0
+              ? t('home_countsCheckpoint', { reviews, n: checkpointCount })
+              : t('home_counts', { reviews, fresh })}
+          </p>
           {todayMotif && <p>{t('home_todayMotif', { motif: motif(todayMotif) })}</p>}
+          {checkpoint && checkpointCount > 0 && (
+            <p>
+              {t('home_checkpoint', {
+                week: checkpoint.week,
+                motifs: new Intl.ListFormat(lang).format(checkpoint.motifs.map(motif)),
+              })}
+            </p>
+          )}
           <div className="buttons">
             <button className="primary" onClick={onStart}>
               {done > 0 ? t('home_continue', { done, total: items.length }) : t('home_start')}
