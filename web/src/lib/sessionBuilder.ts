@@ -64,7 +64,8 @@ export function reservePlan(
 
 /**
  * Today's course session, or null if the day isn't available (already done today).
- * A saved session for today is resumed. New puzzles already played (for example in an
+ * A saved session for today is resumed, unless one of its puzzles no longer exists
+ * (the course data changed); then it is built again. New puzzles already played (for example in an
  * unfinished session yesterday) are left out, since they already have a review schedule.
  * After the last course day there are no new puzzles, only reviews.
  */
@@ -78,7 +79,9 @@ export function todaySession(
   const status = dayStatus(progress, today)
   if (status.kind !== 'available') return null
   const saved = progress.session
-  if (saved && saved.date === today && saved.day === status.day) return saved
+  if (saved && saved.date === today && saved.day === status.day && saved.items.every((i) => exists(i.id))) {
+    return saved
+  }
 
   const reviews: SessionItem[] = dueReviews(progress.cards, today)
     .filter(exists)

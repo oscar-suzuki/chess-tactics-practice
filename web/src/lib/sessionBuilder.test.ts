@@ -68,6 +68,14 @@ describe('todaySession', () => {
     expect(todaySession(p1, today, course, exists)).toEqual({ ...s, results: [clean] })
   })
 
+  it('rebuilds a saved session when one of its puzzles no longer exists', () => {
+    const s = todaySession(emptyProgress(), today, puzzleDays(['a', 'old', 'b']), exists)!
+    const p1 = solveCurrent(emptyProgress(), s, clean, today) // "a" played, then "old" was replaced by "c"
+    const s2 = todaySession(p1, today, course, (id) => id !== 'old')!
+    expect(s2.items.map((i) => i.id)).toEqual(['b', 'c'])
+    expect(s2.results).toEqual([])
+  })
+
   it("rebuilds an unfinished session on a later date, without the new puzzles already played", () => {
     const s = todaySession(emptyProgress(), today, course, exists)!
     const p1 = solveCurrent(emptyProgress(), s, clean, today) // only "a" played (due in 3 days)
