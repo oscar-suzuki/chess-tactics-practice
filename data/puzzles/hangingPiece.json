@@ -3,8 +3,8 @@
  "source": "Lichess puzzle database (CC0), https://database.lichess.org/#puzzles",
  "filters": {
   "motif": "hangingPiece",
-  "min_rating": 400,
-  "max_rating": 900,
+  "min_rating": 800,
+  "max_rating": 1100,
   "bands": 3,
   "per_band": 30,
   "max_moves": 4,
@@ -16,1444 +16,6 @@
   "min_plays": 100
  },
  "puzzles": [
-  {
-   "id": "xi9HI",
-   "fen": "6k1/p6p/2p1p1p1/8/8/4q1P1/PPPQ4/1K1N1r2 w - - 0 25",
-   "moves": [
-    "d2e3",
-    "f1d1",
-    "e3c1",
-    "d1c1"
-   ],
-   "rating": 404,
-   "themes": [
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "master",
-    "masterVsMaster",
-    "short"
-   ],
-   "popularity": 80,
-   "plays": 765,
-   "gameUrl": "https://lichess.org/game/nEeSIpGs#49"
-  },
-  {
-   "id": "qRvwv",
-   "fen": "r7/1p2kn1p/p3bnp1/3p1pB1/8/3B4/P1PK2PP/4RR2 w - - 4 23",
-   "moves": [
-    "e1e6",
-    "e7e6",
-    "g5f6",
-    "e6f6"
-   ],
-   "rating": 452,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 88,
-   "plays": 942,
-   "gameUrl": "https://lichess.org/game/tsnLbkVY#45"
-  },
-  {
-   "id": "BSFLL",
-   "fen": "2rq1rk1/1b1n1ppp/p1p1p3/1pR1N3/3P4/3BP3/PP3PPP/3Q1RK1 w - - 3 16",
-   "moves": [
-    "d3h7",
-    "g8h7",
-    "e5d7",
-    "d8d7"
-   ],
-   "rating": 454,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 369,
-   "gameUrl": "https://lichess.org/game/N0UavizU#31"
-  },
-  {
-   "id": "MO9XC",
-   "fen": "r2qr1k1/pp1n1ppp/2pb4/8/3PB1b1/5N2/PP3PPP/R1BQR1K1 w - - 1 13",
-   "moves": [
-    "e4h7",
-    "g8h7",
-    "e1e8",
-    "d8e8"
-   ],
-   "rating": 458,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "opening",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 306,
-   "gameUrl": "https://lichess.org/game/uMxWMw4U#25"
-  },
-  {
-   "id": "kWv99",
-   "fen": "2r5/6kn/p2p2pR/1p6/4P3/6N1/P2Q2PK/2q5 w - - 4 42",
-   "moves": [
-    "h6g6",
-    "g7g6",
-    "d2c1",
-    "c8c1"
-   ],
-   "rating": 472,
-   "themes": [
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "short"
-   ],
-   "popularity": 84,
-   "plays": 335,
-   "gameUrl": "https://lichess.org/game/PFh8bln1#83"
-  },
-  {
-   "id": "zPSfF",
-   "fen": "5k2/6rP/6Q1/2Pb1p2/p7/K2P4/1P6/8 w - - 1 52",
-   "moves": [
-    "g6g7",
-    "f8g7",
-    "h7h8q",
-    "g7h8"
-   ],
-   "rating": 480,
-   "themes": [
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "master",
-    "short"
-   ],
-   "popularity": 98,
-   "plays": 799,
-   "gameUrl": "https://lichess.org/game/3yIRW9PB#103"
-  },
-  {
-   "id": "19gVn",
-   "fen": "B4r1k/6pp/p3Q1q1/1b3R2/6p1/4N1P1/PP3P2/6K1 b - - 0 28",
-   "moves": [
-    "g6e6",
-    "f5f8",
-    "e6g8",
-    "f8g8"
-   ],
-   "rating": 494,
-   "themes": [
-    "advantage",
-    "endgame",
-    "hangingPiece",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 171,
-   "gameUrl": "https://lichess.org/game/D9e9e0Pu/black#56"
-  },
-  {
-   "id": "Dpg6K",
-   "fen": "4r1k1/1br1np2/5B1p/p4Rp1/P3p3/1BP4P/2P3P1/3R2K1 w - - 6 27",
-   "moves": [
-    "b3f7",
-    "g8f7",
-    "f6e7",
-    "f7e7"
-   ],
-   "rating": 500,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 96,
-   "plays": 971,
-   "gameUrl": "https://lichess.org/game/YkqtBtw8#53"
-  },
-  {
-   "id": "QL7GL",
-   "fen": "8/1p2nk1p/5pp1/3p4/5P2/1P2RBPP/Q4PK1/1rq5 w - - 26 45",
-   "moves": [
-    "e3e7",
-    "f7e7",
-    "a2b1",
-    "c1b1"
-   ],
-   "rating": 508,
-   "themes": [
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "master",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 386,
-   "gameUrl": "https://lichess.org/game/L8C57Xu3#89"
-  },
-  {
-   "id": "oQWxr",
-   "fen": "r3k2r/1pqbbpp1/p2p4/6PB/3pPP2/2N2Q2/PPP5/R3K2R w KQkq - 0 17",
-   "moves": [
-    "h5f7",
-    "e8f7",
-    "g5g6",
-    "f7g6"
-   ],
-   "rating": 520,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 313,
-   "gameUrl": "https://lichess.org/game/p1LEdcJk#33"
-  },
-  {
-   "id": "T1Y5o",
-   "fen": "1n5k/p5pp/4Q1b1/2qBp3/8/P2P3P/KP2P3/5rNR b - - 2 26",
-   "moves": [
-    "c5d5",
-    "e6d5",
-    "g6f7",
-    "d5f7"
-   ],
-   "rating": 520,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 93,
-   "plays": 1708,
-   "gameUrl": "https://lichess.org/game/0Ge1xVzz/black#52"
-  },
-  {
-   "id": "cZZKh",
-   "fen": "2k2r2/ppp3pp/8/2bNq1p1/5r2/1Q5P/PPP3P1/3RR2K b - - 0 21",
-   "moves": [
-    "e5e1",
-    "d1e1",
-    "f4f1",
-    "e1f1"
-   ],
-   "rating": 521,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 81,
-   "plays": 218,
-   "gameUrl": "https://lichess.org/game/eF0pwgPa/black#42"
-  },
-  {
-   "id": "KIhii",
-   "fen": "8/5pk1/4p2p/6n1/8/6P1/5PBK/4R3 w - - 3 49",
-   "moves": [
-    "g2f3",
-    "g5f3",
-    "h2g2",
-    "f3e1"
-   ],
-   "rating": 525,
-   "themes": [
-    "crushing",
-    "endgame",
-    "fork",
-    "hangingPiece",
-    "master",
-    "short"
-   ],
-   "popularity": 82,
-   "plays": 525,
-   "gameUrl": "https://lichess.org/game/9rl3fxHg#97"
-  },
-  {
-   "id": "6VboN",
-   "fen": "4r3/p2k3p/2pB1np1/3R4/4NP2/P1P2KPP/2P5/8 b - - 0 31",
-   "moves": [
-    "c6d5",
-    "e4f6",
-    "d7d6",
-    "f6e8"
-   ],
-   "rating": 528,
-   "themes": [
-    "crushing",
-    "endgame",
-    "fork",
-    "hangingPiece",
-    "short"
-   ],
-   "popularity": 82,
-   "plays": 481,
-   "gameUrl": "https://lichess.org/game/6latOsla/black#62"
-  },
-  {
-   "id": "dv1kk",
-   "fen": "r2q2k1/pp3p1p/4rnp1/2pp1p2/2P5/3QPN1P/PP3PP1/3R1RK1 b - - 0 16",
-   "moves": [
-    "d5c4",
-    "d3d8",
-    "a8d8",
-    "d1d8"
-   ],
-   "rating": 531,
-   "themes": [
-    "crushing",
-    "hangingPiece",
-    "kingsideAttack",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 86,
-   "plays": 1245,
-   "gameUrl": "https://lichess.org/game/rnMFyVEn/black#32"
-  },
-  {
-   "id": "TUjeK",
-   "fen": "8/2p3p1/4R1p1/8/3P4/P2kn1KP/1P2p1P1/4Rr2 w - - 8 35",
-   "moves": [
-    "e6e3",
-    "d3e3",
-    "e1e2",
-    "e3e2"
-   ],
-   "rating": 537,
-   "themes": [
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "rookEndgame",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 387,
-   "gameUrl": "https://lichess.org/game/eN8i081Q#69"
-  },
-  {
-   "id": "ZzScv",
-   "fen": "1r4k1/2p2p2/2r3p1/p1q2p2/2Bnp3/P1Q1N3/1PP2P2/2K1R2R w - - 8 34",
-   "moves": [
-    "c4f7",
-    "g8f7",
-    "c3c5",
-    "c6c5"
-   ],
-   "rating": 538,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "master",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 420,
-   "gameUrl": "https://lichess.org/game/DTBWzZvc#67"
-  },
-  {
-   "id": "Mv3Z6",
-   "fen": "1k6/1p1r2bp/5R2/2Np4/PP3p1P/2P5/2K2nP1/8 b - - 4 40",
-   "moves": [
-    "g7f6",
-    "c5d7",
-    "b8c7",
-    "d7f6"
-   ],
-   "rating": 538,
-   "themes": [
-    "advantage",
-    "endgame",
-    "fork",
-    "hangingPiece",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 776,
-   "gameUrl": "https://lichess.org/game/cDhRtHaq/black#80"
-  },
-  {
-   "id": "5d1ky",
-   "fen": "r4rk1/p1qb1ppp/1p1bp3/2pp3n/3P1B2/2PBPN2/PP3PPP/R2Q1RK1 w - - 0 12",
-   "moves": [
-    "d3h7",
-    "g8h7",
-    "f4d6",
-    "c7d6"
-   ],
-   "rating": 539,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 190,
-   "gameUrl": "https://lichess.org/game/G0ZVetTa#23"
-  },
-  {
-   "id": "KRSow",
-   "fen": "r7/1R1P4/2k1K3/8/8/8/8/8 w - - 0 70",
-   "moves": [
-    "b7b8",
-    "a8b8",
-    "d7d8r",
-    "b8d8"
-   ],
-   "rating": 542,
-   "themes": [
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "rookEndgame",
-    "short"
-   ],
-   "popularity": 88,
-   "plays": 440,
-   "gameUrl": "https://lichess.org/game/aol9C9Bt#139"
-  },
-  {
-   "id": "HsrV5",
-   "fen": "r3k3/ppp1qp1p/2n1b1r1/8/2p2B2/2P2N2/P3QPPP/3R1RK1 b q - 0 15",
-   "moves": [
-    "g6g2",
-    "g1g2",
-    "e6h3",
-    "g2h3"
-   ],
-   "rating": 543,
-   "themes": [
-    "crushing",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 95,
-   "plays": 1005,
-   "gameUrl": "https://lichess.org/game/F3ImyhEk/black#30"
-  },
-  {
-   "id": "NqdUo",
-   "fen": "5r2/4KP2/6R1/p2p3p/2p4P/P1P5/1P3kp1/8 b - - 3 55",
-   "moves": [
-    "f8f7",
-    "e7f7",
-    "g2g1q",
-    "g6g1"
-   ],
-   "rating": 552,
-   "themes": [
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "master",
-    "masterVsMaster",
-    "rookEndgame",
-    "short"
-   ],
-   "popularity": 80,
-   "plays": 702,
-   "gameUrl": "https://lichess.org/game/1Y0lNTB9/black#110"
-  },
-  {
-   "id": "RtjE4",
-   "fen": "2r1k2r/3b1ppp/p3pn2/qp1P4/6P1/bNN1B2P/1PPQ1P2/2KR3R b k - 1 15",
-   "moves": [
-    "a3b2",
-    "c1b2",
-    "a5c3",
-    "d2c3"
-   ],
-   "rating": 557,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 274,
-   "gameUrl": "https://lichess.org/game/1O3TkeaZ/black#30"
-  },
-  {
-   "id": "Eh3uL",
-   "fen": "1k2r3/ppq3p1/2p2p1p/2b2P2/4p1P1/5Q1P/PPP2B2/2K1R3 b - - 1 24",
-   "moves": [
-    "e4f3",
-    "e1e8",
-    "c7d8",
-    "e8d8"
-   ],
-   "rating": 559,
-   "themes": [
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "queensideAttack",
-    "short"
-   ],
-   "popularity": 91,
-   "plays": 1740,
-   "gameUrl": "https://lichess.org/game/Fn1qZviB/black#48"
-  },
-  {
-   "id": "o5cZ3",
-   "fen": "4R3/1rk1bBr1/p2p4/2pPpQN1/nqp1P3/2N1BP2/PPR5/1K6 w - - 1 35",
-   "moves": [
-    "f5d7",
-    "c7d7",
-    "e8e7",
-    "d7e7"
-   ],
-   "rating": 559,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 319,
-   "gameUrl": "https://lichess.org/game/TLfAwbff#69"
-  },
-  {
-   "id": "kEc2Z",
-   "fen": "rn2k3/ppp3qp/3p2pB/4Pr2/3P4/2N4Q/PPP4K/R7 b q - 1 18",
-   "moves": [
-    "g7h6",
-    "h3h6",
-    "f5h5",
-    "h6h5"
-   ],
-   "rating": 560,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 407,
-   "gameUrl": "https://lichess.org/game/5IHQcPcW/black#36"
-  },
-  {
-   "id": "k87d1",
-   "fen": "3k4/pp6/8/7p/5P2/P1K1p3/1PP1B3/3r4 b - - 1 40",
-   "moves": [
-    "h5h4",
-    "e2d1",
-    "e3e2",
-    "d1e2"
-   ],
-   "rating": 560,
-   "themes": [
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "short"
-   ],
-   "popularity": 82,
-   "plays": 171,
-   "gameUrl": "https://lichess.org/game/TpbZ0FaD/black#80"
-  },
-  {
-   "id": "fc9y1",
-   "fen": "r3kb1r/pppbnppp/2n5/1B2P3/3N4/8/PPP2PPP/R1BNK2R w KQkq - 5 10",
-   "moves": [
-    "f2f4",
-    "c6d4",
-    "b5d7",
-    "e8d7"
-   ],
-   "rating": 564,
-   "themes": [
-    "crushing",
-    "hangingPiece",
-    "opening",
-    "short"
-   ],
-   "popularity": 80,
-   "plays": 1114,
-   "gameUrl": "https://lichess.org/game/AJJTFw38#19"
-  },
-  {
-   "id": "mJ1Zr",
-   "fen": "8/2p3k1/1p3p2/4p3/2P1Pp2/1bPB1P2/pK6/8 b - - 1 44",
-   "moves": [
-    "b3c4",
-    "d3c4",
-    "a2a1r",
-    "b2a1"
-   ],
-   "rating": 564,
-   "themes": [
-    "bishopEndgame",
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "short"
-   ],
-   "popularity": 92,
-   "plays": 197,
-   "gameUrl": "https://lichess.org/game/HyLAxbwd/black#88"
-  },
-  {
-   "id": "zK9Ai",
-   "fen": "2krr3/ppp2ppp/2n5/6Q1/6q1/PP3N2/4BPPP/R3K2R b KQ - 0 17",
-   "moves": [
-    "e8e2",
-    "e1e2",
-    "g4g5",
-    "f3g5"
-   ],
-   "rating": 564,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 385,
-   "gameUrl": "https://lichess.org/game/Nb0qJHcG/black#34"
-  },
-  {
-   "id": "840FV",
-   "fen": "r1b1k2r/pp3pp1/4p2p/q1b1Q3/2B5/2N5/PP3PPP/R3R1K1 b kq - 0 15",
-   "moves": [
-    "c5f2",
-    "g1f2",
-    "a5e5",
-    "e1e5"
-   ],
-   "rating": 572,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 85,
-   "plays": 860,
-   "gameUrl": "https://lichess.org/game/4Yl1v7br/black#30"
-  },
-  {
-   "id": "spqLU",
-   "fen": "2qrr1k1/pp1b1p1p/2p2pp1/8/2PP1b1N/3Q3P/PP3PP1/1B1RR1K1 b - - 1 20",
-   "moves": [
-    "f4h2",
-    "g1h2",
-    "e8e1",
-    "d1e1"
-   ],
-   "rating": 580,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 614,
-   "gameUrl": "https://lichess.org/game/PSRGVuCh/black#40"
-  },
-  {
-   "id": "bLC9t",
-   "fen": "1r3rn1/1q1k1pb1/2n1p1p1/3pP1B1/Bp1P2N1/5Q1P/P4P2/1R3RK1 w - - 0 24",
-   "moves": [
-    "b1b4",
-    "b7b4",
-    "a4c6",
-    "d7c6"
-   ],
-   "rating": 622,
-   "themes": [
-    "crushing",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 86,
-   "plays": 153,
-   "gameUrl": "https://lichess.org/game/mT7WRBGB#47"
-  },
-  {
-   "id": "d8QOT",
-   "fen": "2rr2k1/p2b1ppp/4p3/2P5/2B5/2P5/P4PPP/R2R2K1 w - - 3 19",
-   "moves": [
-    "c4b5",
-    "d7b5",
-    "d1d8",
-    "c8d8"
-   ],
-   "rating": 626,
-   "themes": [
-    "advantage",
-    "endgame",
-    "hangingPiece",
-    "short"
-   ],
-   "popularity": 95,
-   "plays": 251,
-   "gameUrl": "https://lichess.org/game/F9QStscz#37"
-  },
-  {
-   "id": "EQ00K",
-   "fen": "r1bqk2r/ppppnppp/2n5/4b3/2B1P3/2P2N2/PP3PPP/RNBQK2R w KQkq - 0 7",
-   "moves": [
-    "c4f7",
-    "e8f7",
-    "f3e5",
-    "c6e5"
-   ],
-   "rating": 626,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "opening",
-    "short"
-   ],
-   "popularity": 86,
-   "plays": 257,
-   "gameUrl": "https://lichess.org/game/H4lGigwK#13"
-  },
-  {
-   "id": "WAl2p",
-   "fen": "4q1k1/4br2/4Qp1p/2p5/5P2/4B3/PPP3PP/3R1RK1 w - - 0 23",
-   "moves": [
-    "e3c5",
-    "e7c5",
-    "g1h1",
-    "e8e6"
-   ],
-   "rating": 631,
-   "themes": [
-    "advantage",
-    "discoveredAttack",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 85,
-   "plays": 439,
-   "gameUrl": "https://lichess.org/game/o2rwB34n#45"
-  },
-  {
-   "id": "QPEMc",
-   "fen": "3r2k1/2p1bpp1/p1p4p/8/4PP2/8/PPK1N1PP/3rB1R1 b - - 5 22",
-   "moves": [
-    "e7b4",
-    "e1b4",
-    "d1g1",
-    "e2g1"
-   ],
-   "rating": 637,
-   "themes": [
-    "advantage",
-    "endgame",
-    "hangingPiece",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 352,
-   "gameUrl": "https://lichess.org/game/z1OwdP9P/black#44"
-  },
-  {
-   "id": "4JLLS",
-   "fen": "2kr4/pp6/n3b2p/2p2p2/1PPb2p1/P7/3RBPPP/3R2K1 b - - 0 28",
-   "moves": [
-    "d4f2",
-    "g1f2",
-    "d8d2",
-    "d1d2"
-   ],
-   "rating": 639,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 426,
-   "gameUrl": "https://lichess.org/game/VVyHHK3j/black#56"
-  },
-  {
-   "id": "Lvhnl",
-   "fen": "1r4k1/p4pbp/2p1pnp1/2p5/2P5/PPN1P2P/1B3PP1/3R2K1 w - - 2 18",
-   "moves": [
-    "c3e4",
-    "f6e4",
-    "b2g7",
-    "g8g7"
-   ],
-   "rating": 647,
-   "themes": [
-    "advantage",
-    "endgame",
-    "hangingPiece",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 323,
-   "gameUrl": "https://lichess.org/game/o5zz3vVf#35"
-  },
-  {
-   "id": "ndHLD",
-   "fen": "3r4/3P4/3R4/8/8/6p1/4k1Kp/8 b - - 9 57",
-   "moves": [
-    "d8d7",
-    "d6d7",
-    "h2h1b",
-    "g2h1"
-   ],
-   "rating": 651,
-   "themes": [
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "rookEndgame",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 699,
-   "gameUrl": "https://lichess.org/game/sjoXQ5Pm/black#114"
-  },
-  {
-   "id": "t8pY2",
-   "fen": "8/8/7k/p1p4P/2P5/2N4R/P3PK2/2r5 w - - 1 36",
-   "moves": [
-    "f2e3",
-    "c1c3",
-    "e3d2",
-    "c3h3"
-   ],
-   "rating": 658,
-   "themes": [
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "master",
-    "short",
-    "skewer"
-   ],
-   "popularity": 100,
-   "plays": 371,
-   "gameUrl": "https://lichess.org/game/ohl2w60S#71"
-  },
-  {
-   "id": "gj2bh",
-   "fen": "7k/8/6pp/2r2p2/1pK5/2R4P/5PP1/8 w - - 0 39",
-   "moves": [
-    "c4c5",
-    "b4c3",
-    "c5d4",
-    "c3c2"
-   ],
-   "rating": 677,
-   "themes": [
-    "advancedPawn",
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "master",
-    "short"
-   ],
-   "popularity": 93,
-   "plays": 620,
-   "gameUrl": "https://lichess.org/game/TKZ0O1kq#77"
-  },
-  {
-   "id": "GW6wn",
-   "fen": "r1bqkbnr/pppn2pp/8/5p2/4p3/5NP1/PPP1PPBP/RNBQ1RK1 w kq - 0 7",
-   "moves": [
-    "f3e5",
-    "d7e5",
-    "d1d8",
-    "e8d8"
-   ],
-   "rating": 685,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "opening",
-    "short"
-   ],
-   "popularity": 85,
-   "plays": 1700,
-   "gameUrl": "https://lichess.org/game/7kbf09QP#13"
-  },
-  {
-   "id": "D9NiO",
-   "fen": "4r2r/p2b4/2pb1kn1/2Np2N1/5p1p/8/PPP2PPB/3RR1K1 w - - 5 25",
-   "moves": [
-    "c5d7",
-    "f6g5",
-    "e1e8",
-    "h8e8"
-   ],
-   "rating": 687,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "master",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 221,
-   "gameUrl": "https://lichess.org/game/rS6QvyYg#49"
-  },
-  {
-   "id": "hefnc",
-   "fen": "r2q1rk1/pb3ppp/1pnbp3/2p5/3PB3/2P2NB1/PP3PPP/R2QK2R w KQ - 1 12",
-   "moves": [
-    "e4h7",
-    "g8h7",
-    "g3d6",
-    "d8d6"
-   ],
-   "rating": 690,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "master",
-    "opening",
-    "short"
-   ],
-   "popularity": 84,
-   "plays": 490,
-   "gameUrl": "https://lichess.org/game/C5PnuibG#23"
-  },
-  {
-   "id": "axK0v",
-   "fen": "rq3rk1/1bp1Rppp/p7/3n1B2/Np3Q2/8/PPP2PPP/2KR4 w - - 2 19",
-   "moves": [
-    "d1d5",
-    "b7d5",
-    "f5h7",
-    "g8h7"
-   ],
-   "rating": 695,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 442,
-   "gameUrl": "https://lichess.org/game/L0KizutM#37"
-  },
-  {
-   "id": "60Oan",
-   "fen": "6k1/5p1p/1r2p1p1/4P3/2B2P2/4P3/1n3KPP/1R6 w - - 2 32",
-   "moves": [
-    "f2e2",
-    "b2c4",
-    "b1b6",
-    "c4b6"
-   ],
-   "rating": 697,
-   "themes": [
-    "advantage",
-    "endgame",
-    "hangingPiece",
-    "short"
-   ],
-   "popularity": 85,
-   "plays": 1017,
-   "gameUrl": "https://lichess.org/game/ytsqYf9u#63"
-  },
-  {
-   "id": "RBCHr",
-   "fen": "8/pp6/6BP/2Pk3K/8/1P6/P7/2b5 w - - 1 56",
-   "moves": [
-    "g6e4",
-    "d5e4",
-    "c5c6",
-    "b7c6"
-   ],
-   "rating": 699,
-   "themes": [
-    "advantage",
-    "bishopEndgame",
-    "endgame",
-    "hangingPiece",
-    "short"
-   ],
-   "popularity": 87,
-   "plays": 477,
-   "gameUrl": "https://lichess.org/game/sfKDhLDh#111"
-  },
-  {
-   "id": "kiUFQ",
-   "fen": "8/4k2p/2K3pP/1p1P2P1/p1b5/P7/1P6/8 b - - 2 59",
-   "moves": [
-    "c4d5",
-    "c6d5",
-    "b5b4",
-    "a3b4"
-   ],
-   "rating": 705,
-   "themes": [
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 580,
-   "gameUrl": "https://lichess.org/game/izOIheRu/black#118"
-  },
-  {
-   "id": "L28vr",
-   "fen": "8/3N2k1/4K1p1/p1p3P1/P1P1n2P/8/8/8 w - - 2 45",
-   "moves": [
-    "d7c5",
-    "e4c5",
-    "e6d5",
-    "c5a4"
-   ],
-   "rating": 706,
-   "themes": [
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "knightEndgame",
-    "master",
-    "short"
-   ],
-   "popularity": 82,
-   "plays": 125,
-   "gameUrl": "https://lichess.org/game/QNTHNWWt#89"
-  },
-  {
-   "id": "QQFBa",
-   "fen": "7k/2B3pp/K1B5/p7/P7/8/P6P/2r5 w - - 3 43",
-   "moves": [
-    "c7d6",
-    "c1c6",
-    "a6a5",
-    "c6d6"
-   ],
-   "rating": 707,
-   "themes": [
-    "crushing",
-    "endgame",
-    "fork",
-    "hangingPiece",
-    "master",
-    "short"
-   ],
-   "popularity": 85,
-   "plays": 102,
-   "gameUrl": "https://lichess.org/game/TUqWUAO6#85"
-  },
-  {
-   "id": "Gqy7H",
-   "fen": "4k3/8/1PK2p2/4pPp1/4P3/4bP2/8/8 b - - 0 76",
-   "moves": [
-    "e3b6",
-    "c6b6",
-    "g5g4",
-    "f3g4"
-   ],
-   "rating": 709,
-   "themes": [
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "short"
-   ],
-   "popularity": 87,
-   "plays": 280,
-   "gameUrl": "https://lichess.org/game/TFo5LRo7/black#152"
-  },
-  {
-   "id": "mDxnD",
-   "fen": "3br3/1p3pkp/pnr3p1/n1p5/P3P1N1/2P1BP2/4B1PP/1R1R2K1 w - - 8 26",
-   "moves": [
-    "e3c5",
-    "c6c5",
-    "d1d8",
-    "e8d8"
-   ],
-   "rating": 711,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 8942,
-   "gameUrl": "https://lichess.org/game/9QuVR00l#51"
-  },
-  {
-   "id": "puX3G",
-   "fen": "r5k1/3b1rpp/pq2p3/3pP3/1p4nP/2PB1N2/PP3PP1/R2QK2R w KQ - 1 17",
-   "moves": [
-    "d3h7",
-    "g8h7",
-    "d1d4",
-    "b6d4"
-   ],
-   "rating": 714,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 82,
-   "plays": 258,
-   "gameUrl": "https://lichess.org/game/ROkRipAe#33"
-  },
-  {
-   "id": "v3jER",
-   "fen": "2r3k1/5p2/3RqBp1/4Pp1p/5P1P/7K/6P1/8 b - - 5 37",
-   "moves": [
-    "e6d6",
-    "e5d6",
-    "c8b8",
-    "d6d7"
-   ],
-   "rating": 715,
-   "themes": [
-    "advancedPawn",
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 883,
-   "gameUrl": "https://lichess.org/game/Icljp8uA/black#74"
-  },
-  {
-   "id": "uNYfU",
-   "fen": "r1b2rk1/pp3pbp/2pp1np1/2nPp3/2P1P3/2NBBN1P/PqQ2PP1/R3K2R w KQ - 0 13",
-   "moves": [
-    "c2b2",
-    "c5d3",
-    "e1e2",
-    "d3b2"
-   ],
-   "rating": 716,
-   "themes": [
-    "advantage",
-    "fork",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 518,
-   "gameUrl": "https://lichess.org/game/BMtlv6IJ#25"
-  },
-  {
-   "id": "pc9Qd",
-   "fen": "2q1k2r/r4pbp/p2p2p1/1p1N4/3pP1n1/3P2P1/PPP3BP/R2Q1RK1 w k - 0 19",
-   "moves": [
-    "d1g4",
-    "c8g4",
-    "d5f6",
-    "g7f6"
-   ],
-   "rating": 728,
-   "themes": [
-    "crushing",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 95,
-   "plays": 1327,
-   "gameUrl": "https://lichess.org/game/RISDC5i7#37"
-  },
-  {
-   "id": "onRJY",
-   "fen": "rnbq1rk1/ppp2p2/7p/3pB1p1/2PPn3/3Q4/P1P2PPP/R3KBNR b KQ - 0 10",
-   "moves": [
-    "d5c4",
-    "d3e4"
-   ],
-   "rating": 730,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "middlegame",
-    "oneMove"
-   ],
-   "popularity": 92,
-   "plays": 447,
-   "gameUrl": "https://lichess.org/game/ol1FCTC1/black#20"
-  },
-  {
-   "id": "xkPku",
-   "fen": "6k1/ppn5/2p3p1/5pNp/P1P2Q2/1P1qPPP1/3r1PK1/1R6 b - - 2 30",
-   "moves": [
-    "d3b1",
-    "f4c7",
-    "d2f2",
-    "g2f2"
-   ],
-   "rating": 730,
-   "themes": [
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 695,
-   "gameUrl": "https://lichess.org/game/rdAIouJR/black#60"
-  },
-  {
-   "id": "etu5f",
-   "fen": "1B3b2/5p1k/p5pp/1p1p1q2/2nPrN2/2PQ2P1/P4P1P/3R2K1 b - - 5 30",
-   "moves": [
-    "e4e1",
-    "d1e1",
-    "f5d3",
-    "f4d3"
-   ],
-   "rating": 732,
-   "themes": [
-    "crushing",
-    "hangingPiece",
-    "master",
-    "masterVsMaster",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 85,
-   "plays": 172,
-   "gameUrl": "https://lichess.org/game/keNN4s6w/black#60"
-  },
-  {
-   "id": "dUqnC",
-   "fen": "8/8/4p3/2K1k1r1/7R/7p/8/8 b - - 3 57",
-   "moves": [
-    "g5h5",
-    "h4h5",
-    "e5f4",
-    "h5h3"
-   ],
-   "rating": 738,
-   "themes": [
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "rookEndgame",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 576,
-   "gameUrl": "https://lichess.org/game/0k1zn96E/black#114"
-  },
-  {
-   "id": "wDFXi",
-   "fen": "r1n1k2r/pq3p1p/2p2Pp1/4P3/1PPPBn2/2Q2N2/6RP/R5K1 w kq - 1 29",
-   "moves": [
-    "g2e2",
-    "f4e2",
-    "g1g2",
-    "e2c3"
-   ],
-   "rating": 739,
-   "themes": [
-    "crushing",
-    "fork",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 85,
-   "plays": 132,
-   "gameUrl": "https://lichess.org/game/TjS2CHIg#57"
-  },
-  {
-   "id": "72qUs",
-   "fen": "8/8/7P/8/2p5/p1knQ3/P6K/8 w - - 3 50",
-   "moves": [
-    "e3f4",
-    "d3f4",
-    "h6h7",
-    "f4g6"
-   ],
-   "rating": 742,
-   "themes": [
-    "crushing",
-    "defensiveMove",
-    "endgame",
-    "hangingPiece",
-    "short"
-   ],
-   "popularity": 95,
-   "plays": 322,
-   "gameUrl": "https://lichess.org/game/Ry4vfMgL#99"
-  },
-  {
-   "id": "xoPPN",
-   "fen": "6k1/5ppp/3qp3/3p4/Qr1P4/7P/5PP1/R5K1 w - - 0 28",
-   "moves": [
-    "a4b4",
-    "d6b4",
-    "a1a8",
-    "b4f8"
-   ],
-   "rating": 742,
-   "themes": [
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "short"
-   ],
-   "popularity": 84,
-   "plays": 461,
-   "gameUrl": "https://lichess.org/game/dFABXAX1#55"
-  },
-  {
-   "id": "LEYof",
-   "fen": "rn1qk2r/pp3ppp/4b3/3pQ3/1bpP1P2/2N2NnP/PPPB2P1/R3KB1R b KQkq - 8 12",
-   "moves": [
-    "f7f6",
-    "e5e6",
-    "d8e7",
-    "e6e7"
-   ],
-   "rating": 743,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 94,
-   "plays": 615,
-   "gameUrl": "https://lichess.org/game/oGXM9NKi/black#24"
-  },
-  {
-   "id": "wJKMV",
-   "fen": "5q2/4r1kr/4p1bb/3pP1NB/p1pP1p2/2P3R1/1P1Q2PR/6K1 w - - 0 39",
-   "moves": [
-    "g5e6",
-    "e7e6",
-    "g3g6",
-    "e6g6"
-   ],
-   "rating": 761,
-   "themes": [
-    "advantage",
-    "hangingPiece",
-    "middlegame",
-    "short"
-   ],
-   "popularity": 86,
-   "plays": 249,
-   "gameUrl": "https://lichess.org/game/ToY376Pz#77"
-  },
-  {
-   "id": "lxKs9",
-   "fen": "8/8/6Pk/5K1B/1p6/1Pb5/8/8 w - - 0 73",
-   "moves": [
-    "f5e6",
-    "h6h5",
-    "g6g7",
-    "c3g7"
-   ],
-   "rating": 762,
-   "themes": [
-    "bishopEndgame",
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "short"
-   ],
-   "popularity": 87,
-   "plays": 382,
-   "gameUrl": "https://lichess.org/game/G5f0iyKy#145"
-  },
-  {
-   "id": "TDQzq",
-   "fen": "4r1k1/4n3/8/1Q1P4/2p5/2P2B2/6PK/4q3 b - - 2 37",
-   "moves": [
-    "e1c3",
-    "b5e8",
-    "g8g7",
-    "e8e7"
-   ],
-   "rating": 763,
-   "themes": [
-    "crushing",
-    "endgame",
-    "fork",
-    "hangingPiece",
-    "short"
-   ],
-   "popularity": 83,
-   "plays": 560,
-   "gameUrl": "https://lichess.org/game/lHDzG3hD/black#74"
-  },
-  {
-   "id": "wygF8",
-   "fen": "3r1k2/pp2q1pp/8/3QN3/3P1p2/1P1Rp3/P4rPP/5RK1 w - - 3 31",
-   "moves": [
-    "d5d8",
-    "e7d8",
-    "f1f2",
-    "e3f2"
-   ],
-   "rating": 776,
-   "themes": [
-    "advancedPawn",
-    "advantage",
-    "endgame",
-    "hangingPiece",
-    "short"
-   ],
-   "popularity": 100,
-   "plays": 914,
-   "gameUrl": "https://lichess.org/game/wewJyUUD#61"
-  },
-  {
-   "id": "jxYlj",
-   "fen": "8/1p2k2P/6n1/1P5b/p3K3/8/P7/6R1 w - - 2 43",
-   "moves": [
-    "g1g6",
-    "h5g6",
-    "e4e5",
-    "g6h7"
-   ],
-   "rating": 797,
-   "themes": [
-    "crushing",
-    "endgame",
-    "hangingPiece",
-    "short"
-   ],
-   "popularity": 97,
-   "plays": 723,
-   "gameUrl": "https://lichess.org/game/fuDu9ONQ#85"
-  },
   {
    "id": "RuFVU",
    "fen": "r3k1nr/ppp2pQp/3bbq2/1N1p4/4p3/4P3/PPPP1PPP/R1B1KB1R w KQkq - 1 9",
@@ -1475,6 +37,26 @@
    "gameUrl": "https://lichess.org/game/WAvSggBq#17"
   },
   {
+   "id": "ixRVA",
+   "fen": "3r3k/pp4bp/2b2np1/4p3/8/2N4B/PPPB2PP/3R2K1 b - - 2 22",
+   "moves": [
+    "g7h6",
+    "d2h6",
+    "d8d1",
+    "c3d1"
+   ],
+   "rating": 819,
+   "themes": [
+    "advantage",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 85,
+   "plays": 221,
+   "gameUrl": "https://lichess.org/game/eeNnexMB/black#44"
+  },
+  {
    "id": "zyoyY",
    "fen": "3r3k/p3rppp/1pnN4/2pR4/8/4P3/PP3PPP/R5K1 w - - 4 24",
    "moves": [
@@ -1493,6 +75,28 @@
    "popularity": 100,
    "plays": 996,
    "gameUrl": "https://lichess.org/game/ogUSlOct#47"
+  },
+  {
+   "id": "hCuw0",
+   "fen": "6k1/6Bp/2b1p1p1/1P3p2/p4P2/8/1P4PP/6K1 b - - 0 38",
+   "moves": [
+    "g8g7",
+    "b5c6",
+    "g7f6",
+    "c6c7"
+   ],
+   "rating": 837,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "master",
+    "short"
+   ],
+   "popularity": 96,
+   "plays": 378,
+   "gameUrl": "https://lichess.org/game/WutrSEaf/black#76"
   },
   {
    "id": "pBGRl",
@@ -1533,6 +137,26 @@
    "popularity": 94,
    "plays": 1985,
    "gameUrl": "https://lichess.org/game/TOlXYVpP#89"
+  },
+  {
+   "id": "VZhaQ",
+   "fen": "r4rk1/pbR1bppp/1q2p3/3nB3/Pp6/3BPN1P/1P3PP1/3Q1RK1 w - - 6 18",
+   "moves": [
+    "d3h7",
+    "g8h7",
+    "c7e7",
+    "d5e7"
+   ],
+   "rating": 848,
+   "themes": [
+    "advantage",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 100,
+   "plays": 191,
+   "gameUrl": "https://lichess.org/game/0lx6soO3#35"
   },
   {
    "id": "BAmuW",
@@ -1596,6 +220,47 @@
    "gameUrl": "https://lichess.org/game/9i1SHy95/black#26"
   },
   {
+   "id": "lAqhw",
+   "fen": "8/5k2/5n2/p1p5/P1P5/1P6/3Kp1B1/8 b - - 1 46",
+   "moves": [
+    "f6e4",
+    "g2e4",
+    "e2e1q",
+    "d2e1"
+   ],
+   "rating": 865,
+   "themes": [
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "short"
+   ],
+   "popularity": 85,
+   "plays": 100,
+   "gameUrl": "https://lichess.org/game/7SPceTDV/black#92"
+  },
+  {
+   "id": "cl0eQ",
+   "fen": "4r1k1/r4pp1/2pN3p/p3b3/2p3P1/P1P4P/1P4KB/4R3 b - - 1 30",
+   "moves": [
+    "e5d6",
+    "e1e8",
+    "g8h7",
+    "h2d6"
+   ],
+   "rating": 869,
+   "themes": [
+    "advantage",
+    "endgame",
+    "hangingPiece",
+    "intermezzo",
+    "short"
+   ],
+   "popularity": 88,
+   "plays": 535,
+   "gameUrl": "https://lichess.org/game/7WkfTNS5/black#60"
+  },
+  {
    "id": "6zCCO",
    "fen": "1r2kb1r/3bpppp/1ppP4/6B1/8/2N2N2/PPP2nPP/2KR3R w k - 0 13",
    "moves": [
@@ -1637,6 +302,49 @@
    "gameUrl": "https://lichess.org/game/34miO1D6/black#68"
   },
   {
+   "id": "xuybb",
+   "fen": "3rn1k1/ppq2pp1/5p1p/2p2N2/2P2Q2/P3P2P/5PP1/3R2K1 w - - 4 32",
+   "moves": [
+    "f4c7",
+    "d8d1",
+    "g1h2",
+    "e8c7"
+   ],
+   "rating": 876,
+   "themes": [
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "intermezzo",
+    "short"
+   ],
+   "popularity": 87,
+   "plays": 126,
+   "gameUrl": "https://lichess.org/game/MpY3ssXH#63"
+  },
+  {
+   "id": "eJk0W",
+   "fen": "4R3/p5kp/2B5/2q5/2P2N2/1P4P1/P6P/6K1 w - - 1 35",
+   "moves": [
+    "g1g2",
+    "c5c6",
+    "g2f2",
+    "c6e8"
+   ],
+   "rating": 878,
+   "themes": [
+    "advantage",
+    "endgame",
+    "fork",
+    "hangingPiece",
+    "master",
+    "short"
+   ],
+   "popularity": 92,
+   "plays": 1387,
+   "gameUrl": "https://lichess.org/game/KytgYvxU#69"
+  },
+  {
    "id": "wlPmT",
    "fen": "r3k2r/ppp2ppp/4b3/2q1p1B1/2Pn4/1PnP1N1P/P1Q1BPP1/R4RK1 w kq - 3 17",
    "moves": [
@@ -1656,6 +364,26 @@
    "popularity": 91,
    "plays": 637,
    "gameUrl": "https://lichess.org/game/FwerkWHu#33"
+  },
+  {
+   "id": "h867u",
+   "fen": "1k6/pp6/1n4Np/3r2p1/8/3b1PP1/6P1/2RR2K1 w - - 2 37",
+   "moves": [
+    "c1c3",
+    "d3g6",
+    "d1d5",
+    "b6d5"
+   ],
+   "rating": 883,
+   "themes": [
+    "advantage",
+    "endgame",
+    "hangingPiece",
+    "short"
+   ],
+   "popularity": 91,
+   "plays": 537,
+   "gameUrl": "https://lichess.org/game/BSlSXAnh#73"
   },
   {
    "id": "zJqXB",
@@ -1697,6 +425,27 @@
    "popularity": 94,
    "plays": 1687,
    "gameUrl": "https://lichess.org/game/ofYLgJmx/black#68"
+  },
+  {
+   "id": "xyuuk",
+   "fen": "8/8/pp6/4k1P1/5nK1/3p1P2/PPB5/8 w - - 1 44",
+   "moves": [
+    "c2d3",
+    "f4d3",
+    "f3f4",
+    "d3f4"
+   ],
+   "rating": 888,
+   "themes": [
+    "advantage",
+    "endgame",
+    "hangingPiece",
+    "master",
+    "short"
+   ],
+   "popularity": 92,
+   "plays": 108,
+   "gameUrl": "https://lichess.org/game/bnmtvnzq#87"
   },
   {
    "id": "LE4wd",
@@ -1759,6 +508,27 @@
    "popularity": 93,
    "plays": 437,
    "gameUrl": "https://lichess.org/game/GpdEuo8a#73"
+  },
+  {
+   "id": "wP0fB",
+   "fen": "r3r1k1/ppn2pb1/3pN1p1/2p1n1q1/4P3/5P1Q/PPP5/R1B1KB1R b KQ - 3 18",
+   "moves": [
+    "e5f3",
+    "h3f3",
+    "g5c1",
+    "a1c1"
+   ],
+   "rating": 892,
+   "themes": [
+    "advantage",
+    "hangingPiece",
+    "master",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 99,
+   "plays": 1248,
+   "gameUrl": "https://lichess.org/game/et4YQIn2/black#36"
   },
   {
    "id": "Q1J71",
@@ -1862,6 +632,1245 @@
    "popularity": 93,
    "plays": 570,
    "gameUrl": "https://lichess.org/game/SqXANbRe/black#104"
+  },
+  {
+   "id": "9LOZK",
+   "fen": "r2q1k1r/pp3p1p/2n2n2/7N/2p1p1b1/4P3/PPBB1PPP/R2Q1RK1 w - - 3 14",
+   "moves": [
+    "d2b4",
+    "c6b4",
+    "d1d8",
+    "a8d8"
+   ],
+   "rating": 903,
+   "themes": [
+    "advantage",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 96,
+   "plays": 997,
+   "gameUrl": "https://lichess.org/game/iq6LPayM#27"
+  },
+  {
+   "id": "JCR8Q",
+   "fen": "6k1/4b3/6N1/1p1pP2p/1n1P4/2B4P/8/6K1 b - - 0 42",
+   "moves": [
+    "b4a2",
+    "g6e7",
+    "g8f7",
+    "e7d5"
+   ],
+   "rating": 914,
+   "themes": [
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "short"
+   ],
+   "popularity": 97,
+   "plays": 2212,
+   "gameUrl": "https://lichess.org/game/6LGdd5C1/black#84"
+  },
+  {
+   "id": "LeV7r",
+   "fen": "2rqr1k1/4nppp/bp2p1n1/p2pP1PQ/3P2P1/5N2/PPBB1R1P/2R3K1 b - - 6 22",
+   "moves": [
+    "a6d3",
+    "c2d3",
+    "c8c1",
+    "d2c1"
+   ],
+   "rating": 918,
+   "themes": [
+    "crushing",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 87,
+   "plays": 390,
+   "gameUrl": "https://lichess.org/game/Miu34QE1/black#44"
+  },
+  {
+   "id": "9Z361",
+   "fen": "r3kb1r/p2q2pp/2p5/3np3/2p5/1Q2BP2/PP4PP/RN1R2K1 w kq - 0 17",
+   "moves": [
+    "b3c4",
+    "d5e3",
+    "d1d7",
+    "e3c4"
+   ],
+   "rating": 923,
+   "themes": [
+    "crushing",
+    "fork",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 94,
+   "plays": 1547,
+   "gameUrl": "https://lichess.org/game/jJaFmt0D#33"
+  },
+  {
+   "id": "lyWAx",
+   "fen": "2rr2k1/pp3p2/5n2/3p2pN/1P2qPPp/P3P2P/3Q3K/R4R2 b - - 2 32",
+   "moves": [
+    "c8c2",
+    "h5f6",
+    "g8g7",
+    "f6e4"
+   ],
+   "rating": 925,
+   "themes": [
+    "crushing",
+    "fork",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 100,
+   "plays": 213,
+   "gameUrl": "https://lichess.org/game/vpmca5J5/black#64"
+  },
+  {
+   "id": "INbY8",
+   "fen": "8/4P2k/1p6/3p4/3b4/8/4K1P1/7r b - - 0 55",
+   "moves": [
+    "h1e1",
+    "e2e1",
+    "h7g6",
+    "e7e8q"
+   ],
+   "rating": 929,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "promotion",
+    "short"
+   ],
+   "popularity": 81,
+   "plays": 309,
+   "gameUrl": "https://lichess.org/game/BNRXlk90/black#110"
+  },
+  {
+   "id": "MRocA",
+   "fen": "r3k2r/p2qbppp/2R1p1b1/1Q6/3P1B2/8/PP2PPPP/4KB1R w Kkq - 1 15",
+   "moves": [
+    "c6c8",
+    "a8c8",
+    "b5d7",
+    "e8d7"
+   ],
+   "rating": 931,
+   "themes": [
+    "advantage",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 96,
+   "plays": 232,
+   "gameUrl": "https://lichess.org/game/A0L522xr#29"
+  },
+  {
+   "id": "A29KP",
+   "fen": "1k2r2r/ppq3p1/2n1P3/6p1/8/5NP1/PP2QP1p/2R2R1K w - - 0 28",
+   "moves": [
+    "f3d4",
+    "c6d4",
+    "c1c7",
+    "d4e2"
+   ],
+   "rating": 933,
+   "themes": [
+    "advantage",
+    "hangingPiece",
+    "master",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 95,
+   "plays": 1820,
+   "gameUrl": "https://lichess.org/game/P8cv4hr5#55"
+  },
+  {
+   "id": "SVlGK",
+   "fen": "3k4/8/3P4/1P1Kp3/2n5/p1N5/8/8 b - - 1 60",
+   "moves": [
+    "c4d6",
+    "d5d6",
+    "a3a2",
+    "c3a2"
+   ],
+   "rating": 934,
+   "themes": [
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "knightEndgame",
+    "short"
+   ],
+   "popularity": 98,
+   "plays": 2066,
+   "gameUrl": "https://lichess.org/game/OjwHa57j/black#120"
+  },
+  {
+   "id": "gj6Z5",
+   "fen": "4r1k1/5qR1/p7/1p2Q3/4b2P/1P2P3/P1P5/2K5 b - - 0 33",
+   "moves": [
+    "f7g7",
+    "e5e8",
+    "g8h7",
+    "e8e4"
+   ],
+   "rating": 943,
+   "themes": [
+    "crushing",
+    "endgame",
+    "fork",
+    "hangingPiece",
+    "short"
+   ],
+   "popularity": 90,
+   "plays": 603,
+   "gameUrl": "https://lichess.org/game/n1wPhLNB/black#66"
+  },
+  {
+   "id": "ymYBd",
+   "fen": "5r2/2p3pk/r3QpNp/Pq1p1P2/2pPb1P1/2P1P3/6PK/R1R5 b - - 0 32",
+   "moves": [
+    "a6e6",
+    "g6f8",
+    "h7g8",
+    "f8e6"
+   ],
+   "rating": 946,
+   "themes": [
+    "crushing",
+    "fork",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 95,
+   "plays": 744,
+   "gameUrl": "https://lichess.org/game/Rna5UQfp/black#64"
+  },
+  {
+   "id": "nxaET",
+   "fen": "2r3k1/7p/1p2Np2/2p5/1p3b2/5NnP/PPP3P1/4R1K1 b - - 0 27",
+   "moves": [
+    "c8e8",
+    "e6f4",
+    "e8e1",
+    "f3e1"
+   ],
+   "rating": 947,
+   "themes": [
+    "advantage",
+    "endgame",
+    "hangingPiece",
+    "master",
+    "short"
+   ],
+   "popularity": 100,
+   "plays": 373,
+   "gameUrl": "https://lichess.org/game/kwIhIIr6/black#54"
+  },
+  {
+   "id": "Up3Oy",
+   "fen": "r4rk1/1p3ppp/ppn3q1/4P3/1P4b1/P3BN2/5PPP/R2Q1RK1 b - - 0 17",
+   "moves": [
+    "c6e5",
+    "f3e5",
+    "g4d1",
+    "e5g6"
+   ],
+   "rating": 949,
+   "themes": [
+    "advantage",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 100,
+   "plays": 804,
+   "gameUrl": "https://lichess.org/game/lNKXeakr/black#34"
+  },
+  {
+   "id": "9sM17",
+   "fen": "8/8/4p1kp/3p1p2/r2P1P1R/4K3/7p/8 b - - 3 57",
+   "moves": [
+    "a4d4",
+    "e3d4",
+    "h2h1q",
+    "h4h1"
+   ],
+   "rating": 959,
+   "themes": [
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "rookEndgame",
+    "short"
+   ],
+   "popularity": 81,
+   "plays": 116,
+   "gameUrl": "https://lichess.org/game/XRy8eIjB/black#114"
+  },
+  {
+   "id": "qovkq",
+   "fen": "r3r3/B1pbk2p/2pb1pp1/2N1p3/4P3/P7/1PPR1PPP/2KR4 w - - 5 21",
+   "moves": [
+    "c5b7",
+    "a8a7",
+    "b7d6",
+    "c7d6"
+   ],
+   "rating": 959,
+   "themes": [
+    "advantage",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 91,
+   "plays": 833,
+   "gameUrl": "https://lichess.org/game/9dRCo9EG#41"
+  },
+  {
+   "id": "CdPZV",
+   "fen": "rnb1r1k1/pp4pp/2p5/2B1pPN1/2P5/5P2/PPQ1P2q/2KR1B2 b - - 0 18",
+   "moves": [
+    "c8f5",
+    "c2f5",
+    "h2f4",
+    "f5f4"
+   ],
+   "rating": 964,
+   "themes": [
+    "advantage",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 81,
+   "plays": 219,
+   "gameUrl": "https://lichess.org/game/W4oH2HTz/black#36"
+  },
+  {
+   "id": "aWk9M",
+   "fen": "7k/2p3p1/7p/p7/2Pp4/1P1Nr2P/P3n1PK/4R3 w - - 4 38",
+   "moves": [
+    "d3f4",
+    "e2f4",
+    "e1e3",
+    "d4e3"
+   ],
+   "rating": 964,
+   "themes": [
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "short"
+   ],
+   "popularity": 99,
+   "plays": 1860,
+   "gameUrl": "https://lichess.org/game/vbew7VME#75"
+  },
+  {
+   "id": "slZgt",
+   "fen": "5R2/p3k3/2p1p1p1/7p/2Nq4/8/P1r3PQ/R6K w - - 1 39",
+   "moves": [
+    "f8f4",
+    "d4a1",
+    "f4f1",
+    "a1f1"
+   ],
+   "rating": 965,
+   "themes": [
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "short"
+   ],
+   "popularity": 96,
+   "plays": 259,
+   "gameUrl": "https://lichess.org/game/KerbA17U#77"
+  },
+  {
+   "id": "FYbVd",
+   "fen": "3nk1r1/2p2p1R/4q3/1P2PQb1/8/8/1PP5/1K1R4 w - - 5 29",
+   "moves": [
+    "f5g5",
+    "g8g5",
+    "h7h8",
+    "e8e7"
+   ],
+   "rating": 969,
+   "themes": [
+    "advantage",
+    "endgame",
+    "hangingPiece",
+    "short"
+   ],
+   "popularity": 92,
+   "plays": 161,
+   "gameUrl": "https://lichess.org/game/CHVR5Odw#57"
+  },
+  {
+   "id": "4A1Ly",
+   "fen": "r1b1k2r/pp1p1p1p/7p/4n3/3P4/5NP1/PP1KQ2P/R4B1q b kq - 0 15",
+   "moves": [
+    "h1f3",
+    "e2e5",
+    "e8d8",
+    "e5h8"
+   ],
+   "rating": 971,
+   "themes": [
+    "crushing",
+    "fork",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 85,
+   "plays": 588,
+   "gameUrl": "https://lichess.org/game/k2P9z0XW/black#30"
+  },
+  {
+   "id": "1W09O",
+   "fen": "6k1/Bp5p/2p3p1/5b2/P4P2/5BP1/Rbr2PKP/8 w - - 2 27",
+   "moves": [
+    "a7d4",
+    "b2d4",
+    "a2c2",
+    "f5c2"
+   ],
+   "rating": 972,
+   "themes": [
+    "advantage",
+    "endgame",
+    "hangingPiece",
+    "short"
+   ],
+   "popularity": 100,
+   "plays": 520,
+   "gameUrl": "https://lichess.org/game/iSX1gUgs#53"
+  },
+  {
+   "id": "9sKeO",
+   "fen": "4k3/5R2/3KP3/3P4/8/8/8/4r3 w - - 1 62",
+   "moves": [
+    "e6e7",
+    "e8f7",
+    "d6d7",
+    "e1e7"
+   ],
+   "rating": 976,
+   "themes": [
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "rookEndgame",
+    "short"
+   ],
+   "popularity": 97,
+   "plays": 832,
+   "gameUrl": "https://lichess.org/game/jE7o9dBl#123"
+  },
+  {
+   "id": "bSKOg",
+   "fen": "r4k1r/ppp1q3/3pPn1p/8/1nB1NBpP/3Q4/PPP2KP1/R6R w - - 3 19",
+   "moves": [
+    "d3c3",
+    "f6e4",
+    "f2e2",
+    "e4c3"
+   ],
+   "rating": 981,
+   "themes": [
+    "crushing",
+    "fork",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 94,
+   "plays": 2354,
+   "gameUrl": "https://lichess.org/game/78BLI1QK#37"
+  },
+  {
+   "id": "FPyYX",
+   "fen": "r7/4k3/1P1p3p/4p1p1/3pP3/p2P1P1P/R5PK/8 w - - 1 50",
+   "moves": [
+    "a2a3",
+    "a8a3",
+    "b6b7",
+    "a3b3"
+   ],
+   "rating": 982,
+   "themes": [
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "rookEndgame",
+    "short"
+   ],
+   "popularity": 94,
+   "plays": 287,
+   "gameUrl": "https://lichess.org/game/UI3C0pG5#99"
+  },
+  {
+   "id": "NmRnn",
+   "fen": "1r6/6RP/8/5k2/8/8/1p3K2/8 w - - 1 55",
+   "moves": [
+    "g7b7",
+    "b8b7",
+    "h7h8q",
+    "b2b1q"
+   ],
+   "rating": 985,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "promotion",
+    "rookEndgame",
+    "short"
+   ],
+   "popularity": 95,
+   "plays": 625,
+   "gameUrl": "https://lichess.org/game/mRI42AXy#109"
+  },
+  {
+   "id": "kOMbp",
+   "fen": "r3k2r/pbpqnpp1/4p3/2Pp3p/1P2n3/P1N1PN2/4BPPP/R2Q1RK1 w kq - 1 15",
+   "moves": [
+    "f3e5",
+    "e4c3",
+    "e5d7",
+    "c3d1"
+   ],
+   "rating": 987,
+   "themes": [
+    "crushing",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 80,
+   "plays": 107,
+   "gameUrl": "https://lichess.org/game/bNDUfua1#29"
+  },
+  {
+   "id": "KmAju",
+   "fen": "r5k1/5ppp/8/b2Rr3/2P1P3/2N5/2b2PPP/4KB1R w K - 0 26",
+   "moves": [
+    "d5e5",
+    "a5c3",
+    "e1e2",
+    "c3e5"
+   ],
+   "rating": 988,
+   "themes": [
+    "crushing",
+    "fork",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 89,
+   "plays": 525,
+   "gameUrl": "https://lichess.org/game/ZsdgLW98#51"
+  },
+  {
+   "id": "y1bsG",
+   "fen": "8/6k1/5b2/2KpNp2/3P1P2/4r3/8/8 b - - 5 54",
+   "moves": [
+    "e3f3",
+    "e5f3",
+    "f6e7",
+    "c5d5"
+   ],
+   "rating": 989,
+   "themes": [
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "short"
+   ],
+   "popularity": 81,
+   "plays": 361,
+   "gameUrl": "https://lichess.org/game/B6tw4WU8/black#108"
+  },
+  {
+   "id": "E3gOX",
+   "fen": "3rr1k1/pp3ppn/7p/5P2/1B6/3P3P/P3B1P1/4R2K b - - 2 24",
+   "moves": [
+    "d8d3",
+    "e2d3",
+    "e8e1",
+    "b4e1"
+   ],
+   "rating": 992,
+   "themes": [
+    "advantage",
+    "endgame",
+    "hangingPiece",
+    "short"
+   ],
+   "popularity": 94,
+   "plays": 1728,
+   "gameUrl": "https://lichess.org/game/oif12X6B/black#48"
+  },
+  {
+   "id": "2QsJs",
+   "fen": "r4r1k/p1p3p1/4p1p1/4P3/4Q1P1/5R1P/q7/4R2K b - - 1 27",
+   "moves": [
+    "f8f3",
+    "e4a8",
+    "h8h7",
+    "a8f3"
+   ],
+   "rating": 996,
+   "themes": [
+    "crushing",
+    "endgame",
+    "fork",
+    "hangingPiece",
+    "short"
+   ],
+   "popularity": 98,
+   "plays": 7105,
+   "gameUrl": "https://lichess.org/game/SnoUWNcD/black#54"
+  },
+  {
+   "id": "XDnbN",
+   "fen": "1rb1kbnr/2q2ppp/2p5/p1P1p3/PB1P4/1Q2PN2/4BPPP/RN2K2R w KQk - 1 15",
+   "moves": [
+    "b4a5",
+    "c7a5",
+    "b1d2",
+    "b8b3"
+   ],
+   "rating": 1000,
+   "themes": [
+    "crushing",
+    "hangingPiece",
+    "opening",
+    "pin",
+    "short"
+   ],
+   "popularity": 92,
+   "plays": 1957,
+   "gameUrl": "https://lichess.org/game/IuqhgyH1#29"
+  },
+  {
+   "id": "DYTru",
+   "fen": "4r3/pR2r3/2p2k1p/4R1p1/1P3P2/P5P1/7P/6K1 w - - 0 32",
+   "moves": [
+    "f4g5",
+    "f6e5",
+    "b7e7",
+    "e8e7"
+   ],
+   "rating": 1004,
+   "themes": [
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "rookEndgame",
+    "short"
+   ],
+   "popularity": 94,
+   "plays": 606,
+   "gameUrl": "https://lichess.org/game/19doeMGx#63"
+  },
+  {
+   "id": "NNNJ2",
+   "fen": "8/p4k2/Pp2pP2/3p2Pp/2p2K1P/8/2n5/R7 w - - 0 39",
+   "moves": [
+    "f4e5",
+    "c2a1",
+    "g5g6",
+    "f7g6"
+   ],
+   "rating": 1005,
+   "themes": [
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "short"
+   ],
+   "popularity": 89,
+   "plays": 725,
+   "gameUrl": "https://lichess.org/game/jw3bisoz#77"
+  },
+  {
+   "id": "t8UQs",
+   "fen": "8/8/2p5/3pB3/3P2k1/7p/6r1/7K b - - 23 69",
+   "moves": [
+    "h3h2",
+    "h1g2",
+    "h2h1q",
+    "g2h1"
+   ],
+   "rating": 1005,
+   "themes": [
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "short"
+   ],
+   "popularity": 94,
+   "plays": 1948,
+   "gameUrl": "https://lichess.org/game/zreKKXux/black#138"
+  },
+  {
+   "id": "a4yrJ",
+   "fen": "r4rk1/2pp1p1n/p4Pp1/1p2PN1p/3P2RP/1P6/1P3PK1/R7 w - - 0 28",
+   "moves": [
+    "g4g6",
+    "f7g6",
+    "f5e7",
+    "g8f7"
+   ],
+   "rating": 1007,
+   "themes": [
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "short"
+   ],
+   "popularity": 82,
+   "plays": 140,
+   "gameUrl": "https://lichess.org/game/lbysy5XK#55"
+  },
+  {
+   "id": "YVCeP",
+   "fen": "8/6R1/5k1P/8/2pP4/2Pb4/8/6K1 w - - 3 51",
+   "moves": [
+    "h6h7",
+    "f6g7",
+    "h7h8q",
+    "g7h8"
+   ],
+   "rating": 1014,
+   "themes": [
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "short"
+   ],
+   "popularity": 88,
+   "plays": 163,
+   "gameUrl": "https://lichess.org/game/Q2iHHOGT#101"
+  },
+  {
+   "id": "jzNg6",
+   "fen": "8/6k1/P4pp1/3q4/1P1n2p1/K1Q5/2R2P2/8 w - - 3 53",
+   "moves": [
+    "c3d4",
+    "d5d4",
+    "c2c7",
+    "g7h6"
+   ],
+   "rating": 1022,
+   "themes": [
+    "advantage",
+    "defensiveMove",
+    "endgame",
+    "hangingPiece",
+    "master",
+    "short"
+   ],
+   "popularity": 88,
+   "plays": 272,
+   "gameUrl": "https://lichess.org/game/7JMCQ7WW#105"
+  },
+  {
+   "id": "D197A",
+   "fen": "2q3r1/1p2bp1k/p2R1P1p/8/1P1p1B2/3P3P/6Q1/5RK1 w - - 1 31",
+   "moves": [
+    "g2g8",
+    "c8g8",
+    "g1h2",
+    "e7d6"
+   ],
+   "rating": 1024,
+   "themes": [
+    "advantage",
+    "endgame",
+    "hangingPiece",
+    "short"
+   ],
+   "popularity": 91,
+   "plays": 1391,
+   "gameUrl": "https://lichess.org/game/79Ha8lKr#61"
+  },
+  {
+   "id": "878Vk",
+   "fen": "r1b1k2r/ppp1bppp/2n5/3qP3/3pn3/2N2N2/PPP2PPP/R1BQR1K1 b kq - 1 9",
+   "moves": [
+    "d4c3",
+    "d1d5",
+    "c3b2",
+    "c1b2"
+   ],
+   "rating": 1025,
+   "themes": [
+    "advantage",
+    "hangingPiece",
+    "opening",
+    "short"
+   ],
+   "popularity": 97,
+   "plays": 918,
+   "gameUrl": "https://lichess.org/game/yExq0Mhx/black#18"
+  },
+  {
+   "id": "N8MT0",
+   "fen": "r1bq1rk1/pp2bppp/2ppnn2/6B1/2PNP3/2N5/PP2BPPP/R2Q1RK1 w - - 1 11",
+   "moves": [
+    "d4f5",
+    "e6g5",
+    "f5e7",
+    "d8e7"
+   ],
+   "rating": 1038,
+   "themes": [
+    "advantage",
+    "hangingPiece",
+    "opening",
+    "short"
+   ],
+   "popularity": 91,
+   "plays": 477,
+   "gameUrl": "https://lichess.org/game/9USgtefb#21"
+  },
+  {
+   "id": "UI68a",
+   "fen": "r1b1kb1r/3pqpp1/2n5/p1PQp1p1/4P3/4B3/PPP2PPP/R3K2R b KQkq - 1 12",
+   "moves": [
+    "d7d6",
+    "d5c6",
+    "e7d7",
+    "c6a8"
+   ],
+   "rating": 1041,
+   "themes": [
+    "crushing",
+    "fork",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 91,
+   "plays": 864,
+   "gameUrl": "https://lichess.org/game/SDnoAqsz/black#24"
+  },
+  {
+   "id": "xSUZ4",
+   "fen": "2k5/pp3p2/8/5b2/3P1p2/1P2pK2/P5P1/2B5 b - - 1 32",
+   "moves": [
+    "f5e4",
+    "f3e4",
+    "e3e2",
+    "c1d2"
+   ],
+   "rating": 1043,
+   "themes": [
+    "bishopEndgame",
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "short"
+   ],
+   "popularity": 100,
+   "plays": 312,
+   "gameUrl": "https://lichess.org/game/wwD8KrUN/black#64"
+  },
+  {
+   "id": "GfqkG",
+   "fen": "2k5/1RP2pp1/1P3b1p/3B4/3r4/3K2P1/5P1P/8 w - - 0 35",
+   "moves": [
+    "d3c3",
+    "d4d5",
+    "c3c4",
+    "d5d4"
+   ],
+   "rating": 1044,
+   "themes": [
+    "crushing",
+    "discoveredAttack",
+    "discoveredCheck",
+    "endgame",
+    "hangingPiece",
+    "short"
+   ],
+   "popularity": 86,
+   "plays": 738,
+   "gameUrl": "https://lichess.org/game/I6r6IwdT#69"
+  },
+  {
+   "id": "msdbE",
+   "fen": "q5kr/2RN1p2/4pQp1/3nP3/1P4P1/P7/5P2/6K1 w - - 9 42",
+   "moves": [
+    "f6f3",
+    "d5c7",
+    "f3a8",
+    "c7a8"
+   ],
+   "rating": 1050,
+   "themes": [
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "short"
+   ],
+   "popularity": 91,
+   "plays": 253,
+   "gameUrl": "https://lichess.org/game/M1UeLTM9#83"
+  },
+  {
+   "id": "LNVy2",
+   "fen": "5r1k/7p/Q1pbp3/1B3pR1/5P2/6P1/KNP5/7q b - - 0 30",
+   "moves": [
+    "c6b5",
+    "a6d6",
+    "h1d5",
+    "d6d5"
+   ],
+   "rating": 1051,
+   "themes": [
+    "advantage",
+    "endgame",
+    "hangingPiece",
+    "short"
+   ],
+   "popularity": 88,
+   "plays": 420,
+   "gameUrl": "https://lichess.org/game/LyY0LiFH/black#60"
+  },
+  {
+   "id": "5xiBv",
+   "fen": "r3k2r/p2qBppp/8/4p3/3pn3/5Q2/PPP2PPP/R3K2R b KQkq - 0 14",
+   "moves": [
+    "e4d2",
+    "f3a8",
+    "e8e7",
+    "a8h8"
+   ],
+   "rating": 1055,
+   "themes": [
+    "crushing",
+    "hangingPiece",
+    "middlegame",
+    "short",
+    "skewer"
+   ],
+   "popularity": 97,
+   "plays": 738,
+   "gameUrl": "https://lichess.org/game/j7YxqqKI/black#28"
+  },
+  {
+   "id": "68GaP",
+   "fen": "1r4k1/p4ppp/1p3q2/1P6/2PR1P2/P5PP/4rQ1K/R7 w - - 1 32",
+   "moves": [
+    "d4d8",
+    "b8d8",
+    "f2e2",
+    "f6a1"
+   ],
+   "rating": 1055,
+   "themes": [
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "pin",
+    "short"
+   ],
+   "popularity": 93,
+   "plays": 1988,
+   "gameUrl": "https://lichess.org/game/EZTvWpt8#63"
+  },
+  {
+   "id": "3wuuG",
+   "fen": "8/2R2ppk/4p2p/8/3B1P1b/2Q1P3/qNK4P/4rb2 b - - 13 37",
+   "moves": [
+    "e1c1",
+    "c2c1",
+    "a2a1",
+    "c1c2"
+   ],
+   "rating": 1061,
+   "themes": [
+    "crushing",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 100,
+   "plays": 109,
+   "gameUrl": "https://lichess.org/game/nT8PrgDK/black#74"
+  },
+  {
+   "id": "775lo",
+   "fen": "2r1r1k1/p4pb1/3p1qpp/1Pp1p3/2P1Pn1N/3P1QPP/5P2/2RR1BK1 b - - 5 26",
+   "moves": [
+    "f4h3",
+    "f1h3",
+    "f6f3",
+    "h4f3"
+   ],
+   "rating": 1064,
+   "themes": [
+    "crushing",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 93,
+   "plays": 1072,
+   "gameUrl": "https://lichess.org/game/uLgnbvit/black#52"
+  },
+  {
+   "id": "BEUnu",
+   "fen": "7r/p2rk1p1/1p2Pp1n/2q3p1/6Q1/1P4P1/P5PP/3R1N1K w - - 0 33",
+   "moves": [
+    "e6d7",
+    "h6g4",
+    "d7d8q",
+    "h8d8"
+   ],
+   "rating": 1068,
+   "themes": [
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "short"
+   ],
+   "popularity": 82,
+   "plays": 233,
+   "gameUrl": "https://lichess.org/game/A4u4uYuP#65"
+  },
+  {
+   "id": "i2BsM",
+   "fen": "7k/1p4p1/p6p/1b1Q2q1/2N2p2/P4P1P/1P4P1/5K2 w - - 7 36",
+   "moves": [
+    "d5g5",
+    "b5c4",
+    "f1e1",
+    "h6g5"
+   ],
+   "rating": 1073,
+   "themes": [
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "intermezzo",
+    "master",
+    "short"
+   ],
+   "popularity": 92,
+   "plays": 1718,
+   "gameUrl": "https://lichess.org/game/NA24D6xM#71"
+  },
+  {
+   "id": "wZFNO",
+   "fen": "rnb1k2r/1p1p1p1p/p5p1/2P1p3/4PBn1/2qB4/P1PN1PPP/R2QK2R w KQkq - 0 11",
+   "moves": [
+    "d1g4",
+    "c3a1",
+    "e1e2",
+    "a1h1"
+   ],
+   "rating": 1074,
+   "themes": [
+    "advantage",
+    "hangingPiece",
+    "master",
+    "middlegame",
+    "short",
+    "skewer"
+   ],
+   "popularity": 93,
+   "plays": 687,
+   "gameUrl": "https://lichess.org/game/GKVV2Obw#21"
+  },
+  {
+   "id": "dUqag",
+   "fen": "rnbr2k1/pp4pp/4pq2/2P5/4P3/P1KB3N/6PP/R1BQ3R w - - 3 15",
+   "moves": [
+    "c3c2",
+    "f6a1",
+    "c1b2",
+    "a1d1"
+   ],
+   "rating": 1076,
+   "themes": [
+    "advantage",
+    "hangingPiece",
+    "master",
+    "opening",
+    "short"
+   ],
+   "popularity": 88,
+   "plays": 300,
+   "gameUrl": "https://lichess.org/game/myvQ2RIo#29"
+  },
+  {
+   "id": "Lk8or",
+   "fen": "2r5/p2qkp2/1p2r1pQ/2p5/P2Pn3/B1P4P/6RP/5R1K w - - 0 27",
+   "moves": [
+    "f1f7",
+    "e7f7",
+    "h6h7",
+    "f7e8"
+   ],
+   "rating": 1087,
+   "themes": [
+    "crushing",
+    "defensiveMove",
+    "hangingPiece",
+    "master",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 100,
+   "plays": 563,
+   "gameUrl": "https://lichess.org/game/zilvwo4b#53"
+  },
+  {
+   "id": "3Wuxr",
+   "fen": "2kr2r1/pp1b1p1p/5p2/2Pp4/3N4/2q1P3/P4PPP/R2Q2KR b - - 4 15",
+   "moves": [
+    "g8g2",
+    "g1g2",
+    "d8g8",
+    "g2f1"
+   ],
+   "rating": 1090,
+   "themes": [
+    "advantage",
+    "defensiveMove",
+    "hangingPiece",
+    "master",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 99,
+   "plays": 569,
+   "gameUrl": "https://lichess.org/game/Evfe6i2A/black#30"
+  },
+  {
+   "id": "mzzoo",
+   "fen": "r3k2r/3qppb1/bp1p3n/p4P1p/1n5P/N4Q2/PPPP1K2/R1B2BNR b kq - 0 14",
+   "moves": [
+    "a6f1",
+    "f3a8",
+    "d7d8",
+    "a8d8"
+   ],
+   "rating": 1092,
+   "themes": [
+    "advantage",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 93,
+   "plays": 2757,
+   "gameUrl": "https://lichess.org/game/opMGqZxg/black#28"
+  },
+  {
+   "id": "WLLpz",
+   "fen": "5n2/1p2r1kp/p5p1/6P1/bPB1p3/8/6PP/4RRK1 w - - 0 29",
+   "moves": [
+    "e1e4",
+    "e7e4",
+    "f1f7",
+    "g7g8"
+   ],
+   "rating": 1096,
+   "themes": [
+    "advantage",
+    "endgame",
+    "hangingPiece",
+    "master",
+    "short"
+   ],
+   "popularity": 93,
+   "plays": 1320,
+   "gameUrl": "https://lichess.org/game/8ygFvG47#57"
+  },
+  {
+   "id": "4qP18",
+   "fen": "5rk1/p1p1bbpp/5pn1/r1p1p3/4P3/1PP1BN2/P1NR1PPP/R5K1 b - - 8 20",
+   "moves": [
+    "f7b3",
+    "a2b3",
+    "a5a1",
+    "c2a1"
+   ],
+   "rating": 1097,
+   "themes": [
+    "advantage",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 95,
+   "plays": 2365,
+   "gameUrl": "https://lichess.org/game/JuDFGSxt/black#40"
+  },
+  {
+   "id": "744my",
+   "fen": "r1bqr1k1/b2p1pp1/p1nB1n1p/3N4/1p2P3/1N6/PP3PPP/2RQRBK1 b - - 1 16",
+   "moves": [
+    "a7f2",
+    "g1f2",
+    "f6e4",
+    "e1e4"
+   ],
+   "rating": 1098,
+   "themes": [
+    "crushing",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 85,
+   "plays": 937,
+   "gameUrl": "https://lichess.org/game/2RwSXO7U/black#32"
+  },
+  {
+   "id": "zJVIp",
+   "fen": "2rr2k1/1p3p2/8/4Pqp1/Q6p/P3b2P/1P4PB/2R2R1K w - - 2 31",
+   "moves": [
+    "f1f5",
+    "c8c1",
+    "h2g1",
+    "c1g1"
+   ],
+   "rating": 1098,
+   "themes": [
+    "advantage",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ],
+   "popularity": 88,
+   "plays": 111,
+   "gameUrl": "https://lichess.org/game/whVrxMWR#61"
   }
  ]
 }

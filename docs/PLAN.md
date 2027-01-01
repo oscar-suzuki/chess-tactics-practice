@@ -126,8 +126,8 @@ The weeks are set in the `WEEKS` table at the top of `build_curriculum.py`. For 
 
 | Weeks | Stage (Lichess puzzle rating) | Motifs |
 |---|---|---|
-| 1–5 | Stage 1 (~400–900) | Week 1 hanging pieces, week 2 mate in 1, week 3 counting attackers/defenders, week 4 forks, week 5 pins |
-| 6–11 | Stage 2 (~900–1300) | Skewers, discovered attacks, back-rank mate, removing the defender, threat awareness |
+| 1–5 | Stage 1 (~800–1100) | Week 1 hanging pieces, week 2 mate in 1, week 3 counting attackers/defenders, week 4 forks, week 5 pins |
+| 6–11 | Stage 2 (~1100–1300) | Skewers, discovered attacks, back-rank mate, removing the defender, threat awareness |
 | 12–18 | Stage 3 (~1300–1600) | Deflection, decoy, overloading, in-between moves, f7/f2 attacks |
 | 19–24 | Stage 4 (~1600–1900) | X-ray, interference, clearance, desperado, multi-motif combinations, 3–4 move calculation |
 | 25–26 | Final review | Mixed puzzles from all stages, final test |

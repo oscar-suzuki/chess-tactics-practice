@@ -60,8 +60,8 @@ describe('curriculum (weeks 1–2)', () => {
 
   it('checkpoints cover easy and hard puzzles, in a mixed order', () => {
     const d7 = days[6].puzzles.map(ratingOf)
-    expect(Math.min(...d7)).toBeLessThan(550)
-    expect(Math.max(...d7)).toBeGreaterThan(800)
+    expect(Math.min(...d7)).toBeLessThan(900)
+    expect(Math.max(...d7)).toBeGreaterThan(1000)
     expect([...d7].sort((a, b) => a - b)).not.toEqual(d7)
   })
 
